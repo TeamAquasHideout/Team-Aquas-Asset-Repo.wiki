@@ -14,9 +14,7 @@ Instructions
 # Feature Branch Quick Lookup
 - Pawkkie
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
-
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
-
   * [Town Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#town_map)
 
 ## Pawkkie
