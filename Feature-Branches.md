@@ -1,4 +1,4 @@
-# @ PCG Feel free to mess with literally the entire layout if you want :)
+# PCG Feel free to mess with literally the entire layout if you want :)
 
 # What's the Feature Branch wiki?
 First, if you want to skip to the Feature Branches, [click here!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-list)
