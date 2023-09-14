@@ -1,4 +1,4 @@
-# @PCG Feel free to mess with literally the entire layout if you want :)
+# PCG Feel free to mess with literally the entire layout if you want :)
 
 # What's the Feature Branch wiki?
 First, if you want to skip to the Feature Branches, [click here!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-list)
@@ -29,5 +29,5 @@ Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patc
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
 
-### Town Map
+### [Town Map](https://github.com/Pawkkie/pokeemerald-expansion/tree/town-map)
 Description
