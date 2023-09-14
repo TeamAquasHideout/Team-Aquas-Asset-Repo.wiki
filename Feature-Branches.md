@@ -34,4 +34,5 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4
 ### [Town Map](https://github.com/Pawkkie/pokeemerald-expansion/tree/town-map)
 Adds a Town Map implementation that's really just hijacking the Fly Map without letting you fly or printing the text. This is NOT a fully ported FRLG Town Map, I'm just using this implementation and was asked for it.
 
-https://github.com/Pawkkie/pokeemerald-expansion/tree/town-map
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b14d6f87-919a-493c-b5a0-63a469b82ce6
+
