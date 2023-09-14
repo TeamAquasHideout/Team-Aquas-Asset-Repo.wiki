@@ -12,7 +12,7 @@ Instructions
 # Feature Branch List
 
 ## Pawkkie
-GitHub Repo:https://github.com/Pawkkie/pokeemerald-expansion
+GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
 
 ### Start Menu Clock
 Description
