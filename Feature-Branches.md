@@ -1,6 +1,8 @@
 # What's the Feature Branch wiki?
+Description
 
 # How is it organized?
+Description
 
 # How do I pull a feature branch?
 Instructions
