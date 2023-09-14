@@ -21,7 +21,9 @@ Instructions
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
 
 ### [Start Menu Clock](https://github.com/Pawkkie/pokeemerald-expansion/tree/start-menu-clock)
-Description
+Adds a clock that tracks the in-game time to the start menu, as seen below. See the branch for details.
+
+![start_menu_clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/61a7e694-7891-4da6-89c3-7727d18eea6f)
 
 
 ### [Ability Changer](https://github.com/Pawkkie/pokeemerald-expansion/tree/ability-changer)
