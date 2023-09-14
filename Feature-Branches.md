@@ -32,4 +32,6 @@ Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patc
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
 
 ### [Town Map](https://github.com/Pawkkie/pokeemerald-expansion/tree/town-map)
-Description
+Adds a Town Map implementation that's really just hijacking the Fly Map without letting you fly or printing the text. This is NOT a fully ported FRLG Town Map, I'm just using this implementation and was asked for it.
+
+https://github.com/Pawkkie/pokeemerald-expansion/tree/town-map
