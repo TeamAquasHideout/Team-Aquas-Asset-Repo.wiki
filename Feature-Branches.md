@@ -5,17 +5,30 @@ First, if you want to skip to the Feature Branches, [click here!](https://github
 
 Description
 
+
 # How is it organized?
-Description
+The Feature Branches are organized by developers.
+
 
 # How do I pull a feature branch?
-Instructions
+You use git remote and pull command to pull in a feature branch.
+
+That is,
+`git remote add Pawkkie https://github.com/Pawkkie/pokeemerald-expansion`
+
+Here, you can replace `Pawkkie` and his GitHub link with other feature branch developers', but you can't use the same remote name for another repo.
+
+`git pull Pawkkie start-menu-clock`
+
+Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and remote) you want, from any GitHub, but they should be added as a remote.
+
 
 # Feature Branch Quick Lookup
 - Pawkkie
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
   * [Town Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#town-map)
+
 
 ## Pawkkie
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
