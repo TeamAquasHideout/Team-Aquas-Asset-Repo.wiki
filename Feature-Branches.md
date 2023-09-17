@@ -1,13 +1,11 @@
-# PCG Feel free to mess with literally the entire layout if you want :)
-
 # What's the Feature Branch wiki?
 First, if you want to skip to the Feature Branches, [click here!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-quick-lookup)
 
-Description
+This wiki page maintains a list of feature branches along with descriptions of what they are and links to the branches themselves. Feature branches are essentially publicly available pokeemerald or pokeemerald-expansion forks that have isolated new features, so they can be more easily incorporated into other projects. Please also see the lists of feature branches in the [Tutorials](https://github.com/pret/pokeemerald/wiki/Tutorials) and [Feature Branches](https://github.com/pret/pokeemerald/wiki/Feature-Branches) sections of the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki), as we won't be duplicating material here.
 
 
 # How is it organized?
-The Feature Branches are organized by developers.
+The Feature Branches are organized by developers, and each feature branch links to the branch on the developer's GitHub page where it can be accessed. Please use the Feature Branch Quick Lookup to browse a list of the branches available through this repository.
 
 
 # How do I pull a feature branch?
