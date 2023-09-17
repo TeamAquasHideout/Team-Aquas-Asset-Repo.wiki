@@ -29,6 +29,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
   * [Town Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#town-map)
 
+- PCG
+  * [New Evolution Methods](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
+
 
 ## Pawkkie
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
@@ -48,4 +51,15 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4
 Adds a Town Map implementation that's really just hijacking the Fly Map without letting you fly or printing the text. This is NOT a fully ported FRLG Town Map, I'm just using this implementation and was asked for it.
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b14d6f87-919a-493c-b5a0-63a469b82ce6
+
+## PCG
+Github Repo: https://github.com/PCG06/pokeemerald
+
+### [New Evolution Methods](https://github.com/PCG06/pokeemerald/tree/evolutions)
+Adds additional evolution methods for regional variants, move specific gender evolution for Basculegion (doesn't take recoil into effect).
+See gif below
+
+![](https://imgur.com/gallery/FFR8CP8)
+
+
 
