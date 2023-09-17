@@ -59,7 +59,7 @@ Github Repo: https://github.com/PCG06/pokeemerald
 Adds additional evolution methods for regional variants, move specific gender evolution for Basculegion (doesn't take recoil into effect).
 See gif below
 
-![](https://imgur.com/gallery/FFR8CP8)
+![joop1](https://raw.githubusercontent.com/PCG06/PCG06/asset/evolutions.gif)
 
 
 
