@@ -30,6 +30,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - PCG
   * [New Evolution Methods](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-evolution-methods)
+  * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
 
 
 ## Pawkkie
@@ -63,7 +64,16 @@ Github Repo: https://github.com/PCG06/pokeemerald
 Adds additional evolution methods for regional variants, move specific gender evolution for Basculegion (doesn't take recoil into effect).
 See gif below
 
-![joop1](https://raw.githubusercontent.com/PCG06/PCG06/asset/evolutions.gif)
+![evolutions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/50788285-e983-43af-934c-ebc597ab4c4f)
+
+### [Move info](https://github.com/PCG06/pokeemerald/tree/move-info)
+Adds a feature in the battle UI where pressing R shows the move's base power, accuracy and contact/no contact.
+
+With Modified Calc
+![with-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/802ff6b8-5192-496b-a8e0-fe821635a8f0)
+Without Modified Calc
+![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
+
 
 
 
