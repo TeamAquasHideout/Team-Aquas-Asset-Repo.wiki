@@ -52,7 +52,7 @@ Adds a Town Map implementation that's really just hijacking the Fly Map without 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b14d6f87-919a-493c-b5a0-63a469b82ce6
 
 ### [Gen 1 Crit Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/gen1_crit_chance)
-Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixing Focus Energy to scale up by 4 instead of down by 4. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
+Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixes Focus Energy to scale up by 4 instead of down by 4 as that was a bug in vanilla. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
 
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
 
