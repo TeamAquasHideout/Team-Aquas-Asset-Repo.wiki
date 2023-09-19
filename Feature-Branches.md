@@ -28,6 +28,12 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Town Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#town-map)
   * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
 
+- ShinyDragonHunter
+  * [DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#daynight)
+  * [Gameboy Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gameboy-sounds)
+  * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
+
+
 - PCG
   * [New Evolution Methods](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-evolution-methods)
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
@@ -56,6 +62,27 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b14d6f87-919a-4
 Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixes Focus Energy to scale up by 4 instead of down by 4 as that was a bug in vanilla. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
 
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
+
+## ShinyDragonHunter
+Github Repo: https://github.com/ShinyDragonHunter/pokeemerald
+
+### [DayNight](https://github.com/ShinyDragonHunter/pokeemerald/tree/DayNight)
+Updated Sierra's DayNight branch to be compatible with pokeemerald.
+Please fix the palettes for water, by default they turn yellow at night
+
+![Morning](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/aa3ce308-a9e6-4379-b281-8961d8b1999e)
+![Day](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6f9b0cd5-0139-4305-80d8-103137d3fdf9)
+![Night](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/e8acbcef-bfdb-4767-b0a8-1dcd9116cfd5)
+
+### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
+Adds GB music from GSC games.
+
+(TODO: add a video)
+
+### [Trainer Voices](https://github.com/ShinyDragonHunter/pokeemerald/tree/TrainerVoices)
+Adds a new feature for trainer voices.
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-439e-a5e4-1de7b29ca2d9
 
 ## PCG
 Github Repo: https://github.com/PCG06/pokeemerald
