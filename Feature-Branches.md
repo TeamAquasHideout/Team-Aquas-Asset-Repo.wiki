@@ -22,22 +22,23 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 
 # Feature Branch Quick Lookup
-- Pawkkie
+- [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
   * [Town Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#town-map)
   * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
 
-- ShinyDragonHunter
+- [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
   * [DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#daynight)
   * [Gameboy Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gameboy-sounds)
   * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
 
 
-- PCG
+- [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
   * [New Evolution Methods](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-evolution-methods)
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
 
+# Feature Branch list
 
 ## Pawkkie
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
@@ -63,6 +64,8 @@ Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bu
 
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
 
+***
+
 ## ShinyDragonHunter
 Github Repo: https://github.com/ShinyDragonHunter/pokeemerald
 
@@ -84,6 +87,8 @@ Adds a new feature for trainer voices.
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-439e-a5e4-1de7b29ca2d9
 
+***
+
 ## PCG
 Github Repo: https://github.com/PCG06/pokeemerald
 
@@ -101,6 +106,4 @@ With Modified Calc
 Without Modified Calc
 ![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
 
-
-
-
+***
