@@ -103,6 +103,7 @@ Adds a feature in the battle UI where pressing R shows the move's base power, ac
 
 With Modified Calc
 ![with-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/802ff6b8-5192-496b-a8e0-fe821635a8f0)
+
 Without Modified Calc
 ![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
 
