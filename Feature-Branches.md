@@ -71,11 +71,16 @@ Github Repo: https://github.com/ShinyDragonHunter/pokeemerald
 
 ### [DayNight](https://github.com/ShinyDragonHunter/pokeemerald/tree/DayNight)
 Updated Sierra's DayNight branch to be compatible with pokeemerald.
-Please fix the palettes for water, by default they turn yellow at night
+Please fix the palettes for water, by default they turn yellow at night.
 
 ![Morning](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/aa3ce308-a9e6-4379-b281-8961d8b1999e)
 ![Day](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6f9b0cd5-0139-4305-80d8-103137d3fdf9)
 ![Night](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/e8acbcef-bfdb-4767-b0a8-1dcd9116cfd5)
+
+Yellow water fix:
+The DNS adds the yellow lighting by overriding a palette slot, in this case the slot for the blue used in windows and also the water.
+There's an equivalent blue in another palette, so you just change the tiles you want to stay blue to use the other palette.
+![FixingYellow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/e8b7afff-fe70-4d4a-96d0-ad9b59a8cdf4)
 
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
@@ -102,9 +107,11 @@ See gif below
 Adds a feature in the battle UI where pressing R shows the move's base power, accuracy and contact/no contact.
 
 With Modified Calc
+
 ![with-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/802ff6b8-5192-496b-a8e0-fe821635a8f0)
 
 Without Modified Calc
+
 ![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
 
 ***
