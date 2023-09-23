@@ -25,7 +25,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
-  * [Town Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#town-map)
   * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
 
 - [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
@@ -53,11 +52,6 @@ Adds a clock that tracks the in-game time to the start menu, as seen below. See 
 Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patch in one, letting the player select either ability. Handles 1 and 2 ability mons appropriately.
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
-
-### [Town Map](https://github.com/Pawkkie/pokeemerald-expansion/tree/town-map)
-Adds a Town Map implementation that's really just hijacking the Fly Map without letting you fly or printing the text. This is NOT a fully ported FRLG Town Map, I'm just using this implementation and was asked for it.
-
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b14d6f87-919a-493c-b5a0-63a469b82ce6
 
 ### [Gen 1 Crit Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/gen1_crit_chance)
 Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixes Focus Energy to scale up by 4 instead of down by 4 as that was a bug in vanilla. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
