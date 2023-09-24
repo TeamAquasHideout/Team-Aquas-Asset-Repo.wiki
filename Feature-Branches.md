@@ -26,6 +26,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
   * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
+  * [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
 
 - [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
   * [DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#daynight)
@@ -60,6 +61,12 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4
 Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixes Focus Energy to scale up by 4 instead of down by 4 as that was a bug in vanilla. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
 
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
+
+
+### [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
+This is porting [this commit](https://github.com/rh-hideout/pokeemerald-expansion/compare/master...lbsbezerra:pokeemerald-expansion:master) from Disturbo to current pokeemerald-expansion, and modifying it such that you can customize how intense the shadow is. If you search for the line `SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(0,14)); // Right value from 0 - 16, where 0 is full black and 16 is no shadow`, you can change the 14 to whatever you like depending on how intense you'd like the shadow to be.
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/f262f2e5-d5f7-4e4c-a139-ba1a154420c0
 
 ***
 
