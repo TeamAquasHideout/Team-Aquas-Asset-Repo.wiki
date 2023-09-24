@@ -118,6 +118,6 @@ Without Modified Calc
 ### [Town-Map-port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
 
-![town-map-port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/63ab482a-4629-47ed-be10-c953d458a6f9)
+![town-map-port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/68ab73ab-918f-445b-ae93-b234d7ae5e69)
 
 ***
