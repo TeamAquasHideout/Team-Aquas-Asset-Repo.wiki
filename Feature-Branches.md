@@ -37,6 +37,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [New Evolution Methods](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-evolution-methods)
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
 
+- [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
+  * [Town map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
+
 # Feature Branch list
 
 ## Pawkkie
@@ -112,9 +115,9 @@ Without Modified Calc
 
 ## Voluptua
 
-### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
+### [Town-Map-port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
 
 ![town-map-port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/4b49fdb1-2d5b-4b53-9987-4991a5ea5ea6)
 
-
+***
