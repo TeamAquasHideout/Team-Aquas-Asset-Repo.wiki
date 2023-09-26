@@ -26,7 +26,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
   * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
-  * [Merrp's Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/merrp-ows-shadows)
+  * [Merrp's Overworld Character Shadows](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#merrps-overworld-character-shadows)
 
 - [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
   * [DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#daynight)
