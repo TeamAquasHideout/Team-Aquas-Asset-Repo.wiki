@@ -48,6 +48,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/QoL‐Field‐Moves)
   * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/Unbound-Quest-Menu)
 
+- [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
+  * merrp has branches that include several features all at once. Check their wiki for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
+
 # Feature Branch list
 
 ## Pawkkie
