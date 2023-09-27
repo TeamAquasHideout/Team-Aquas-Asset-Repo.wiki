@@ -41,6 +41,13 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
   * [Town map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
+- [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
+  * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
+  * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/No-Whiteout-After-Player-Loss)
+  * [pokevial](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/pokevial)
+  * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/QoL‐Field‐Moves)
+  * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/Unbound-Quest-Menu)
+
 # Feature Branch list
 
 ## Pawkkie
