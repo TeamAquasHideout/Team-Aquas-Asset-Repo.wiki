@@ -26,7 +26,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
   * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
-  * [Merrp's Overworld Character Shadows WIP](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#merrps-overworld-character-shadows)
+  * [Overworld Character Shadows WIP](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#overworld-character-shadows)
 
 - [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
   * [DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#daynight)
@@ -63,10 +63,16 @@ Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bu
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
 
 
-### [Merrp's Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/merrp-ows-shadows)
-This is an attempt at isolating Merrp's overworld character shadows code from the rest of their codebase, found [here](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald). It handles weather, the hot springs, and battle transitions properly. There's occasionally a bug involving reflections that can occur without using dynamic palettes.
+### [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
+This combines Disturbo's overworld shadows [branch](https://github.com/NotToDisturb/pokeemerald/compare/master...shadows) with fixes and updates from merrp's lighting [branch](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald), isolated as best I can. Dynamic palettes is not required, but the shadows are disabled in sandstorms and fog due to visual bugs I'm unable to fix.
 
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/af4ecdb0-e03c-451a-bc78-a5c141b21257
+An alternative is [my attempt](https://github.com/Pawkkie/pokeemerald-expansion/tree/merrp-ows-shadows) to isolate just merrp's overworld shadows, which works in most places but there are some reflection bugs without using their dynamic palettes system. This breaks for me in my hack project where I'm using a dynamic palettes system and a day-night system that aren't merrps.
+
+Your mileage may vary for either of these.
+
+Changing BASE_SHADOW_INTENSITY will let you get darker or lighter shadows. The ones in this image are 14 (almost as faint as possible).
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/48ab48a4-6cd4-4a01-9cd9-e4ae609f40cb)
 
 ***
 
