@@ -39,7 +39,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
 
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
-  * [Town map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
+  * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
   * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
@@ -123,7 +123,7 @@ See gif below
 
 ![evolutions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/50788285-e983-43af-934c-ebc597ab4c4f)
 
-### [Move info](https://github.com/PCG06/pokeemerald/tree/move-info)
+### [Move info](https://github.com/PCG06/pokeemerald/tree/battle-move-info)
 Adds a feature in the battle UI where pressing R shows the move's base power, accuracy and contact/no contact.
 
 With Modified Calc
@@ -138,7 +138,7 @@ Without Modified Calc
 
 ## Voluptua
 
-### [Town-Map-port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
+### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
 
 
