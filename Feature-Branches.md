@@ -74,6 +74,8 @@ Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable
 
 
 ### [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
+Both of the implementations here have bugs. Up to you whether the bugs are worth it. Feel free to iterate on the branches and post fixed versions!
+
 This combines Disturbo's overworld shadows [branch](https://github.com/NotToDisturb/pokeemerald/compare/master...shadows) with fixes and updates from merrp's lighting [branch](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald), isolated as best I can. Dynamic palettes is not required, but the shadows are disabled in sandstorms and fog due to visual bugs I'm unable to fix.
 
 Thanks to Number52 for also pointing out that darkness, such as Granite Cave and Brawly's gym, is entirely turned off by using this branch. I have no idea why.
