@@ -1,41 +1,32 @@
-# Setting Up The Repository
-You've got two options when it comes to setting up a copy of the repository, making an isolated local copy on your machine and making a fork of it on GitHub. I'll cover them separately.
-
-If you're already familiar with GitHub, I'd very strongly recommend just forking the repository. If you're not, I'd still recommend that, and a tutorial for how to do so will follow shortly.
-
-## Isolated Local Copy
-Pros:
-- Fast setup
-
-Cons:
-- No updates, have to download new material manually
-- More difficult to submit assets, have to go through Discord
-
-Install:
-Click on the big green "Code" button, then "Download ZIP". This'll just give you a folder with all of the repo's contents.
-
-## Fork
-Pros:
-- Nearly automatic updates
-- Very easy to submit assets
-
-Cons:
-- Slower initial setup if you're unfamiliar with GitHub
-
-Install:
-Click on the "Fork" button, then follow the prompts. If you're new to GitHub, please read the next section. 
-
-
-# How do I set up GitHub? What's a fork and how do I make one?
+# Getting GitHub Set Up
 Before you start, you'll need to do a few things if you haven't already:
 - [Make a GitHub account](https://github.com/signup)
 - [Download GitHub Desktop](https://desktop.github.com) and sign in to your account
     - You don't _need_ GitHub Desktop and can use terminal commands instead, but if you're in a position where you're reading this tutorial, I cannot recommend it enough and will assume you'll be using it.
 
+# Starting a New Project
 ## Making A Fork
-Now that you have a GitHub account, navigate to this repository's [main page](https://github.com/Pawkkie/pokeemerald-expansion) and click the "Fork" button in the top right. Fill in a repo name and description, and then click "Create Fork". This example image is making one for Pokefirered as I already own this repo so can't fork it, but the steps are the same. Once the loading bar is finished, you'll have a fork!
+Now that you have a GitHub account, navigate to the repository you would like to base your work on. If you're on this tutorial page, that's likely either [pokeemerald](https://github.com/pret/pokeemerald) or [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion). Once there, click the "Fork" button in the top right. Fill in a repo name and description, and then click "Create Fork". This example image is making one for Pokefirered as I already have a pokeemerald-expansion fork and can't make a new one it, but the steps are the same. Once the loading bar is finished, you'll have a fork!
 
 ![image](https://github.com/Pawkkie/pokeemerald-expansion/assets/61265402/60d8619d-94e7-4c60-a918-385be57c7bac)
+
+## What's A Fork?
+A fork is a new repository that shares code (and also visibility settings, though this likely doesn't matter to you) with the original repository, known as the "upstream" repository. Forking a repository means that your fork stays connected with the upstream repository; think of it like you're establishing a new town (your fork) down the river from a major city (the upstream repo). Much like the original repo is referred to as the "upstream" repo, your repo is referred to as "downstream" from the original repo. You may see contributors to pokeemerald-expansion or any of these other repos talking about how a change "will affect downstream users" or something similar, and that means they're thinking about you!
+
+Much like the town and the city being connected by a river, your fork and the base repo are also connected. You'll get a message at the top of your repo that keeps you updated with how many commits ahead of the base repo you are (these are changes you're adding that aren't in the base repo), and also how many commits behind you are (these are changes to the base repo that you haven't added yet. This generally means it's time to update your repo. See [Updating Your Fork]() for how to do that.
+
+The commit message will look something like this:
+
+![CommitsAhead](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b4c64bc5-3583-4811-9e96-d2b3444f7871)
+
+The main benefit of forking for our purposes is that it's much easier to both update your repo with changes to the base repo, and also contribute changes from your repo to the base repo if you later decide you'd like to do so. Updating will be a very manual process otherwise.
+
+## Updating Your Fork
+
+# Using an Existing Project
+
+# Basic Features Overview
+
 
 # Getting Your Fork On Your Machine
 Now that you've got your own copy of the repository hosted on your GitHub, you'll want a copy on your machine so you can grab files from it whenever you like. Open up GitHub Desktop and click on the "Add" button underneath Current Repository at the top right. Choose "Clone an existing repository," then choose the fork you just made from the options menu. Specify a local path to whatever folder you'd like to build the repository in, and then click "Clone." Once it's finished, you'll have a local copy of the fork you just made.
