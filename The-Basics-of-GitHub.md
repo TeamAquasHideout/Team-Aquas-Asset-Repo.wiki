@@ -4,6 +4,8 @@ Before you start, you'll need to do a few things if you haven't already:
 - [Download GitHub Desktop](https://desktop.github.com) and sign in to your account
     - You don't _need_ GitHub Desktop and can use terminal commands instead, but if you're in a position where you're reading this tutorial, I cannot recommend it enough and will assume you'll be using it.
 
+If you'd like to exclusively use the command line, or just want an alternative tutorial, I'd recommend [Lunos's guide](https://www.pokecommunity.com/showthread.php?t=432321).
+
 # Starting a New Project
 ## Making A Fork
 Now that you have a GitHub account, navigate to the repository you would like to base your work on. If you're on this tutorial page, that's likely either [pokeemerald](https://github.com/pret/pokeemerald) or [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion). Once there, click the "Fork" button in the top right. Fill in a repo name and description, and then click "Create Fork". This example image is making one for Pokefirered as I already have a pokeemerald-expansion fork and can't make a new one it, but the steps are the same. Once the loading bar is finished, you'll have a fork!
@@ -120,4 +122,16 @@ Before doing so, I'd recommend recompiling the game, as just because your merge 
 # Branches
 
 # Overview of Useful Git Commands
+This is not meant to be an exhaustive list of all git commands, nor is it meant to be holistic documentation of the ones presented. This is just meant to let you know that these commands exist, what they're used for, and provide an example of the command you can run. Reading further documentation if you're interested in more niche, detailed, or varied uses is strongly recommended.
+
+Commit
+* git commit -a -m "<Commit Label>"
+
+Push
+pull
+checkout
+revert
+reset
+
+# Common Errors
 
