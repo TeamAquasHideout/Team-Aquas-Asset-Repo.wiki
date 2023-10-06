@@ -46,7 +46,7 @@ The left panel shows all changed files, the right panel shows all changes in the
 
 If you want to discard all of your changes, you can right click on the "X changed files" message and then "Discard all changes". If you want to discard your changes to a particular file, you can right click that file in the changed files list and only discard its changes instead.
 
-If you're happy with your commit, then click the "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches]() section.
+If you're happy with your commit, then click the blue "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches]() section.
 
 ### Pushing
 
