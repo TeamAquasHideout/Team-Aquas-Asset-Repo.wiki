@@ -71,7 +71,8 @@ Let's say you have two computers, 1 and 2, and a new commit. You make the commit
 Merging is also technically pulling, though I'll cover merging in dedicated sections for [Updating Your Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#updating-your-fork), [Merging Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches), and [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches).
 
 # Using An Existing Project
-Placeholder
+[What's A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork)
+[Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull)
 
 # Updating Your Fork
 As mentioned earlier, updating your fork with upstream changes is a lot more automatic with git than without. You'll still run into [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) at some point, so feel free to read that section too. 
