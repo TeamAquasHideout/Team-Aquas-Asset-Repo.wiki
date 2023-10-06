@@ -49,8 +49,16 @@ If you want to discard all of your changes, you can right click on the "X change
 If you're happy with your commit, then click the blue "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches]() section.
 
 ### Pushing
+In short, pushing is how you move new commits from the local copy of your repository to the remote copy of your repository. Generally, your workflow with git will involve making a commit for the new changes you've done once you're happy with them, and then immediately pushing them to the remote repository hosted on GitHub. Remember, the remote repo hosted on GitHub is the *master copy*, your local one is just a clone. If you don't move commits from your local copy to the remote copy, your project won't have the new changes you've made.
+
+If at any time you have local commits that have yet to be pushed to your remote repository, such as after making a new commit or performing a merge, GitHub Desktop will prompt you to Push those channels with a blue button on the right panel. If you've got more than one commit waiting to be pushed, GItHub Desktop will also tell you how many commits you'll be pushing. While working on your own this will likely be one at a time in most cases, though after merging feature branches or upstream updates you can push several at a time. Nothing to worry about.
 
 ### Pulling
+While pushing moves new commits from your local copy to your remote copy, pulling moves commits from the remote copy to your local copy. The "Fetch origin" button in the top right of GitHub Desktop will change to prompt you if there are new changes in the remote repo that aren't in your local copy that you might want to grab, and clicking that button will pull them for you. This most often happens in cases where you're working on multiple branches, or where you're working on multiple machines.
+
+Let's say you have two computers, 1 and 2, and a new commit. You make the commit on computer 1 while you're at work, push it to the remote, and shut off the computer to go home. Once at home, you fire up computer 2 and want to continue working on the project. You'll first have to pull that new commit you made at work from the remote repo to your local repo, using the button in the top right. Nothing too scary.
+
+Merging is also technically pulling, though I'll cover merging in dedicated sections for [Updating Your Fork](), [Merging Feature Branches](), and [Merge Conflicts]().
 
 # Updating Your Fork
 This repository is unusual when compared to the decomps in the sense that if you don't delete anything, you should never have merge conflicts. This'll make updating super easy. Click on the "Sync fork" button in the top right on GitHub to update your fork from there with anything that's changed with the main repository, or run `git merge upstream/main` from your terminal, whichever you prefer. If for whatever reason there are any conflicts, you'll have to run `git merge upstream/main` from the terminal instead.
