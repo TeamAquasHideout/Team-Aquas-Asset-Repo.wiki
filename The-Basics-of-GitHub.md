@@ -170,9 +170,23 @@ Checkout
 * Lets you check out Branch in your local repository. You can switch back to your working branch afterwards.
 * This is extremely useful when trying to identify which commit introduced a bug. If you `git checkout <Commit#>`, your local repo will load exactly the state the repo was in at the time you made that commit. You can then recompile the game and test if the bug still exists; if it does, you need to go back to an older commit and check again. Doing this iteratively will eventually identify exactly the commit that introduced the issue, so you have a much narrower scope of where to look to try to fix it.
 
+Cherry Pick
+* `git cherry-pick <Commit#>`
+* Lets you pull individual commits
+* Has extensive alternate forms where you can specify a branch or a list of commits within a branch etc. Google around for more detailed documentation, it's out of scope for an introductory guide.
+
 Revert
+* `git revert <Commit#>`
+* Adds a new commit undoing all of the changes in <Commit#>
 
 Reset
+* `git reset --hard <Commit#>`
+* _Be careful with this one_
+* Resets your project to the exact state it was at Commit#, and obliterates the history and existence of any commits in between. If you're working on a solo project, this is usually not a big concern, I've used this personally a few times especially starting out. This is a huge deal in collaborative projects, if you're working on the same repo as others and are all contributing and you're using this guide you need to do more research beyond this bullet point.
+* Generally needs to be followed up with `git push -f origin <BranchName>`, which will generally also require you to enter your password 
 
 # Common Errors
+## Divergent Branches
+
+![DivergentBranches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/d8570752-7340-40a7-8a98-c625cd42e850)
 
