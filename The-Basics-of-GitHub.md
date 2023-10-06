@@ -9,6 +9,8 @@ If you'd like to exclusively use the command line, or just want an alternative t
 # Starting A New Project
 This is the section for if you're starting a new project totally from scratch. If you've decided to use git after already getting a project set up and potentially having already made changes to it, start with [Using An Existing Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#using-an-existing-project) instead.
 
+Note also that once you're done making a fork, you'll have to go through the steps in the `INSTALL.md` of whatever repository you forked to finish getting it set up and ready to compile.
+
 ## Making A Fork
 Now that you have a GitHub account, navigate to the repository you would like to base your work on. If you're on this tutorial page, that's likely either [pokeemerald](https://github.com/pret/pokeemerald) or [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion). Once there, click the "Fork" button in the top right. Fill in a repo name and description, and then click "Create Fork". This example image is making one for Pokefirered as I already have a pokeemerald-expansion fork and can't make a new one it, but the steps are the same. Once the loading bar is finished, you'll have a fork!
 
@@ -73,7 +75,21 @@ Merging is also technically pulling, though I'll cover merging in dedicated sect
 # Using An Existing Project
 Once you're finished this section, you can go back and read [What's A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork) and [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull) for details on how to use GitHub, and then continue reading from here. This section is only to cover the steps that are different between creating a new fork from an existing repo, and adding your already created project that is not a GitHub repo to GitHub.
 
-Placeholder
+If you followed the instructions in whatever decomp you using's `INSTALL.md` file, which you should have if you've gotten this far, then in doing so you'll have been instructed to `git clone` the repository onto your machine, even if you didn't realize it at the time. This is great because you've effectively already got a copy of the repository on your computer ready to go. You just need to tell GitHub that you want to treat that as its own repository that you own, as a fork of the decomp repository. This is much simpler than it might sound.
+
+Open up GitHub Desktop and click on the Current repository dropdown on the top left, which might be blank if you haven't made any repositories yet. Then click the Add dropdown, and select "Add existing repository."
+
+![AddingRepo](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/adaaec95-18b7-4110-b3e1-976e11fa5184)
+
+Then you'll need to provide it the filepath to your folder. The easiest way to do this is just click Choose, navigate to where the project folder you'd like to add as a repository is, select it, and click "Select Folder". I'll be adding a base pokeemerald repository in this example, as I've already got pokeemerald-expansion setup.
+
+![SelectFolder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/0c607c90-a81b-495e-94ff-2f6e307f991c)
+
+Once you've provided the filepath, click "Add repository". GitHub Desktop will likely need to think for a while while it adds everything, but because this folder is already a cloned version of the original repository, it'll sort it out without issue. Once it's finished you'll get a list of all the file changes, which will be all of them as this is the first time GitHub is seeing your copy of this repository, and a prompt at the bottom left that says you don't have access and suggests you make a fork. This is good! We want a fork. Go read [What's A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork) if you don't believe me.
+
+![CreateAFork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/59fbd82c-a24b-49f3-94ec-d56d42d3f8bb)
+
+Click "Create a fork", and in the following dialogue select "Fork this repository". You should then be able to go through dialogue boxes very similar to the [Making A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#making-a-fork) section to get your fork set up.
 
 # Updating Your Fork
 As mentioned earlier, updating your fork with upstream changes is a lot more automatic with git than without. You'll still run into [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) at some point, so feel free to read that section too. 
