@@ -193,4 +193,4 @@ The details of how and why this error works are beyond the scope of this guide, 
 ![DivergentBranches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/d8570752-7340-40a7-8a98-c625cd42e850)
 
 Fix:
-Run `git config --global pull.rebase false` to turn rebase merging off. This is a pretty common error when you're merging for the first time ever, and only need to be set once. Once you've run this command, run the pull or merge command you ran previously again.
+Run `git config --global pull.rebase false` to turn rebase merging off. This is a pretty common error when you're merging for the first time ever, and only needs to be run once. Once you've run this command, run the pull or merge command you ran previously again.
