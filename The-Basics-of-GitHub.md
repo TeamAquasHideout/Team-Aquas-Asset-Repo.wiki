@@ -47,6 +47,8 @@ This repository is unusual when compared to the decomps in the sense that if you
 
 If you run "Sync fork", you'll have to click the "Fetch origin" button in GitHub Desktop so you can move the updates from your fork that's hosted on GitHub to your local copy. If you instead run the merge from the terminal, you'll have to `commit` those changes in GitHub Desktop, which I'll cover in the next section.
 
+# Merging Feature Branches
+
 # Merge Conflicts
 
 # Overview of Useful Git Commands
