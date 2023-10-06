@@ -6,7 +6,7 @@ Before you start, you'll need to do a few things if you haven't already:
 
 If you'd like to exclusively use the command line, or just want an alternative tutorial, I'd recommend [Lunos's guide](https://www.pokecommunity.com/showthread.php?t=432321).
 
-# Starting a New Project
+# Starting A New Project
 This is the section for if you're starting a new project totally from scratch. If you've decided to use git after already getting a project set up and potentially having already made changes to it, start with [Using An Existing Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#using-an-existing-project) instead.
 
 ## Making A Fork
