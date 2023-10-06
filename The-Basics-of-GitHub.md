@@ -42,6 +42,12 @@ To make a new commit, open up GitHub Desktop. I generally just leave GitHub Desk
 
 ![NewCommit](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/c80b1d3e-0574-4259-b1e4-8cf0edc0a8ad)
 
+The left panel shows all changed files, the right panel shows all changes in the currently selected file, and the bottom left has boxes where you enter the summary (what label the commit will have on GitHub) and description (any extra notes you might need, though entirely optional).
+
+If you want to discard all of your changes, you can right click on the "X changed files" message and then "Discard all changes". If you want to discard your changes to a particular file, you can right click that file in the changed files list and only discard its changes instead.
+
+If you're happy with your commit, then click the "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches]() section.
+
 ### Pushing
 
 ### Pulling
@@ -54,6 +60,8 @@ If you run "Sync fork", you'll have to click the "Fetch origin" button in GitHub
 # Merging Feature Branches
 
 # Merge Conflicts
+
+# Branches
 
 # Overview of Useful Git Commands
 
