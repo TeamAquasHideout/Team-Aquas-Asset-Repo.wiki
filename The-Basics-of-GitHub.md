@@ -61,11 +61,26 @@ Let's say you have two computers, 1 and 2, and a new commit. You make the commit
 Merging is also technically pulling, though I'll cover merging in dedicated sections for [Updating Your Fork](), [Merging Feature Branches](), and [Merge Conflicts]().
 
 # Updating Your Fork
-This repository is unusual when compared to the decomps in the sense that if you don't delete anything, you should never have merge conflicts. This'll make updating super easy. Click on the "Sync fork" button in the top right on GitHub to update your fork from there with anything that's changed with the main repository, or run `git merge upstream/main` from your terminal, whichever you prefer. If for whatever reason there are any conflicts, you'll have to run `git merge upstream/main` from the terminal instead.
+As mentioned earlier, updating your fork with upstream changes is a lot more automatic with git than without. You'll still run into [Merge Conflicts]() at some point, so feel free to read that section too. 
 
-If you run "Sync fork", you'll have to click the "Fetch origin" button in GitHub Desktop so you can move the updates from your fork that's hosted on GitHub to your local copy. If you instead run the merge from the terminal, you'll have to `commit` those changes in GitHub Desktop, which I'll cover in the next section.
+If GitHub has detected that your fork is out of date and shows you as being some number of commits behind, that means you might want to update your fork. If GitHub knows you can do this update without any conflicts, it's got ways to automate it for you. You can click on the "Sync fork" button in the top right of your repo's main page on GitHub itself to update your fork from there with anything that's changed with the main repository.
+
+Alternatively, or if the "Sync fork" option is greyed out as there will be merge conflicts, you can run `git merge upstream/main` from your terminal. Updating from the terminal will be by far the most common way of doing so. If there are merge conflicts, git will helpfully print out where they occur in the terminal for you to deal with. See the [Merge Conflicts]() section for details.
 
 # Merging Feature Branches
+When you find a feature branch either on our [Feature Branch Wiki](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches) or on pret's [Tutorials and Simple Modifications Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials) or somewhere else altogether that you'd like to use, you've got two general approaches.
+
+The first is copying over all of the changes listed in that feature branch's commit history manually into the appropriate files, and committing them to your repo yourself. This is useful for very small branches or potentially branches that have a lot of conflicts as you'll be manually resolving them by pasting in the code you want to keep and deleting whatever sections you don't want, or branches that you want to make sure you understand what the code is doing or where it's going better. If you do this method, make a commit once you're finished copying everything over and you've tested that it worked, and then push as you would normally.
+
+The second is by using the pull command to have git merge it into your repository for you, and then resolving and potential conflicts that arise. This section will briefly go through how to do this, as the former approach is self explanatory.
+
+First, you need to add a connection between your repo and the repo that hosts the feature branch you'd like to use, so git knows where to get everything. You do this using `git remote add <SomeLabel> <SomeURL>` If you want to pull my start menu clock branch for example, you'd run `git remote add Pawkkie https://github.com/Pawkkie/pokeemerald-expansion`. I should note that `<SomeLabel>` can be whatever you'd like, it's just a label you can use to refer to that specific repo. Generally making labels match the author's name is a good idea, as authors frequently have several branches in the same repo and it saves you running this command every time or forgetting what label you've attached to a specific person.
+
+Second, you need to pull the particular branch you want from that repository, using `git pull <SomeLabel> <BranchName>`. In the same example of my start menu clock branch, this would look like `git pull Pawkkie start-menu-clock`. The branch names are listed on the author's repo page in a dropdown list just below the repo title for you to reference.
+
+If you want to add an additional feature branch from the same author, you don't need to run the first command again as you've already established a connection between your repo and theirs. For example if you also wanted my ability changer branch after merging the start menu clock, you could just run `git pull Pawkkie ability-changer` without having to do the `git remote add` again.
+
+Note that once you've pulled the branch this way, you may have [Merge Conflicts]() to solve. Once you've solved them (if there were any), you'll then need to push your changes to your remote repo as you would normally.
 
 # Merge Conflicts
 
