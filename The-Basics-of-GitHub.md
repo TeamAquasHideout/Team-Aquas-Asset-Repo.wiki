@@ -11,30 +11,25 @@ Now that you have a GitHub account, navigate to the repository you would like to
 ![image](https://github.com/Pawkkie/pokeemerald-expansion/assets/61265402/60d8619d-94e7-4c60-a918-385be57c7bac)
 
 ## What's A Fork?
-A fork is a new repository that shares code (and also visibility settings, though this likely doesn't matter to you) with the original repository, known as the "upstream" repository. Forking a repository means that your fork stays connected with the upstream repository; think of it like you're establishing a new town (your fork) down the river from a major city (the upstream repo). Much like the original repo is referred to as the "upstream" repo, your repo is referred to as "downstream" from the original repo. You may see contributors to pokeemerald-expansion or any of these other repos talking about how a change "will affect downstream users" or something similar, and that means they're thinking about you!
+A fork is your personal copy of this repository. You're in control of it and can change whatever you want about it without affecting the repository you forked. A fork is a new repository that shares code (and also visibility settings, though this likely doesn't matter to you) with the original repository, known as the "upstream" repository. Forking a repository means that your fork stays connected with the upstream repository; think of it like you're establishing a new town (your fork) down the river from a major city (the upstream repo). Much like the original repo is referred to as the "upstream" repo, your repo is referred to as "downstream" from the original repo. You may see contributors to pokeemerald-expansion or any of these other repos talking about how a change "will affect downstream users" or something similar, and that means they're thinking about you!
 
-Much like the town and the city being connected by a river, your fork and the base repo are also connected. You'll get a message at the top of your repo that keeps you updated with how many commits ahead of the base repo you are (these are changes you're adding that aren't in the base repo), and also how many commits behind you are (these are changes to the base repo that you haven't added yet. This generally means it's time to update your repo. See [Updating Your Fork]() for how to do that.
+Much like the town and the city being connected by a river, your fork and the upstream repo are also connected. You'll get a message at the top of your repo that keeps you updated with how many commits ahead of the base repo you are (these are changes you're adding that aren't in the base repo), and also how many commits behind you are (these are changes to the base repo that you haven't added yet). Having a "commits behind" message generally means it's time to update your repo with the upstream changes if you'd like to stay up to date. See [Updating Your Fork]() for how to do that.
 
 The commit message will look something like this:
 
 ![CommitsAhead](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b4c64bc5-3583-4811-9e96-d2b3444f7871)
 
-The main benefit of forking for our purposes is that it's much easier to both update your repo with changes to the base repo, and also contribute changes from your repo to the base repo if you later decide you'd like to do so. Updating will be a very manual process otherwise.
-
-## Updating Your Fork
-
-# Using an Existing Project
-
-# Basic Features Overview
-
+The main benefits of forking for our purposes are that it's very easy to update with new contributions the repository receives, and it's very easy to submit your own contributions to the upstream repository. Updating will be a very manual process otherwise, and contributing to the upstream repository will be impossible if you decide to later on.
 
 # Getting Your Fork On Your Machine
 Now that you've got your own copy of the repository hosted on your GitHub, you'll want a copy on your machine so you can grab files from it whenever you like. Open up GitHub Desktop and click on the "Add" button underneath Current Repository at the top right. Choose "Clone an existing repository," then choose the fork you just made from the options menu. Specify a local path to whatever folder you'd like to build the repository in, and then click "Clone." Once it's finished, you'll have a local copy of the fork you just made.
-
-# What's A Fork And Why Is It Useful?
-A fork is your personal copy of this repository. You're in control of it and can change whatever you want about it without affecting this repository. In this case, a fork is useful in two main ways: it's very easy to update with new contributions the repository receives, and it's very easy to submit your own contributions to the main repository.
 
 ## Updating Your Fork
 This repository is unusual when compared to the decomps in the sense that if you don't delete anything, you should never have merge conflicts. This'll make updating super easy. Click on the "Sync fork" button in the top right on GitHub to update your fork from there with anything that's changed with the main repository, or run `git merge upstream/main` from your terminal, whichever you prefer. If for whatever reason there are any conflicts, you'll have to run `git merge upstream/main` from the terminal instead.
 
 If you run "Sync fork", you'll have to click the "Fetch origin" button in GitHub Desktop so you can move the updates from your fork that's hosted on GitHub to your local copy. If you instead run the merge from the terminal, you'll have to `commit` those changes in GitHub Desktop, which I'll cover in the next section.
+
+# Using an Existing Project
+
+# Basic Features Overview
+
