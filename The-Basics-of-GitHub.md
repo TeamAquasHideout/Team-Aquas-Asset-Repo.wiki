@@ -38,6 +38,10 @@ For now, the key takeaway is that making commits is super important. Make them m
 
 I've made new commits just to update comments before. Having too many is not really an issue. Having too *few* certainly can be.
 
+To make a new commit, open up GitHub Desktop. I generally just leave GitHub Desktop open all the time while I'm working on my project. If you've made any changes since the last commit, they'll be displayed for you. Here's an example.
+
+![NewCommit](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/c80b1d3e-0574-4259-b1e4-8cf0edc0a8ad)
+
 ### Pushing
 
 ### Pulling
