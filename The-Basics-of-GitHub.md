@@ -48,6 +48,12 @@ If you want to discard all of your changes, you can right click on the "X change
 
 If you're happy with your commit, then click the blue "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches]() section.
 
+If you decide you actually don't want your commit to get pushed to your remote repo after you've already made it (this happens most commonly after finishing resolving merge conflicts and finding you still broke your codebase), no need to worry! You can go into the History tab, right click the offending commit, and select "Undo commit". 
+
+![UndoCommit](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/dba99356-b941-49b2-bc86-60b0eaadc338)
+
+You can only do this before pushing, as after pushing you'll have to either revert the commit (make a new commit undoing the prior commit) or reset to a particular commit (obliterate any history past a certain point you'd like to restart from), which will be covered in the [Overview of Useful Git Commands]() section.
+
 ### Pushing
 In short, pushing is how you move new commits from the local copy of your repository to the remote copy of your repository. Generally, your workflow with git will involve making a commit for the new changes you've done once you're happy with them, and then immediately pushing them to the remote repository hosted on GitHub. Remember, the remote repo hosted on GitHub is the *master copy*, your local one is just a clone. If you don't move commits from your local copy to the remote copy, your project won't have the new changes you've made.
 
@@ -80,9 +86,36 @@ Second, you need to pull the particular branch you want from that repository, us
 
 If you want to add an additional feature branch from the same author, you don't need to run the first command again as you've already established a connection between your repo and theirs. For example if you also wanted my ability changer branch after merging the start menu clock, you could just run `git pull Pawkkie ability-changer` without having to do the `git remote add` again.
 
-Note that once you've pulled the branch this way, you may have [Merge Conflicts]() to solve. Once you've solved them (if there were any), you'll then need to push your changes to your remote repo as you would normally.
+Note that once you've pulled the branch this way, you may have [Merge Conflicts]() to solve. Once you've solved them (if there were any), you'll then need to push your changes to your remote repo as you would normally. GitHub Desktop will prompt you to accept the merge if there are no conflicts and warn you if there are, and once you accept them and make the commit you'll be good to go.
+
+Note also that if you want to remove the connection for whatever reason, you can run `git remote rm <SomeUrl>` or `git remote rm <SomeLabel>`, both work.
 
 # Merge Conflicts
+Merge conflicts are what happens when git can't automatically figure out how to put two codebases together. They're exceedingly common, and if you're pulling new feature branches or updating your repo with upstream changes you'll likely run into them at some point. There's no one-size-fits-all solution to resolving merge conflicts, and questions around resolving them are some of the most common fielded in any of the romhacking Discord servers.
+
+This section will not cover actually solving the conflicts individually as they could be anything, but it *will* cover how to set yourself up to solve them yourself in brief.
+
+Once you attempt to pull or merge something that generates conflicts, your terminal will tell you that they happened and what files they happened in. This is useful to give you a quick heads up for how extensive the conflicts might be, or at least how wide ranging. Here's a section of an especially bad case just for demonstration.
+
+![Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/2c87a255-2917-4651-883c-c941d2714ca7)
+
+Each of the CONFLICT lines indicate a conflict in a particular file.
+
+There's no need to panic in cases like this, all your work is safe. Your master copy is on the remote, remember? Nothing will happen to it until you push something, and you can't push anything if there are conflicts. The worst thing that happens is you have to cancel the merge, or you think you resolve the merge, commit it, build the game to test and learn that it actually broke something, and have to get rid of the commit before pushing it. Even if you do merge in dozens of bad changes and commit them by accident that are commands to bail you out, though this is less common. Check [Overview of Useful Git Commands] for details.
+
+We'll look at how you can check what these conflicts are in a second, but first check out GitHub Desktop. It may take a second to load all the changes, and then it'll give you some popups.
+
+![GitHub Desktop Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/5b33dd49-0126-4f77-9482-2ad9a807b6ff)
+
+Much like what the terminal said, this is a list of files that have conflicts in them. Assuming you're using VSCode, you can open it up and click on the Version Control tab to go through the details. Note that if you decide to bail at this point, you can just click the "Abort merge" button in GitHub Desktop, and it'll get rid of everything for you.
+
+![VSCode Version Control](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/2564de9e-a8b8-4226-bad6-751edd8804d3)
+
+You can see a list of all the files that have conflicts, and then a list of all the files that have changes as a result of the merge but don't have conflicts. This screenshot is just a section of the list of conflicts. If you click on one of the listed files VSCode will take you there, and you can use the arrows in the top right to move up and down between individual conflicts. You can also click the "Resolve in Merge Editor" button, which gives you a pane on the left of the incoming changes, a pane on the right of your current codebase, and a pane at the bottom showing your merged version, which is super useful.
+
+You'll then need to do the actual merge conflict resolution, which will vary enormously depending on what you're doing. Once you're done, you can tab back over to GitHub Desktop, which will tell you that all your conflicts have been resolved and you're ready to merge.
+
+Before doing so, I'd recommend recompiling the game, as just because your merge conflicts are resolved doesn't mean the game will compile correctly. If it doesn't, fix the compiler's errors first, then go back to GitHub Desktop. It'll prompt you to accept the merge, which you do; then it'll list all of the changes you made to fix the compiler, which you'll have to commit (I usually use a summary message like "Fixing compiler errors for recent merge" or something) as well. Then push everything, and you're good to!
 
 # Branches
 
