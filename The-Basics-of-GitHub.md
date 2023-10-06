@@ -166,7 +166,9 @@ Pull
 * Pulls commits from remote repo to local repo 
 
 Checkout
-* `git checkout <Commit>`
+* `git checkout <Branch>`
+* Lets you check out Branch in your local repository. You can switch back to your working branch afterwards.
+* This is extremely useful when trying to identify which commit introduced a bug. If you `git checkout <Commit#>`, your local repo will load exactly the state the repo was in at the time you made that commit. You can then recompile the game and test if the bug still exists; if it does, you need to go back to an older commit and check again. Doing this iteratively will eventually identify exactly the commit that introduced the issue, so you have a much narrower scope of where to look to try to fix it.
 
 Revert
 
