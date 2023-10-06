@@ -120,18 +120,43 @@ You'll then need to do the actual merge conflict resolution, which will vary eno
 Before doing so, I'd recommend recompiling the game, as just because your merge conflicts are resolved doesn't mean the game will compile correctly. If it doesn't, fix the compiler's errors first, then go back to GitHub Desktop. It'll prompt you to accept the merge, which you do; then it'll list all of the changes you made to fix the compiler, which you'll have to commit (I usually use a summary message like "Fixing compiler errors for recent merge" or something) as well. Then push everything, and you're good to!
 
 # Branches
+From GitHub's documentation, "Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository. You always create a branch from an existing branch. Typically, you might create a new branch from the default branch of your repository."
+
+Branches are especially useful if you want to work on something that will likely take several commits to put together completely without messing up your main project before it's finished. You can make a new branch, do the interim commits and development there, and then merge it into your main branch when you're finished.
+
+Branches are also the way you can use Pull Requests to contribute to the upstream repository you're working off of if you like. You make a new branch in your repository that's based off of the appropriate branch of the upstream repository, add in your new feature, and then submit a pull request to that upstream repository using the new branch with the feature you're adding isolated.
+
+If this sounds a bit advanced or over your head, don't worry about it. You never need to use branches, and if contributing is something you're interested in and you can't figure out how to set up a pull request properly, just ask in the appropriate community you're looking to contribute to.
+
+This section will very briefly cover how you can make a branch and how you can merge changes from one branch into another.
+
+## Making A Branch
+
+## Merging Across Branches
 
 # Overview of Useful Git Commands
 This is not meant to be an exhaustive list of all git commands, nor is it meant to be holistic documentation of the ones presented. This is just meant to let you know that these commands exist, what they're used for, and provide an example of the command you can run. Reading further documentation if you're interested in more niche, detailed, or varied uses is strongly recommended.
 
+Please read the [Making Changes To Your Repo: Commit, Push, and Pull] for details on those commands, as they're fundamental for using git at all.
+
 Commit
-* git commit -a -m "<Commit Label>"
+* `git commit -a -m "<Commit Label>"`
+* Adds and commits a change
 
 Push
-pull
-checkout
-revert
-reset
+* `git push`
+* Pushes commits from local repo to remote repo
+
+Pull
+* `git pull`
+* Pulls commits from remote repo to local repo 
+
+Checkout
+* `git checkout <Commit>`
+
+Revert
+
+Reset
 
 # Common Errors
 
