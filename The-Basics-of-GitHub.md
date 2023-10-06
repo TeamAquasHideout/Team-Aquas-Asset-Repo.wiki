@@ -89,7 +89,7 @@ Once you've provided the filepath, click "Add repository". GitHub Desktop will l
 
 ![CreateAFork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/59fbd82c-a24b-49f3-94ec-d56d42d3f8bb)
 
-Click "Create a fork", and in the following dialogue select "Fork this repository". You should then be able to go through dialogue boxes very similar to the [Making A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#making-a-fork) section to get your fork set up.
+Click "Create a fork", and in the following dialogue select "Fork this repository". Then select "For my own purposes" in the "How are you planning to use this fork" dialogue, and click continue. That's it, you're done! You'll then need to commit all of the changes you've made before using Git all at once. You can read how to make a commit in the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull) section.
 
 # Updating Your Fork
 As mentioned earlier, updating your fork with upstream changes is a lot more automatic with git than without. You'll still run into [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) at some point, so feel free to read that section too. 
