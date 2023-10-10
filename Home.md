@@ -23,10 +23,10 @@ Tutorial aimed at brand new GitHub users who want to incorporated GitHub into th
 
 ### The Poryverse
 * [Porymap](https://github.com/huderlem/porymap)
+* [Poryscript](https://github.com/huderlem/poryscript)
 * [Porymoves](https://github.com/AsparagusEduardo/PoryMoves)
 * [Porytiles](https://github.com/grunt-lucas/porytiles)
 * [Porydelete](https://github.com/Voluptua/porydelete/tree/0.2.0)
-* [Poryscript](https://github.com/huderlem/poryscript)
 
 ### Discords
 * [Team Aqua's Hideout](https://discord.gg/hX3a63RYzZ)
