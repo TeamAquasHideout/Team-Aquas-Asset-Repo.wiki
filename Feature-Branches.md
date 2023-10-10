@@ -94,17 +94,72 @@ Changing BASE_SHADOW_INTENSITY will let you get darker or lighter shadows. The o
 Github Repo: https://github.com/ShinyDragonHunter/pokeemerald
 
 ### [DayNight](https://github.com/ShinyDragonHunter/pokeemerald/tree/DayNight)
-Updated Sierra's DayNight branch to be compatible with pokeemerald.
-Please fix the palettes for water, by default they turn yellow at night.
+Updated Sierra's DayNight branch to be compatible with pokeemerald. This branch requires some additional setup depending on your use case.
 
 ![Morning](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/aa3ce308-a9e6-4379-b281-8961d8b1999e)
 ![Day](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6f9b0cd5-0139-4305-80d8-103137d3fdf9)
 ![Night](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/e8acbcef-bfdb-4767-b0a8-1dcd9116cfd5)
 
-Yellow water fix:
+**Yellow Water Fix:**
+
 The DNS adds the yellow lighting by overriding a palette slot, in this case the slot for the blue used in windows and also the water.
 There's an equivalent blue in another palette, so you just change the tiles you want to stay blue to use the other palette.
 ![FixingYellow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/e8b7afff-fe70-4d4a-96d0-ad9b59a8cdf4)
+
+**Dynamic Palettes Compatibility:**
+
+There are some functionality conflicts when integrating this DNS with dynamic palettes that need to be sorted out. I'd (Pawkkie) recommend using an updated version of the Exposeed dynamic palettes for now, and I'm personally using AsparagusEduardo's updated version [here](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), and [here's](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) my commit merging it into my project initially.
+
+In `field_effect_scripts.s`:
+```diff
+gFieldEffectScript_SandPile::
+-	field_eff_loadfadedpal_callnative gSpritePalette_GeneralFieldEffect0, FldEff_SandPile
++	field_eff_loadfadedpaldaynight_callnative gSpritePalette_GeneralFieldEffect0, FldEff_SandPile
+	field_eff_end
+```
+
+In `event_object_movement.c`:
+```diff
+static u8 LoadSpritePaletteIfTagExists(const struct SpritePalette *spritePalette)
+{
+    if (IndexOfSpritePaletteTag(spritePalette->tag) != 0xFF)
+        return 0xFF;
+-    return LoadSpritePalette(spritePalette);
++    return LoadSpritePaletteDayNight(spritePalette);
+}
+```
+
+In `field_effect_helpers.c`:
+```diff
+void LoadSpecialReflectionPalette(struct Sprite *sprite)
+{
+    u32 R, G, B, i;
+	u16 color;
+	u16* pal;
+	struct SpritePalette reflectionPalette;
+	
+	CpuCopy16(&gPlttBufferUnfaded[0x100 + sprite->oam.paletteNum * 16], gReflectionPaletteBuffer, 32);
+	pal = gReflectionPaletteBuffer;
+	for (i = 0; i < 16; ++i)
+	{
+		color = pal[i];
+		R = GET_R(color) + 8;
+		G = GET_G(color) + 8;
+		B = GET_B(color) + 16;
+		if (R > 31) R = 31;
+		if (G > 31) G = 31;
+		if (B > 31) B = 31;
+		pal[i] = RGB(R, G, B);
+	}
+	reflectionPalette.data = gReflectionPaletteBuffer;
+	reflectionPalette.tag = GetSpritePaletteTagByPaletteNum(sprite->oam.paletteNum) + 0x1000;
+-	LoadSpritePalette(&reflectionPalette, TRUE);
++	LoadSpritePaletteDayNight(&reflectionPalette, TRUE);
+	sprite->oam.paletteNum = IndexOfSpritePaletteTag(reflectionPalette.tag);
+	UpdatePaletteGammaType(sprite->oam.paletteNum, GAMMA_ALT);
+	UpdateSpritePaletteWithWeather(sprite->oam.paletteNum);
+}
+```
 
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
