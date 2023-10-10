@@ -6,7 +6,7 @@ Welcome to the Team-Aquas-Asset-Repo wiki!
 
 [Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
 
-## Useful Links
+## Other Useful Links
 ### Design Aids
 * [Pokémon Offensive / Defensive Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
 * [PokéTools StarDex Pokédex Typing Analyzer](https://bitcrush.org/poketools/)
@@ -22,3 +22,7 @@ Welcome to the Team-Aquas-Asset-Repo wiki!
 * [Porydelete](https://github.com/Voluptua/porydelete/tree/0.2.0)
 * [Poryscript](https://github.com/huderlem/poryscript)
 
+### Discords
+* [Team Aqua's Hideout](https://discord.gg/hX3a63RYzZ)
+* [RHH](https://discord.com/invite/6CzjAG6GZk ) (pokeemerald-expansion)
+* [pret](https://discord.gg/d5dubZ3) (base decomps)
