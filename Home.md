@@ -9,7 +9,7 @@ Instructions for how to set up a local copy of the asset repository, how to keep
 List of feature branches by author, as well as descriptions / pictures / video of what they do and how to use them, as applicable. If you'd like to contribute your branches to the wiki, send a message in our [Discord server](https://discord.gg/hX3a63RYzZ) or PM @pawkkie on Discord directly.
 
 ### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
-Tutorial aimed at brand new GitHub users who want to incorporated GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
+Tutorial aimed at brand new GitHub users who want to incorporate GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
 
 
 ## Other Useful Links
