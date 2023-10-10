@@ -9,7 +9,7 @@ The Feature Branches are organized by developers, and each feature branch links 
 
 
 # How do I pull a feature branch?
-You use git remote and pull command to pull in a feature branch.
+You use `git remote add` and `git pull` commands to pull in a feature branch.
 
 That is,
 `git remote add Pawkkie https://github.com/Pawkkie/pokeemerald-expansion`
