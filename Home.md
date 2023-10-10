@@ -2,11 +2,15 @@ Welcome to the Team-Aquas-Asset-Repo wiki!
 
 ## Wiki Pages
 
-[Setting Up, Updating, and Contributing to the Repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Setting-Up,-Updating,-and-Contributing-to-the-Repository)
+### [Setting Up, Updating, and Contributing to the Repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Setting-Up,-Updating,-and-Contributing-to-the-Repository)
+Instructions for how to set up a local copy of the asset repository, how to keep it up to date, and how to contribute. No prior knowledge of anything is required, and this page can be referenced on its own.
 
-[The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
+### [Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
+List of feature branches by author, as well as descriptions / pictures / video of what they do and how to use them, as applicable. If you'd like to contribute your branches to the wiki, send a message in our [Discord server](https://discord.gg/hX3a63RYzZ) or PM @pawkkie on Discord directly.
 
-[Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
+### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
+Tutorial aimed at brand new GitHub users who want to incorporated GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
+
 
 ## Other Useful Links
 ### Design Aids
