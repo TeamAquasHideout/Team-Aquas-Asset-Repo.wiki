@@ -51,6 +51,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
   * merrp has branches that include several features all at once. Check their README for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
 
+- [**Dynamic Palettes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Dynamic-Palettes)
+  * [Exposeed's Original Dynamic Palettes (outdated)](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)
+  * [AsparagusEduardo's Updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals)
+
 # Feature Branch list
 
 ## Pawkkie
@@ -200,6 +204,10 @@ Without Modified Calc
 ### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
 
+## Dynamic Palettes
+There's been a lot of iteration on the publicly available dynamic palette system over the years. Here I'm going to link what I understand to be the [original](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals) by Exposeed, as they deserve credit, though it's quite outdated and I don't recommend its use. Instead I'd recommend using AsparagusEduardo's [updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), which is much more up to date. If you're having a hard time merging, here's [my commit](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) of merging it into my own project.
+
+Also, if you're using ShinyDragonHunter's update of Sierra's day / night system, you'll need to make some adjustments for compatibility. See [the Day/Night section]() for details.
 
 [2023-09-24 19-06-58.mp4](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/68ab73ab-918f-445b-ae93-b234d7ae5e69)
 
