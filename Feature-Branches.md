@@ -210,7 +210,7 @@ Adds the town map item functionality to the pokeemerald-expansion. Instead of br
 
 ## Dynamic Palettes
 
-From the [pokeemerald wiki](https://github.com/pret/pokeemerald/wiki/Feature-Branches#dynamic-ow-pals), "Adds a system to load and unload overworld palettes based on what is on screen, instead of keeping all overworld palettes loaded at once. This enables you to be much more flexible about overworld palettes.
+From the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki/Feature-Branches#dynamic-ow-pals), "Adds a system to load and unload overworld palettes based on what is on screen, instead of keeping all overworld palettes loaded at once. This enables you to be much more flexible about overworld palettes.
 
 Credits: Slawter666, Xhyzi, ShantyTown, ExpoSeed, UltimaSoul, ShinyDragonHunter"
 
