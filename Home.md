@@ -6,16 +6,16 @@ Welcome to the Team-Aquas-Asset-Repo wiki!
 
 [Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
 
-# Useful Links
-## Design Aids
+## Useful Links
+### Design Aids
 * [Pokémon Offensive / Defensive Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
 * [PokéTools StarDex Pokédex Typing Analyzer](https://bitcrush.org/poketools/)
 * [Porygion Playground](https://www.huderlem.com/porygion-playground/)
 
-## Patching / Making Patches
+### Patching / Making Patches
 * [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 
-## The Poryverse
+### The Poryverse
 * [Porymap](https://github.com/huderlem/porymap)
 * [Porymoves](https://github.com/AsparagusEduardo/PoryMoves)
 * [Porytiles](https://github.com/grunt-lucas/porytiles)
