@@ -17,6 +17,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 * [Pokémon Offensive / Defensive Type Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
 * [PokéTools StarDex Pokédex Typing Analyzer](https://bitcrush.org/poketools/)
 * [Porygion Playground](https://www.huderlem.com/porygion-playground/)
+* [Colour Blender](https://meyerweb.com/eric/tools/color-blend/#F5ECAF:CADFAA:1:hex)
 
 ### Patching / Making Patches
 * [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
