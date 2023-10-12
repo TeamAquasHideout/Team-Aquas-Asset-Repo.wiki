@@ -110,6 +110,69 @@ The DNS adds the yellow lighting by overriding a palette slot, in this case the 
 There's an equivalent blue in another palette, so you just change the tiles you want to stay blue to use the other palette.
 ![FixingYellow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/e8b7afff-fe70-4d4a-96d0-ad9b59a8cdf4)
 
+**Palette Overrides:**
+```
+const struct PaletteOverride gTilesetPalOverrides_Petalburg[] =
+{
+    {
+        .slot = 6,
+        .startHour = HOUR_NIGHT,
+        .endHour = HOUR_MORNING,
+        .palette = sTilesetPalOverride_Petalburg06_08,
+    },
+    {
+        .slot = 8,
+        .startHour = HOUR_NIGHT,
+        .endHour = HOUR_MORNING,
+        .palette = sTilesetPalOverride_Petalburg06_08,
+    },
+    OVERRIDES_END
+};
+```
+
+Basically, you need to make a palette override entry for the tileset.
+`.slot` is the tileset palette it's overriding, `startHour` is the starting hour of when the override is loaded, `.endHour` is the hour of which said override unloads and `.palette` is the palette itself.
+
+```
+JASC-PAL
+0100
+16
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+229 229 163
+196 196 106
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+```
+
+And with your override palette itself, whatever isn't 0 0 0, will be applied to the palette it's overriding.
+
+```
+const struct Tileset gTileset_Petalburg =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Petalburg,
+    .palettes = gTilesetPalettes_Petalburg,
+    .metatiles = gMetatiles_Petalburg,
+    .metatileAttributes = gMetatileAttributes_Petalburg,
+    .callback = InitTilesetAnim_Petalburg,
+    .paletteOverrides = gTilesetPalOverrides_Petalburg,
+};
+```
+
+And then you update the respective tileset header.
+
 **Dynamic Palettes Compatibility:**
 
 There are some functionality conflicts when integrating this DNS with dynamic palettes that need to be sorted out. I'd (Pawkkie) recommend using an updated version of the Exposeed dynamic palettes for now, and I'm personally using AsparagusEduardo's updated version [here](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), and [here's](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) my commit merging it into my project initially.
