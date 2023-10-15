@@ -228,6 +228,19 @@ void LoadSpecialReflectionPalette(struct Sprite *sprite)
 }
 ```
 
+**Tinting Battle Backgrounds**
+Add `#include "day_night.h" to the top of `src/battle_bg.c`, and then swap out `LoadCompressedPalette` for `LoadCompressedPaletteDayNight` in the appropriate `DrawMainBattleBackground` cases.
+
+Here's an example, again in the `DrawMainBattleBackground` function:
+```diff
+        case MAP_BATTLE_SCENE_NORMAL:
+            LZDecompressVram(sBattleTerrainTable[gBattleTerrain].tileset, (void *)(BG_CHAR_ADDR(2)));
+            LZDecompressVram(sBattleTerrainTable[gBattleTerrain].tilemap, (void *)(BG_SCREEN_ADDR(26)));
+ -           LoadCompressedPalette(sBattleTerrainTable[gBattleTerrain].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+ +           LoadCompressedPaletteDayNight(sBattleTerrainTable[gBattleTerrain].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+            break;
+```
+
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
 
