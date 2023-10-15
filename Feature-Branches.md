@@ -21,7 +21,7 @@ Here, you can replace `Pawkkie` and his GitHub link with other feature branch de
 Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and remote) you want, from any GitHub, but they should be added as a remote.
 
 
-# Feature Branch Quick Lookup
+# Feature Branch List
 - [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
@@ -55,10 +55,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Exposeed's Original Dynamic Palettes (outdated)](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)
   * [AsparagusEduardo's Updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals)
 
-- [**Yak Attack**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Dynamic-Palettes)
+- [**Yak Attack**](https://github.com/Petuuuhhh/pokeemerald)
   * [Vanilla port of pokeemerald-expansion 1.6.1's CalculateMoveDamage](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
 
-# Feature Branch list
+# Feature Branch Details
 
 ## Pawkkie
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
