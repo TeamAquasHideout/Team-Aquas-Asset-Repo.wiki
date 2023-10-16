@@ -303,7 +303,7 @@ Also, if you're using ShinyDragonHunter's update of Sierra's day / night system,
 
 ## KyuZee
 ### Speed Up Held Item Animation
-This isn't a branch, just a quick change. This speed up the animation by just using the last part of it rather than the entire thing, as seen below.
+This isn't a branch, just a quick change. This speeds up the animation by just using the last part of it rather than the entire thing, as seen below.
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/5fed025c-e187-411e-8a62-84718b7ff80f
 
