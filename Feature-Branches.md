@@ -58,6 +58,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Yak Attack**](https://github.com/Petuuuhhh/pokeemerald)
   * [Vanilla port of pokeemerald-expansion 1.6.1's CalculateMoveDamage](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
 
+- [**KyuZee**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KyuZee)
+  * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#speed-up-held-item-animation)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -297,5 +300,37 @@ Credits: Slawter666, Xhyzi, ShantyTown, ExpoSeed, UltimaSoul, ShinyDragonHunter"
 There's been a lot of iteration on the publicly available dynamic palette system over the years. Here I'm going to link what I understand to be the [original](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals) by Exposeed, as they deserve credit, though it's quite outdated and I don't recommend its use. Instead I'd recommend using AsparagusEduardo's [updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), which is much more up to date. If you're having a hard time merging, here's [my commit](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) of merging it into my own project.
 
 Also, if you're using ShinyDragonHunter's update of Sierra's day / night system, you'll need to make some adjustments for compatibility. See [the Day/Night section](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#daynight) for details.
+
+## KyuZee
+### Speed Up Held Item Animation
+This isn't a branch, just a quick change. This speed up the animation by just using the last part of it rather than the entire thing, as seen below.
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/5fed025c-e187-411e-8a62-84718b7ff80f
+
+To implement the change, in `data/battle_anim_scripts.s`:
+```diff
+General_HeldItemEffect:
+	loadspritegfx ANIM_TAG_THIN_RING
+-	loadspritegfx ANIM_TAG_SPARKLE_2
+	delay 0
+-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
+-	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
+-	waitforvisualfinish
+-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
+-	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
+-	waitforvisualfinish
+-	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
+-	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
+-	waitforvisualfinish
+-	playsewithpan SE_M_MORNING_SUN, SOUND_PAN_ATTACKER
+-	call GrantingStarsEffect
+-	waitforvisualfinish
+	playsewithpan SE_SHINY, SOUND_PAN_ATTACKER
+	createsprite gSimplePaletteBlendSpriteTemplate, ANIM_ATTACKER, 2, F_PAL_ATTACKER, 3, 7, 0, RGB(17, 31, 25)
+	createsprite gThinRingExpandingSpriteTemplate, ANIM_ATTACKER, 3, 0, 0, 0, 0
+	waitforvisualfinish
+	end
+```
+
 
 
