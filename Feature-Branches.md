@@ -248,6 +248,14 @@ Here's an example, again in the `DrawMainBattleBackground` function:
             break;
 ```
 
+**Tinting Weather:**
+There are two changes that are needed to tint all weather, one to tint weather using unique palettes (sandstorm etc.) and one to tint weather using the generic fog palette (rain / snow / etc. all use this). Tinting the former is the usual swap; in `LoadCustomWeatherSpritePalette`, swap `LoadSpritePalette` for `LoadSpritePaletteDayNight`.
+
+Tinting the latter is a recent discovery at least to my (Pawkkie) and ShinyDragonHunter's knowledge, so we'd like to add a disclaimer that while I haven't found any issue since discovering it, some certainly may be present.
+
+In `field_weather.c`, add `#include da_night.h` to the top of the file. In `StartWeather`, change `CpuCopy32(gFogPalette, &gPlttBufferUnfaded[OBJ_PLTT_ID(index)], PLTT_SIZE_4BPP);` to `LoadPaletteDayNight(gFogPalette, OBJ_PLTT_ID(index), PLTT_SIZE_4BPP);`. Again if you find this results in any strange visual bugs, let us know! We aren't away of any at present but this is very new and relatively untested.
+
+
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
 
