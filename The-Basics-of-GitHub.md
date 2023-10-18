@@ -217,5 +217,3 @@ The details of how and why this error works are beyond the scope of this guide, 
 
 Fix:
 Run `git config --global pull.rebase false` to turn rebase merging off. This is a pretty common error when you're merging for the first time ever, and only needs to be run once. Once you've run this command, run the pull or merge command you ran previously again.
-
-# Retroactively Turning Project Repository Into A Fork
