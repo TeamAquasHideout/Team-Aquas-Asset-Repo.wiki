@@ -64,6 +64,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**redsquidz**](https://en.wikipedia.org/wiki/Squid)
   * [UI and Menu Help](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ui-and-menu-help)
 
+- [**Leonix**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
+  * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -411,4 +414,25 @@ General Resources:
 > If you've got your footing or prefer to poke around on your own, this is an excellent reference by MrGriffin which also serves as a sample ui. On the surface (in-game) it serves as a pokemon party selection screen, but in the code it can help you find your way around sprites, transitions, cursor movement, animated backgrounds, and other fun tricks. It even comes with some helpful hints along the way! Highly recommend.
 
 ***
+
+## Leonix
+# [Talk And Think Icon](https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink)
+T&T is a Feature Branch of Pokeemerald Expansion that adds 2 emotes to use before your msgbox!
+![alt text](https://i.imgur.com/R2k2Jxx.png) ![alt text](https://i.imgur.com/7KI6cVU.png)
+
+**How to use:**
+
+First you have to create the movement.
+Go in any scripts.inc file and do this:
+![alt text](https://i.imgur.com/Q5KirLJ.png)
+Then you have two methods to use the emote: 
+1) a combo of applymovement and msgbox, the good ol'method
+![alt text](https://i.imgur.com/01JTzam.png)
+          A bit long isn't it? lets see method 2
+2) Using the macro added by me in this Branch! its called msgboxEmote, and you can insert the values for the applymovement and msgbox directly here!
+![alt text](https://i.imgur.com/0y20PJ9.png)
+WOAH! Already done!
+For the first parameter you pass the id, the second one is the movement and the third one is the text!
+
+If you need support for this, want to give an opinion on this Branch for improvements or fixes or simply want to say hello, you can contact me in the discord DMs at the nickname theleonix or you can find me in the RH Hideout discord server!
 
