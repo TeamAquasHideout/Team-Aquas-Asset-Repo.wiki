@@ -252,6 +252,7 @@ Here's an example, again in the `DrawMainBattleBackground` function:
 ```
 
 **Tinting Weather:**
+
 There are two changes that are needed to tint all weather, one to tint weather using unique palettes (sandstorm etc.) and one to tint weather using the generic fog palette (rain / snow / etc. all use this). Tinting the former is the usual swap; in `LoadCustomWeatherSpritePalette`, swap `LoadSpritePalette` for `LoadSpritePaletteDayNight`.
 
 Tinting the latter is a recent discovery at least to my (Pawkkie) and ShinyDragonHunter's knowledge, so we'd like to add a disclaimer that while I haven't found any issue since discovering it, some certainly may be present.
