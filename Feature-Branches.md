@@ -416,7 +416,7 @@ General Resources:
 ***
 
 ## Leonix
-# [Talk And Think Icon](https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink)
+### [Talk And Think Icon](https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink)
 T&T is a Feature Branch of Pokeemerald Expansion that adds 2 emotes to use before your msgbox!
 ![alt text](https://i.imgur.com/R2k2Jxx.png) ![alt text](https://i.imgur.com/7KI6cVU.png)
 
