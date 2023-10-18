@@ -62,7 +62,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#speed-up-held-item-animation)
 
 - [**redsquidz**](https://en.wikipedia.org/wiki/Squid)
-  * [UI and Menu Help](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ui-and-window-help)
+  * [UI and Menu Help](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ui-and-menu-help)
 
 # Feature Branch Details
 
