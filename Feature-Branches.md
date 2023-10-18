@@ -349,7 +349,7 @@ General_HeldItemEffect:
 
 ### UI and Menu Help
 
-UI (user interface) and windows can be a pain in the butt, so I've collected some resources to aid in your learning endeavors! <!--As windows are a part of UI, I'll summarize the building of one at the highest, most general sense to help form a concept of the structure. Hopefully this will help guide your way through these resources.-->
+UI (user interface) and menus can be a pain in the butt, so I've collected some resources to aid in your learning endeavors! <!--As windows are a part of UI, I'll summarize the building of one at the highest, most general sense to help form a concept of the structure. Hopefully this will help guide your way through these resources.-->
 
 These do require some familiarity with how the code runs (namely, Tasks and Callbacks), so if you're just starting out, Grunt_Lucas has you covered! He's gone through the trouble of collecting some resources, which I'll be linking in his section. Now, without further ado and at your perusal...
 
