@@ -430,7 +430,7 @@ Then you have two methods to use the emote:
 1) a combo of applymovement and msgbox, the good ol'method
 ![alt text](https://i.imgur.com/01JTzam.png)
 
-          A bit long isn't it? lets see method 2
+A bit long isn't it? lets see method 2
 2) Using the macro added by me in this Branch! its called msgboxEmote, and you can insert the values for the applymovement and msgbox directly here!
 ![alt text](https://i.imgur.com/0y20PJ9.png)
 
