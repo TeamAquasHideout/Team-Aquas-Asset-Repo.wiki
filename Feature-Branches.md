@@ -393,13 +393,12 @@ DMA (Direct Memory Access):
  * https://www.coranac.com/tonc/text/dma.htm
  * https://ianfinlayson.net/class/cpsc305/notes/14-memory
 
-General Resources
+General Resources:
  * TONC GBA tutorial: https://www.coranac.com/tonc/text/toc.htm
  * Computer systems course with focus on GBA: https://ianfinlayson.net/class/cpsc305/
  * GBATEK reference docs: https://problemkaputt.de/gbatek.htm
  * Copetti GBA Architecture: https://www.copetti.org/writings/consoles/game-boy-advance/
 
-End of **Helpful Links!**
 ***
 </details>
 
