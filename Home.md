@@ -31,7 +31,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 
 ### Misc. Pokecommunity Tutorials
 * [Adding Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=455366)
-* [Remove "Green Flash' In Intro](https://www.pokecommunity.com/showpost.php?p=10529424)
+* [Remove "Green Flash" In Intro](https://www.pokecommunity.com/showpost.php?p=10529424)
 * [Tile Insertion And Animation](https://www.pokecommunity.com/showthread.php?t=422362)
 * [New Map Sections And Popups](https://www.pokecommunity.com/showthread.php?t=433496)
 
