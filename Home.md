@@ -29,7 +29,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 * [Porytiles](https://github.com/grunt-lucas/porytiles)
 * [Porydelete](https://github.com/Voluptua/porydelete/tree/0.2.0)
 
-## Misc. Pokecommunity Tutorials
+### Misc. Pokecommunity Tutorials
 * [Adding Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=455366)
 * [Remove "Green Flash' In Intro](https://www.pokecommunity.com/showpost.php?p=10529424)
 * [Tile Insertion And Animation](https://www.pokecommunity.com/showthread.php?t=422362)
