@@ -22,7 +22,7 @@ Your moves.h file should have something like this.
 
 #define MOVES_COUNT_GEN9 829
 ```
-Now, you want to your define your new move right below the last move, and increment `MOVES_COUNT_GEN9`
+Now, you want to your define your new move right below the last move, and increment `MOVES_COUNT_GEN9`.
 ```diff
 #define MOVE_PSYBLADE 827
 #define MOVE_HYDRO_STEAM 828
@@ -34,7 +34,7 @@ Now, you want to your define your new move right below the last move, and increm
 ## Move name
 Moves are given their names in [`src/data/text/move_names.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/src/data/text/move_names.h)
 
-Now, you can place it anywhere, but for the sake order, lets place it right under `MOVE_HYDRO_STEAM`
+Now, you can place it anywhere, but for the sake order, lets place it right under `MOVE_HYDRO_STEAM`.
 
 ```diff
 [MOVE_HYDRO_STEAM] = _("Hydro Steam"),
@@ -45,7 +45,7 @@ Now, you can place it anywhere, but for the sake order, lets place it right unde
 If you are using pokeemerald Expansion, you need to paste the same line again under the other definition of `[MOVE_HYDRO_STEAM] = _("Hydro Steam")` because of [expanded move names](https://github.com/rh-hideout/pokeemerald-expansion/blob/70985ed3d6898d8a5f34757485679843e9febbef/include/config/battle.h#L188), but its not a necessity.
 
 ## Move description
-Moves are given their description in [`src/data/text/move_descriptions.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/src/data/text/move_descriptions.h)
+Moves are given their description in [`src/data/text/move_descriptions.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/src/data/text/move_descriptions.h).
 
 ```diff
 static const u8 sHydroSteamDescription[] = _(
@@ -72,7 +72,7 @@ There are two types of data for moves.
 Battle data and Contest data.
 
 ### Battle data
-Battle data for moves is stored in [`src/data/battle_moves.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/src/data/battle_moves.h)
+Battle data for moves is stored in [`src/data/battle_moves.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/src/data/battle_moves.h).
 
 Let's define our move's data right under `MOVE_HYDRO_STEAM`
 ```diff
@@ -118,7 +118,7 @@ Now, if you don't care about contests at all, you can just do this.
 +[MOVE_JETSTREAM] = {0},
 ```
 
-But, if you do care for contests, you can give your move some data
+But, if you do care for contests, you can give your move some data.
 
 ```c
 [MOVE_JETSTREAM] =
@@ -130,7 +130,7 @@ But, if you do care for contests, you can give your move some data
     },
 ```
 
-You can also add `.comboMoves` such as `COMBO_STARTER_PECK` or `COMBO_STARTER_POUND` and many more, check [`include/constants/contest.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/include/constants/contest.h)
+You can also add `.comboMoves` such as `COMBO_STARTER_PECK` or `COMBO_STARTER_POUND` and many more, check [`include/constants/contest.h`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/include/constants/contest.h).
 
 ## Move animations
 Oh boy! Oh boy! Oh boy!
@@ -139,7 +139,68 @@ Move animations are a little complicated, and out of this tutorial's scope.
 
 But let's see the basics.
 
-You need to define your move animation right below the move you defined it under at the start. Definitions for animations go in [`data/battle_anim_scripts.s`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/data/battle_anim_scripts.s)
+This is the first time I've attempted anims too, so lets keep it small and simple.
+
+If you know about animations, please don't hesistate to update this part of the tutorial.
+
+You need to define your move animation right below the move you defined it under at the start. Definitions for animations go in [`data/battle_anim_scripts.s`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/data/battle_anim_scripts.s).
 
 ```diff
-.4byte Move_JETSTREAM
+.4byte Move_HYDRO_STEAM
++.4byte Move_JETSTREAM
+```
+Now let's create the animation.
+
+```asm
+Move_JETSTREAM::
+        loadspritegfx ANIM_TAG_AIR_WAVE_2
+	loadspritegfx ANIM_TAG_AIR_WAVE_2
+	loadspritegfx ANIM_TAG_EXPLOSION_2
+	call SetSkyBg
+	monbg ANIM_DEF_PARTNER
+	splitbgprio ANIM_TARGET
+	setalpha 12, 8
+	call AirProjectile
+	call AirProjectile
+	call AirProjectile
+	call AirProjectile
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 10, 1
+	call SonicBoomHit
+	waitforvisualfinish
+	clearmonbg ANIM_DEF_PARTNER
+	call UnsetSkyBg
+	blendoff
+	end
+
+AirProjectile:
+	playsewithpan SE_M_RAZOR_WIND2, SOUND_PAN_ATTACKER
+	createsprite gAirWaveCrescentSpriteTemplate, ANIM_ATTACKER, 2, 14, -12, 0, -12, 15, 0, 0
+	createsprite gAirWaveCrescentSpriteTemplate, ANIM_ATTACKER, 2, 26, 8, 12, 8, 15, 0, 0
+	delay 3
+	createsprite gSpriteTemplate_SpiritBreakExplode, ANIM_TARGET, 3, 0x40, 0x40, 0x16, 0x16
+	delay 4
+	return
+```
+Here, we load the sprite graphics of `ANIM_TAG_AIR_WAVE_2`, and `ANIM_TAG_EXPLOSION_2`.
+
+The background has been set to `SetSkyBg`.
+
+We are creating a new anim script for the main anim called `AirProjectile`.
+
+`AirProjectile` uses `gAirWaveCrescentSpriteTemplate` which needs `ANIM_TAG_AIR_WAVE_2`, and `gSpriteTemplate_SpiritBreakExplode` which needs `ANIM_TAG_EXPLOSION_2`.
+
+`ANIM_ATTACKER` means the user who uses the attack.
+
+`ANIM_TARGET` is the target to whom the attack is being used at.
+
+`delay` is the wait time.
+
+`return` goes back to the script that calls it.
+
+We then create a visual of the target shaking after getting hit, and I called the Sonic Boom effect `SonicBoomHit`, which needs `ANIM_TAG_AIR_WAVE`.
+
+After the visual, we use `waitforvisualfinish` which is self-explanatory.
+
+To remove the sky background, we call `UnsetSkyBg`.
+
+End the script with `end`.
