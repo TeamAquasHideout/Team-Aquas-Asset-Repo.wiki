@@ -2,7 +2,7 @@ This tutorial will show you how to make a new move.
 
 I'm using RHH's pokeemrald Expansion for this tutorial, but it should work similarly with pokeemerald, too.
 
-The only difference is how moves gettheir data in base pokeemerald.
+The only difference is how moves get their data in base pokeemerald.
 
 In Expansion, bitfields are used.
 
