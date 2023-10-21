@@ -90,19 +90,20 @@ Let's define our move's data right under `MOVE_HYDRO_STEAM`
         .zMoveEffect = Z_EFFECT_NONE,
     },
 
-+    [MOVE_HYDRO_STEAM] =
-+    {
-+        .effect = EFFECT_HYDRO_STEAM,
-+        .power = 80,
-+        .type = TYPE_WATER,
-+        .accuracy = 100,
-+        .pp = 15,
-+        .secondaryEffectChance = 0,
-+        .target = MOVE_TARGET_SELECTED,
-+        .priority = 0,
-+        .split = SPLIT_SPECIAL,
-+        .zMoveEffect = Z_EFFECT_NONE,
-+    },
++   [MOVE_JETSTREAM] =
++   {
++       .effect = EFFECT_HIT,
++       .power = 90,
++       .type = TYPE_FLYING,
++       .accuracy = 100,
++       .pp = 16,
++       .secondaryEffectChance = 0,
++       .target = MOVE_TARGET_SELECTED,
++       .priority = 0,
++       .split = SPLIT_SPECIAL,
++       .zMoveEffect = Z_EFFECT_NONE,
++       .highCritRatio = TRUE,
++   },
 +
 ```
 
