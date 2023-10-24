@@ -67,4 +67,5 @@ Please use the README_sample.md as a template to include alongside your own asse
 Send your asset or a link to it to the appropriate channel in [the Discord server](https://discord.gg/sNNCZxcXnA), and indicate that you'd like it added to the repository. One of the maintainers will add it the next time they're available to do so. Note that you must supply the following submission criteria:
 - Original creator of the source material
 - Your preferred username, if this is your asset / your edit / recolour / resize / etc.
-- Type of asset (song, overworld sprite, trainer portrait, etc.)
+- Type of asset (song, overworld sprite, trainer portrait, etc.
+- Ideally a README.md file matching the sample provided in the repository
