@@ -20,6 +20,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 * [Colour Blender](https://meyerweb.com/eric/tools/color-blend/#F5ECAF:CADFAA:1:hex)
 * [Pokemon Emerald Text Preview](https://meejle.github.io)
 * [Poryscript Text To Script Formatting Spreadsheet](https://docs.google.com/spreadsheets/d/1ddoAyFxiOY4c792pM1Gr6VNt3--rTuG9OktE4K_aMFE/edit#gid=2137446745)
+* [Poryscript Playground](https://www.huderlem.com/poryscript-playground/)
 
 ### Patching / Making Patches
 * [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
