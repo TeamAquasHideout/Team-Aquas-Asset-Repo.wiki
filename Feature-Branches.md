@@ -343,7 +343,6 @@ General_HeldItemEffect:
 	waitforvisualfinish
 	end
 ```
-***
 
 ## Leonix
 ### [Talk And Think Icon](https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink)
