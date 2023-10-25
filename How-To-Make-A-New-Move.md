@@ -1,3 +1,5 @@
+_PCG_
+
 This tutorial will show you how to make a new move.
 
 I'm using RHH's pokeemrald Expansion for this tutorial, but it should work similarly with pokeemerald, too.
