@@ -260,6 +260,10 @@ Tinting the latter is a recent discovery at least to my (Pawkkie) and ShinyDrago
 In `field_weather.c`, add `#include da_night.h` to the top of the file. In `StartWeather`, change `CpuCopy32(gFogPalette, &gPlttBufferUnfaded[OBJ_PLTT_ID(index)], PLTT_SIZE_4BPP);` to `LoadPaletteDayNight(gFogPalette, OBJ_PLTT_ID(index), PLTT_SIZE_4BPP);`. Again if you find this results in any strange visual bugs, let us know! We aren't away of any at present but this is very new and relatively untested.
 
 
+**Fixing Other Feature Branch OW Palettes (ghoul's Dexnav and Item Headers, etc.)
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/ff125723-bcb0-410f-be55-871fdc70aee3)
+
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
 
