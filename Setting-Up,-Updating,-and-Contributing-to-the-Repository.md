@@ -1,4 +1,6 @@
 # Setting Up The Repository
+_Pawkkie_
+
 You've got two options when it comes to setting up a copy of the repository, making an isolated local copy on your machine and making a fork of it on GitHub. I'll cover them separately.
 
 If you're already familiar with GitHub, I'd very strongly recommend just forking the repository. If you're not, I'd still recommend that, and a tutorial for how to do so will follow shortly.
