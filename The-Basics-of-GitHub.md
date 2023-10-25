@@ -1,4 +1,6 @@
 # Setting Up GitHub
+_Pawkkie_
+
 Before you start, you'll need to do a few things if you haven't already:
 - [Make a GitHub account](https://github.com/signup)
 - [Download GitHub Desktop](https://desktop.github.com) and sign in to your account
