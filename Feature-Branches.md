@@ -351,14 +351,25 @@ General_HeldItemEffect:
 ***
 
 ## Leonix
+
 ### [Talk And Think Icon](https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink)
+
 T&T is a Feature Branch of Pokeemerald Expansion that adds 2 emotes to use before your msgbox!
 ![alt text](https://i.imgur.com/R2k2Jxx.png) ![alt text](https://i.imgur.com/7KI6cVU.png)
 
-**How to use:**
+#### **How to use**
 
-First you have to create the movement.
+First you have to create some movement scripts for them.
 Go in any scripts.inc file and do this:
+```
+Talk:
+    emote_walking
+    step_end
+
+Think:
+    emote_thinking
+    step_end
+```
 ![alt text](https://i.imgur.com/Q5KirLJ.png)
 
 Then you have two methods to use the emote: 
