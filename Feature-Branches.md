@@ -370,15 +370,33 @@ Think:
     emote_thinking
     step_end
 ```
-![alt text](https://i.imgur.com/Q5KirLJ.png)
+<!-- ![alt text](https://i.imgur.com/Q5KirLJ.png) -->
 
 Then you have two methods to use the emote: 
-1) a combo of applymovement and msgbox, the good ol'method
-![alt text](https://i.imgur.com/01JTzam.png)
+
+1). a combo of applymovement and msgbox, the good ol'method
+```
+text::
+    lockall
+    applymovement 0, Talk
+    waitmovement 0
+    msgbox Lmao
+    releaseall
+    end
+```
+<!-- ![alt text](https://i.imgur.com/01JTzam.png) -->
 
 A bit long isn't it? lets see method 2
-2) Using the macro added by me in this Branch! its called msgboxEmote, and you can insert the values for the applymovement and msgbox directly here!
-![alt text](https://i.imgur.com/0y20PJ9.png)
+
+2). Using the macro added by me in this Branch! its called msgboxEmote, and you can insert the values for the applymovement and msgbox directly here!
+```
+text::
+    lockall
+    msgboxEmote 0, Talk, Lmao
+    releaseall
+    end
+```
+<!-- ![alt text](https://i.imgur.com/0y20PJ9.png) -->
 
 WOAH! Already done!
 For the first parameter you pass the id, the second one is the movement and the third one is the text!
