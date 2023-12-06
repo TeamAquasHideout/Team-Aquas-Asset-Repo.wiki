@@ -164,7 +164,9 @@ Remember, your local copy is not the master copy, the remote on GitHub is. Flipp
 
 Whenever you make a new branch, the popup will indicate that you need to name it and that it'll be based on whatever your currently checked out branch is. If you want to make a branch to develop a feature, you should base it off of your project's main branch. 
 
-If you want to make a branch to contribute to the upstream repository in a pull request, you'll want to base it on the appropriate branch of that repository; for example, pull requests for pokeemerald-expansion only go to the master branch if they're bugfixes, otherwise they go to upcoming. Make sure your new branch is based on the appropriate one.
+If you want to make a branch to share a new feature you've got working, informally called a feature branch, you'll want to base it on whatever the main branch of your upstream repository is. For example, my project is based on pokeemerald-expansion, so I'll want to make a new branch based on pokeemerald-expansion's master branch. You'll then have to add whatever you new feature to this new clean branch, and you're done!
+
+If you want to make a branch to contribute to the upstream repository in a pull request, you'll want to base it on the appropriate branch of that repository; for example, pull requests for pokeemerald-expansion only go to the master branch if they're bugfixes, otherwise they go to upcoming. Make sure your new branch is based on the appropriate one. Otherwise, this functions much like a feature branch, you're just then submitting that feature branch to the upstream repository in the form of a pull request.
 
 ## Merging Across Branches
 Merging across branches is as simple as running `git merge <BranchName>`, where BranchName is the branch you'd like to merge into your currently checked out branch. For example, if I had a separate branch called new-feature to work on a new feature that's now finished, I would switch back to my main branch, and then enter `git merge new-feature` to merge the changes over. Then I'd push those changes, and I could delete the new-feature branch if I wanted to now that I'm done with it.
