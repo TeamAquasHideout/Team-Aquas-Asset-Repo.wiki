@@ -1,8 +1,8 @@
 If you're looking for information about a specific feature branch, please refer instead to the [Feature Branch Wiki](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches).
 
 List of tutorials:
-* [UI and Menu Help Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-help-resources)
-* [How To Make A New Move](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
-* [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
-* [Adding A Status Effect](https://docs.google.com/document/d/1P-ZYki7g_0QYFszK5aQfetR3brFhoQEho2isDpo1zdE/edit#heading=h.q559j3b0ywtd)
-* [Create Written Mail In PC Mailbox](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Written-Mail-In-PC-Mailbox)
+* #### [UI and Menu Help Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-help-resources)
+* #### [How To Make A New Move](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
+* #### [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
+* #### [Adding A Status Effect](https://docs.google.com/document/d/1P-ZYki7g_0QYFszK5aQfetR3brFhoQEho2isDpo1zdE/edit#heading=h.q559j3b0ywtd)
+* #### [Create Written Mail In PC Mailbox](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Written-Mail-In-PC-Mailbox)
