@@ -8,24 +8,24 @@ You can define several mail texts as separate array elements.
 Of course, if the existing words are not sufficient for your case, then creating new words and phrases is easily possible in the easy_chat files. Just search for an existing term (like `EC_WORD_GIVES`) and take it from there.
 
 ```
-`const u16 sMail[][MAIL_WORDS_COUNT + 1] =`
-`{`
-    `{`
-        `EC_POKEMON_NATIONAL(KABUTOPS),`
-        `EC_WORD_GIVES,`
-        `EC_WORD_TIME,`
-        `EC_WORD_TO,`
-        `EC_WORD_ATTACK,`
-        `EC_WORD_EXCL,`
-        `EC_WORD_THINK,`
-        `EC_WORD_ABOUT,`
-        `EC_WORD_WHY,`
-        `EC_WORD_EXCL`
-    `},`
-    `{`
-        `next mail`
-    `}`
-`};`
+const u16 sMail[][MAIL_WORDS_COUNT + 1] =
+{
+    {
+        EC_POKEMON_NATIONAL(KABUTOPS),
+        EC_WORD_GIVES,
+        EC_WORD_TIME,
+        EC_WORD_TO,
+        EC_WORD_ATTACK,
+        EC_WORD_EXCL,
+        EC_WORD_THINK,
+        EC_WORD_ABOUT,
+        EC_WORD_WHY,
+        EC_WORD_EXCL
+    },
+    {
+        next mail
+    }
+};
 ```
 
 I did this in src/data/trade.h as a similar array `sIngameTradeMail` was already available there.
