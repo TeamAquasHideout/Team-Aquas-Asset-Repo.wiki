@@ -59,6 +59,7 @@ void CreateMail(void)
     mail->species = SPECIES_KABUTOPS;
     mail->itemId = ITEM_RETRO_MAIL;
 }
+```
 
 This code basically fills all variables of the Mail struct and writes it into the corresponding saveblock (where the game saves all the required data) object.
 By using `&gSaveBlock1Ptr->mail[PARTY_SIZE]` I am using an index > the party mons. This is important as the PC function for the mail box reads from slots 6-15. So you can have a **maximum of 10 mails** in the PC.
