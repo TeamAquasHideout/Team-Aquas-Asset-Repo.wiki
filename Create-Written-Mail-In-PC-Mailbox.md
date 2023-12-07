@@ -7,6 +7,7 @@ Each mail text is defined as an array of Easy Chat Words (see [Bulbapedia](https
 You can define several mail texts as separate array elements.
 Of course, if the existing words are not sufficient for your case, then creating new words and phrases is easily possible in the easy_chat files. Just search for an existing term (like `EC_WORD_GIVES`) and take it from there.
 
+```
 `const u16 sMail[][MAIL_WORDS_COUNT + 1] =`
 `{`
     `{`
@@ -25,6 +26,7 @@ Of course, if the existing words are not sufficient for your case, then creating
         `next mail`
     `}`
 `};`
+```
 
 I did this in src/data/trade.h as a similar array `sIngameTradeMail` was already available there.
 
