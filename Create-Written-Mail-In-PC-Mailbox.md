@@ -5,6 +5,7 @@ I will first show the solution to create the mails and add a little bit of detai
 ### Define mail text
 Each mail text is defined as an array of Easy Chat Words (see [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Easy_chat_system)).
 You can define several mail texts as separate array elements.
+Of course, if the existing words are not sufficient for your case, then creating new words and phrases is easily possible in the easy_chat files. Just search for an existing term (like `EC_WORD_GIVES`) and take it from there.
 
 `const u16 sMail[][MAIL_WORDS_COUNT + 1] =`
 `{`
