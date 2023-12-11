@@ -64,6 +64,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Leonix**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
   * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
 
+- [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
+  * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system-httpsgithubcommudskipper13pokeemeraldtreeoutfits-httpsgithubcommudskipper13pokeemeraldtreeoutfits-rhh)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -403,3 +406,18 @@ For the first parameter you pass the id, the second one is the movement and the 
 
 If you need support for this, want to give an opinion on this Branch for improvements or fixes or simply want to say hello, you can contact me in the discord DMs at the nickname theleonix or you can find me in the RH Hideout discord server!
 
+## mudskip
+
+Repo: https://github.com/mudskipper13/pokeemerald
+
+### Outfits System: https://github.com/mudskipper13/pokeemerald/tree/outfits, https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh
+
+This is an implementation of outfits system, that basically gives you the ability to change your look in-game. For anything else that is also added, check out the README of both branches.
+
+There's two branches I've provided, please use only _one_ of them. `outfits` for those who use normal [pokeemerald](<https://github.com/pret/pokeemerald>), and `outfits-rhh` for those who use [pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>)
+
+If there's anything, please reach out to me either in Team Aqua's Hideout server or DMs on Discord. My Discord is `mudskipper694313`.
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-409f-924a-d98be8361e5f
+
+(TODO: Add a guide for adding new outfit)
