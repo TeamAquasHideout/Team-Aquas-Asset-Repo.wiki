@@ -109,7 +109,7 @@ Changing BASE_SHADOW_INTENSITY will let you get darker or lighter shadows. The o
 ## ShinyDragonHunter
 Github Repo: https://github.com/ShinyDragonHunter/pokeemerald
 
-### [DayNight](https://github.com/ShinyDragonHunter/pokeemerald/tree/DayNight)
+### [Sierra's DayNight](https://github.com/ShinyDragonHunter/pokeemerald/tree/DayNight)
 Updated Sierra's DayNight branch to be compatible with pokeemerald. This branch requires some additional setup depending on your use case.
 
 ![Morning](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/aa3ce308-a9e6-4379-b281-8961d8b1999e)
