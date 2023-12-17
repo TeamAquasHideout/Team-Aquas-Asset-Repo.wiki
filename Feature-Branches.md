@@ -242,7 +242,7 @@ void LoadSpecialReflectionPalette(struct Sprite *sprite)
 
 **Tinting Battle Backgrounds:**
 
-Add `#include "day_night.h" to the top of `src/battle_bg.c`, and then swap out `LoadCompressedPalette` for `LoadCompressedPaletteDayNight` in the appropriate `DrawMainBattleBackground` cases.
+Add `#include "day_night.h"` to the top of `src/battle_bg.c`, and then swap out `LoadCompressedPalette` for `LoadCompressedPaletteDayNight` in the appropriate `DrawMainBattleBackground` cases.
 
 Here's an example, again in the `DrawMainBattleBackground` function:
 ```diff
