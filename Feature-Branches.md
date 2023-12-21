@@ -268,6 +268,27 @@ In `field_weather.c`, add `#include day_night.h` to the top of the file. In `Sta
 
 ![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/ff125723-bcb0-410f-be55-871fdc70aee3)
 
+**Fixing issues related to field effects palettes**
+
+![image](https://media.discordapp.net/attachments/419214240277200898/1181978962201677834/pokeemerald-1.png)
+
+In `ProcessImmediateTimeEvents` at `src/day_night.c`:
+
+```diff
+            if (gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN &&
+                gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_OUT)
+            {
+                s32 paletteIndex;
+
+                CpuCopy16(gPlttBufferUnfaded, gPlttBufferFaded, PLTT_SIZE);
+                for (paletteIndex = 0; paletteIndex < NUM_PALS_TOTAL; paletteIndex++)
++               {
+                    ApplyWeatherColorMapToPal(paletteIndex);
++                   UpdateSpritePaletteWithWeather(paletteIndex);
++               }
+            }
+```
+
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
 
