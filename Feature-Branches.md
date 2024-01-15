@@ -67,6 +67,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system-httpsgithubcommudskipper13pokeemeraldtreeoutfits-httpsgithubcommudskipper13pokeemeraldtreeoutfits-rhh)
 
+- [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
+  * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbob's-map-popups)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -442,3 +445,19 @@ If there's anything, please reach out to me either in Team Aqua's Hideout server
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-409f-924a-d98be8361e5f
 
 (TODO: Add a guide for adding new outfit)
+
+## RavePossum
+
+### [BSBob's Map Popups](https://github.com/ravepossum/pokeemerald/tree/bsbob_map_popups)
+
+![Map popup demonstration](https://raw.githubusercontent.com/ravepossum/pokeemerald/main/bsbob_map_popup.gif)
+
+This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com/nielsmittertreiner/pokeemerald/tree/vanadium). If you pull this, please credit him.
+
+- `map_name_popup.h` has configs for alpha blending the pop-ups as well as displaying 24 hour time on the clock.
+- You can easily add additional pop-up themes by doing the following:
+    1. Add your primary (top) pop-up image, secondary (bottom) pop-up image, and palette to the `graphics/map_popup/` folder.
+    2. In `map_name_popup.c`, add the theme to the `MapPopUp_Themes` enum.
+    3. Next, add your images and palettes with their file path following the example of the black theme right above `sRegionMapSectionId_To_PopUpThemeIdMapping`.
+    4. Finally, add your theme to the `switch` statement in `LoadMapNamePopUpWindowBgs(void)`.
+    5. Now just assign your theme to any map section you want it to be used for.
