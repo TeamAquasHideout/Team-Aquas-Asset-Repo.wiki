@@ -71,7 +71,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbob's-map-popups)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
-  * [Nico's COOL ui](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico's-cool-ui)
+  * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico's-cool-ui)
 
 # Feature Branch Details
 
@@ -468,5 +468,5 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 ## Nico
 
 ### [Nico's Cool UI](https://github.com/NicoSwag/pokeemerald-expansion/tree/nicos_cool_ui)
-![](https://imgur.com/LFXPKYP)
+<!-- ![alt text](https://imgur.com/LFXPKYP) -->
 A shiny new battle UI for the expansion. Includes single battles, double battles and safari. Free to use and edit with credits. I can't guarantee there won't be any issues with pulling this, and for anything feel free to contact `nico_swag` on Discord.
