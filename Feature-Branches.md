@@ -70,6 +70,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbob's-map-popups)
 
+- [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
+  * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico's-cool-ui)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -461,3 +464,9 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
     3. Next, add your images and palettes with their file path following the example of the black theme right above `sRegionMapSectionId_To_PopUpThemeIdMapping`.
     4. Finally, add your theme to the `switch` statement in `LoadMapNamePopUpWindowBgs(void)`.
     5. Now just assign your theme to any map section you want it to be used for.
+
+## Nico
+
+### [Nico's Cool UI](https://github.com/NicoSwag/pokeemerald-expansion/tree/nicos_cool_ui)
+![](https://imgur.com/LFXPKYP)
+A shiny new battle UI for the expansion. Includes single battles, double battles and safari. Free to use and edit with credits. I can't guarantee there won't be any issues with pulling this, and for anything feel free to contact `nico_swag` on Discord.
