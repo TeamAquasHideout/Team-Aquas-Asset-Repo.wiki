@@ -71,7 +71,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbob's-map-popups)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
-  * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico's-cool-ui)
+  * [Nico's COOL ui](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico's-cool-ui)
 
 # Feature Branch Details
 
