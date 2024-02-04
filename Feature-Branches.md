@@ -439,8 +439,12 @@ Repo: https://github.com/mudskipper13/pokeemerald
 
 ### Outfits System
 
+Branches:
+
 [pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/outfits)
+
 [pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh)
+
 
 This is an implementation of outfits system, that basically gives you the ability to change your look in-game. For anything else that is also added, check out the README of both branches.
 
