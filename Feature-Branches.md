@@ -1,5 +1,5 @@
 # What's the Feature Branch wiki?
-First, if you want to skip to the Feature Branches, [click here!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-quick-lookup)
+First, if you want to skip to the Feature Branches, [click here!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-list)
 
 This wiki page maintains a list of feature branches along with descriptions of what they are and links to the branches themselves. Feature branches are essentially publicly available pokeemerald or pokeemerald-expansion forks that have isolated new features, so they can be more easily incorporated into other projects. Please also see the lists of feature branches in the [Tutorials](https://github.com/pret/pokeemerald/wiki/Tutorials) and [Feature Branches](https://github.com/pret/pokeemerald/wiki/Feature-Branches) sections of the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki), as we won't be duplicating material here.
 
@@ -65,13 +65,13 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
-  * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system-httpsgithubcommudskipper13pokeemeraldtreeoutfits-httpsgithubcommudskipper13pokeemeraldtreeoutfits-rhh)
+  * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
 
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
-  * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbob's-map-popups)
+  * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
-  * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico's-cool-ui)
+  * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
 
 # Feature Branch Details
 
@@ -437,7 +437,10 @@ If you need support for this, want to give an opinion on this Branch for improve
 
 Repo: https://github.com/mudskipper13/pokeemerald
 
-### Outfits System: https://github.com/mudskipper13/pokeemerald/tree/outfits, https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh
+### Outfits System
+
+[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/outfits)
+[pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh)
 
 This is an implementation of outfits system, that basically gives you the ability to change your look in-game. For anything else that is also added, check out the README of both branches.
 
