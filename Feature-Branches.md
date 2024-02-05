@@ -69,6 +69,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
+  * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
   * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
@@ -471,6 +472,14 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
     3. Next, add your images and palettes with their file path following the example of the black theme right above `sRegionMapSectionId_To_PopUpThemeIdMapping`.
     4. Finally, add your theme to the `switch` statement in `LoadMapNamePopUpWindowBgs(void)`.
     5. Now just assign your theme to any map section you want it to be used for.
+
+### [HGSS Pokedex Darkest Mode](https://github.com/ravepossum/pokeemerald-expansion/tree/hgss_dex_darkest_mode)
+
+![Darkest mode screenshot](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/b022a5be-3e24-453f-bedb-229107877438)
+
+- **!! THIS IS ONLY FOR RHH's pokeemerald expansion !!**
+- This adds a *darkest* mode to the HGSS Pokedex and refactors the color modes of the HGSS dex to make it a bit easier to add new color schemes.
+- Simply pull the branch and change HGSS_COLOR_MODE to select the color you want. You could make it an in-game option pretty easily too.
 
 ## Nico
 
