@@ -1,5 +1,7 @@
 _PCG_
 
+Note: As of 2024/02/05 at the latest, this is outdated for pokeemerald-expansion 
+
 This tutorial will show you how to make a new move.
 
 I'm using RHH's pokeemrald Expansion for this tutorial, but it should work similarly with pokeemerald, too.
