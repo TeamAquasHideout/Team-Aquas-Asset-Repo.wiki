@@ -457,6 +457,12 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-
 
 (TODO: Add a guide for adding new outfit)
 
+### [Custom (Overworld) Message Box Design](https://github.com/mudskipper13/pokeemerald/tree/msgbox)
+
+This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs. Note that some texts in the vanilla game may get truncated as the result of decreasing the width size of the new message box; This is something that the user needs to fix on their end to avoid too much conflicts coming from the branch.
+
+I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits. Please let me know if you find issues by pinging/DM me (mudskipper694313) on Discord!
+
 ## RavePossum
 
 ### [BSBob's Map Popups](https://github.com/ravepossum/pokeemerald/tree/bsbob_map_popups)
