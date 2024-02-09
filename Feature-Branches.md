@@ -66,6 +66,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
+  * [Custom (Overworld) Message Box Design](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#custom-overworld-message-box-design)
 
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
@@ -459,7 +460,14 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-
 
 ### [Custom (Overworld) Message Box Design](https://github.com/mudskipper13/pokeemerald/tree/msgbox)
 
-This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs. Note that some texts in the vanilla game may get truncated as the result of decreasing the width size of the new message box; This is something that the user needs to fix on their end to avoid too much conflicts coming from the branch.
+This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs.
+
+Note that some texts from vanilla Emerald or the ones you made may get truncated as the result of decreasing the width size of the new message box; This is something that the user needs to fix on their end to avoid too much conflicts coming from the branch. However, if you are using poryscript and use `format()` for your texts (vanilla texts are not included as they're not originally in poryscript `format()`), this can be fixed automatically by editing the Makefile on this particular part:
+```diff
+-data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json
++data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json -l 198
+```
+This should prevent poryscript from accidentally truncating the texts that uses `format()`. As for those who don't use poryscript, you may have to go on your own there. ^^
 
 I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits. Please let me know if you find issues by pinging/DM me (mudskipper694313) on Discord!
 
