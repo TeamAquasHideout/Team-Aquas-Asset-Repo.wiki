@@ -75,6 +75,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
   * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
 
+- [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
+  * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -501,3 +504,17 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 ![](https://github.com/NicoSwag/pokeemerald-expansion/blob/nicos_cool_ui/pokeyaeeh-124.png)
 
 A shiny new battle UI for the expansion. Includes single battles, double battles and safari. Free to use and edit with credits. I can't guarantee there won't be any issues with pulling this, and for anything feel free to contact `nico_swag` on Discord.
+
+## wiz1989
+
+### [Castform Weather Change](https://github.com/wiz1989/pokeemerald-expansion-master/tree/castform_weather_change)
+
+Here is what's included:
+- new sprites for missing sandstorm form by @KyuZee
+- weather depending moves now trigger a weather change if the battler is Castform (having Forecast ability) and before executing the attack making them potential STAB moves (Thunder obsly not STAB as it triggers RAIN).
+  * Primal weather stops this feature
+  * Gastro Acid et al stop this feature
+  * Neutralizing Gas et al stop this feature
+- Solar Beam recognizes the self inflicted weather change and turns into a single-turn move
+- ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
+- updated stats and movesets for Castform to suit his new concept
