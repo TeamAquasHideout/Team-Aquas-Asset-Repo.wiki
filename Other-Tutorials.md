@@ -6,3 +6,4 @@ List of tutorials:
 * #### [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
 * #### [Adding A Status Effect](https://docs.google.com/document/d/1P-ZYki7g_0QYFszK5aQfetR3brFhoQEho2isDpo1zdE/edit#heading=h.q559j3b0ywtd)
 * #### [Create Written Mail In PC Mailbox](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Written-Mail-In-PC-Mailbox)
+* #### [Title Screen Text Graphic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Title-Screen-Text-Graphic)
