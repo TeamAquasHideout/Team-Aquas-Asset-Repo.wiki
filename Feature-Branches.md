@@ -78,6 +78,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
+- [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie))
+  * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable Shop Pricing)
+
 # Feature Branch Details
 
 ## Pawkkie
@@ -518,3 +521,20 @@ Here is what's included:
 - Solar Beam recognizes the self inflicted weather change and turns into a single-turn move
 - ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
 - updated stats and movesets for Castform to suit his new concept
+
+## Archie
+
+### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
+
+- Making shopkeepers sell the same item at different prices
+- Example use case:
+```
+    .align 2
+TestVariableMart:
+    .2byte ITEM_PROTEIN, 100
+    .2byte ITEM_CALCIUM, 120
+    release
+    end
+
+pokemart TestVariableMart, 1
+```
