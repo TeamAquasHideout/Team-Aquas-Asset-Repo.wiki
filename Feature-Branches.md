@@ -78,7 +78,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
-- [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie))
+- [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
   * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable Shop Pricing)
 
 # Feature Branch Details
