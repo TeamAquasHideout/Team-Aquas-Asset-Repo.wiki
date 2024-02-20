@@ -212,6 +212,15 @@ Reset
 * Resets your project to the exact state it was at Commit#, and obliterates the history and existence of any commits in between. If you're working on a solo project, this is usually not a big concern, I've used this personally a few times especially starting out. This is a huge deal in collaborative projects, if you're working on the same repo as others and are all contributing and you're using this guide you need to do more research beyond this bullet point.
 * Generally needs to be followed up with `git push -f origin <BranchName>`, which will generally also require you to enter your password 
 
+# Common Terms
+
+_RavePossum_
+
+- git: The software used to track all changes to your project. A modern miracle. We stan.
+- Local git repo: The project and all the code for pokeemerald you have stored on your machine.
+- Remote repo: A different git repo that yours gets connected to. Typically one stored online.
+- GitHub: A website where you can store a git repository online. This allows you to backup your code and share it with other people, or to work on your project with multiple devices.
+
 # Common Errors
 ## Divergent Branches
 Error:
