@@ -212,6 +212,26 @@ Reset
 * Resets your project to the exact state it was at Commit#, and obliterates the history and existence of any commits in between. If you're working on a solo project, this is usually not a big concern, I've used this personally a few times especially starting out. This is a huge deal in collaborative projects, if you're working on the same repo as others and are all contributing and you're using this guide you need to do more research beyond this bullet point.
 * Generally needs to be followed up with `git push -f origin <BranchName>`, which will generally also require you to enter your password 
 
+Log
+* `git log`
+* Displays a list of all commits. You can use the arrow keys to navigate or press Q to exit the log.
+* This has a number of flexible and useful arguments, like:
+    * `git log --since="<time>"` - shows all commits since a certain time. You can enter things like "2 days" or a certain date.
+    * `git log -n <#>` - shows the last # number of commits.
+    * `git log -S <string>` - only shows commits that add or remove code that matches the string.
+    * `git log --grep <string>` - only shows commits with a commit message that matches the string.
+    * `git log -- <file path or directory path>` - only shows commits that altered the given file or a file in the given directory. Note that this **must** be passed in as your last argument.
+* Also note that all of the arguments above can be mixed and matched to your heart's content. For example, the following command:  
+`git log --since="6 months" -n 3 -S Pokemon --grep Fixed -- src/`  
+ will retrieve the last:
+    * 3 commits 
+    * Made in the past 6 months 
+    * That changed a line of code with "Pokemon" in it
+    * That had a commit message with "Fixed" in it
+    * That changed a file in the `src/` directory.  
+
+Pretty neat, huh?
+
 # Common Terms
 
 _RavePossum_
