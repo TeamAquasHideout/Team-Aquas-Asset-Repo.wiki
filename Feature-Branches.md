@@ -524,6 +524,8 @@ Here is what's included:
 
 ## Archie
 
+### [EV/IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
+
 ### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
 
 - Making shopkeepers sell the same item at different prices
