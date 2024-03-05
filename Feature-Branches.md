@@ -29,7 +29,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Overworld Character Shadows](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#overworld-character-shadows)
 
 - [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
-  * [Sierra's DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierra's-daynight)
+  * [Sierra's DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierras-daynight)
   * [Gameboy Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gameboy-sounds)
   * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
 
