@@ -71,6 +71,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
   * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
+  * [pokefirered Debug Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
   * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
@@ -500,6 +501,13 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 - **!! THIS IS ONLY FOR RHH's pokeemerald expansion !!**
 - This adds a *darkest* mode to the HGSS Pokedex and refactors the color modes of the HGSS dex to make it a bit easier to add new color schemes.
 - Simply pull the branch and change HGSS_COLOR_MODE to select the color you want. You could make it an in-game option pretty easily too.
+
+### [pokefirered Debug Menus](https://github.com/ravepossum/pokefirered/wiki#full-debug-suite-debug_suite)
+
+![ow_debug_demonstration](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/fe818fda-706b-4d5e-bd55-1bdddb2a8125)
+
+- These are a port **for pokefirered** of the overworld debug, Pokemon debug, and battle debug menus from RHH's pokeemerald-expansion.
+- You can pull each menu individually or all 3 at once with the `debug_suite` branch.
 
 ## Nico
 
