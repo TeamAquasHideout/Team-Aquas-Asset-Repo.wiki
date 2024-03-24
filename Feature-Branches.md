@@ -22,6 +22,13 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 
 # Feature Branch List
+
+- [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
+  * [EV / IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
+  * [Full Screen Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
+  * [Fully Custom Starters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
+  * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
+
 - [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
@@ -61,12 +68,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
-- [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
-  * [EV / IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
-  * [Full Screen Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
-  * [Fully Custom Starters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
-  * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
-
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
   * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
   * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/No-Whiteout-After-Player-Loss)
@@ -86,6 +87,46 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 # Feature Branch Details
 
+## Archie
+
+GitHub Repo: https://github.com/TeamAquasHideout/pokeemerald
+
+### [EV/IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
+
+Adds a stat editor to the game that allows you to modify a Pokémon EVs and IVs
+
+![pic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/c4287a1b-709c-4a95-a79b-d3db23750eeb)
+
+### [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
+
+Adds a new start menu UI with gender color difference, clock and party menu
+
+![male](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/45d604d4-29bc-4187-aa50-921346c3697a)
+![female](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/107f6234-8cce-4415-acb0-e5d21cbae7a7)
+
+### [Fully Custom Starters](https://github.com/pret/pokeemerald/wiki/New-Birch's-Briefcase-With-Fully-Custom-Starters-by-Archie-and-Mudskip)
+
+Adds fully customizable starter optiosn and expands the number to 9!
+
+![multiplestarters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
+
+
+### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
+
+- Making shopkeepers sell the same item at different prices
+- Example use case:
+```
+    .align 2
+TestVariableMart:
+    .2byte ITEM_PROTEIN, 100
+    .2byte ITEM_CALCIUM, 120
+    release
+    end
+
+pokemart TestVariableMart, 1
+```
+***
+
 ## Pawkkie
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
 
@@ -93,7 +134,6 @@ GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
 Adds a clock that tracks the in-game time to the start menu, as seen below. See the branch for details.
 
 ![start_menu_clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/61a7e694-7891-4da6-89c3-7727d18eea6f)
-
 
 ### [Ability Changer](https://github.com/Pawkkie/pokeemerald-expansion/tree/ability-changer)
 Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patch in one, letting the player select either ability. Handles 1 and 2 ability mons appropriately.
@@ -542,45 +582,4 @@ Here is what's included:
   * Neutralizing Gas et al stop this feature
 - Solar Beam recognizes the self inflicted weather change and turns into a single-turn move
 - ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
-- updated stats and movesets for Castform to suit his new concept
-
-***
-
-## Archie
-
-GitHub Repo: https://github.com/TeamAquasHideout/pokeemerald
-
-### [EV/IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
-
-Adds a stat editor to the game that allows you to modify a Pokémon EVs and IVs
-
-![pic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/c4287a1b-709c-4a95-a79b-d3db23750eeb)
-
-### [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
-
-Adds a new start menu UI with gender color difference, clock and party menu
-
-![male](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/45d604d4-29bc-4187-aa50-921346c3697a)
-![female](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/107f6234-8cce-4415-acb0-e5d21cbae7a7)
-
-### [Fully Custom Starters](https://github.com/pret/pokeemerald/wiki/New-Birch's-Briefcase-With-Fully-Custom-Starters-by-Archie-and-Mudskip)
-
-Adds fully customizable starter optiosn and expands the number to 9!
-
-![multiplestarters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
-
-
-### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
-
-- Making shopkeepers sell the same item at different prices
-- Example use case:
-```
-    .align 2
-TestVariableMart:
-    .2byte ITEM_PROTEIN, 100
-    .2byte ITEM_CALCIUM, 120
-    release
-    end
-
-pokemart TestVariableMart, 1
-```
+- updated stats and movesets for Castform to suit his new concept.
