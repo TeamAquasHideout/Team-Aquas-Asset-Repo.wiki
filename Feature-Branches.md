@@ -47,6 +47,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
+- [**Yak Attack**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#yak-attack)
+  * [CalculateMoveDamage in vanilla](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#calculatemovedamage-in-vanilla)
+
 - [**KyuZee**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KyuZee)
   * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#speed-up-held-item-animation)
 
@@ -68,6 +71,8 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
+# Other branches to check!
+
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
   * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
   * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/No-Whiteout-After-Player-Loss)
@@ -81,9 +86,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Dynamic Palettes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Dynamic-Palettes)
   * [Exposeed's Original Dynamic Palettes (outdated)](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)
   * [AsparagusEduardo's Updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals)
-
-- [**Yak Attack**](https://github.com/Petuuuhhh/pokeemerald)
-  * [Vanilla port of pokeemerald-expansion 1.6.1's CalculateMoveDamage](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
 
 # Feature Branch Details
 
@@ -392,15 +394,13 @@ Adds the town map item functionality to the pokeemerald-expansion. Instead of br
 
 ***
 
-## Dynamic Palettes
+## Yak Attack
+GitHub Repo: https://github.com/Petuuuhhh/pokeemerald
 
-From the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki/Feature-Branches#dynamic-ow-pals), "Adds a system to load and unload overworld palettes based on what is on screen, instead of keeping all overworld palettes loaded at once. This enables you to be much more flexible about overworld palettes.
+### [CalculateMoveDamage in vanilla](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
+Ports pokeemerald-expansion's CalculateMoveDamage function to vanilla pokeemerald!
 
-Credits: Slawter666, Xhyzi, ShantyTown, ExpoSeed, UltimaSoul, ShinyDragonHunter"
-
-There's been a lot of iteration on the publicly available dynamic palette system over the years. Here I'm going to link what I understand to be the [original](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals) by Exposeed, as they deserve credit, though it's quite outdated and I don't recommend its use. Instead I'd recommend using AsparagusEduardo's [updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), which is much more up to date. If you're having a hard time merging, here's [my commit](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) of merging it into my own project.
-
-Also, if you're using ShinyDragonHunter's update of Sierra's day / night system, you'll need to make some adjustments for compatibility. See [the Day/Night section](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierras-daynight) for details.
+***
 
 ## KyuZee
 ### Speed Up Held Item Animation
@@ -583,3 +583,13 @@ Here is what's included:
 - Solar Beam recognizes the self inflicted weather change and turns into a single-turn move
 - ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
 - updated stats and movesets for Castform to suit his new concept.
+
+## Dynamic Palettes
+
+From the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki/Feature-Branches#dynamic-ow-pals), "Adds a system to load and unload overworld palettes based on what is on screen, instead of keeping all overworld palettes loaded at once. This enables you to be much more flexible about overworld palettes.
+
+Credits: Slawter666, Xhyzi, ShantyTown, ExpoSeed, UltimaSoul, ShinyDragonHunter"
+
+There's been a lot of iteration on the publicly available dynamic palette system over the years. Here I'm going to link what I understand to be the [original](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals) by Exposeed, as they deserve credit, though it's quite outdated and I don't recommend its use. Instead I'd recommend using AsparagusEduardo's [updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), which is much more up to date. If you're having a hard time merging, here's [my commit](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) of merging it into my own project.
+
+Also, if you're using ShinyDragonHunter's update of Sierra's day / night system, you'll need to make some adjustments for compatibility. See [the Day/Night section](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierras-daynight) for details.
