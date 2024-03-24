@@ -14,6 +14,8 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 ### [Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Tutorials)
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
+***
+
 ## Other Useful Links
 ### Design Aids
 * [Pokémon Offensive / Defensive Type Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
@@ -37,12 +39,13 @@ Assorted tutorial pages that aren't necessarily accompanied by specific feature 
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
 * [PorySuite](https://github.com/jschoeny/PorySuite)
 
-### Misc. Pokecommunity Tutorials
+### Other Tutorials
 * [How to build the Pokémon GBA decomps using WSL (Win10/11)](https://www.pokecommunity.com/threads/tutorial-how-to-build-the-pok%C3%A9mon-gba-decomps-using-wsl-win10.432351/)
 * [Adding Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=455366)
 * [Remove "Green Flash" In Intro](https://www.pokecommunity.com/showpost.php?p=10529424)
 * [Tile Insertion And Animation](https://www.pokecommunity.com/showthread.php?t=422362)
 * [New Map Sections And Popups](https://www.pokecommunity.com/showthread.php?t=433496)
+* [Team Aqua's Hideout - ROM Hacking Tutorials (YouTube)](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU)
 
 ### Discords
 * [Team Aqua's Hideout](https://discord.gg/hX3a63RYzZ)
