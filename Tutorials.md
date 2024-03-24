@@ -1,5 +1,7 @@
 If you're looking for information about a specific feature branch, please refer instead to the [Feature Branch Wiki](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches).
 
+Feel free to add new tutorials here or update any as you like, but do please state so in the [Discord server](https://discord.gg/sNNCZxcXnA).
+
 List of tutorials:
 * #### [UI and Menu Help Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-help-resources)
 * #### [How To Make A New Move](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
