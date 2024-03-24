@@ -33,30 +33,12 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Gameboy Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gameboy-sounds)
   * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
 
-
 - [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
-  * [New Evolution Methods](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-evolution-methods)
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
+  * [Dynamic move type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#dynamic-move-type)
 
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
-
-- [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
-  * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
-  * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/No-Whiteout-After-Player-Loss)
-  * [pokevial](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/pokevial)
-  * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/QoL‐Field‐Moves)
-  * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/Unbound-Quest-Menu)
-
-- [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
-  * merrp has branches that include several features all at once. Check their README for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
-
-- [**Dynamic Palettes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Dynamic-Palettes)
-  * [Exposeed's Original Dynamic Palettes (outdated)](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)
-  * [AsparagusEduardo's Updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals)
-
-- [**Yak Attack**](https://github.com/Petuuuhhh/pokeemerald)
-  * [Vanilla port of pokeemerald-expansion 1.6.1's CalculateMoveDamage](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
 
 - [**KyuZee**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KyuZee)
   * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#speed-up-held-item-animation)
@@ -80,9 +62,27 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
 - [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
-  * [EV / IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
-  * [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
+  * [EV / IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/_edit#eviv-stat-editor)
+  * [Full Screen Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/_edit#full-screen-start-menu)
+  * [Fully Custom Starters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/_edit#fully-custom-starters)
   * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
+
+- [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
+  * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
+  * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/No-Whiteout-After-Player-Loss)
+  * [pokevial](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/pokevial)
+  * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/QoL‐Field‐Moves)
+  * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/Unbound-Quest-Menu)
+
+- [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
+  * merrp has branches that include several features all at once. Check their README for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
+
+- [**Dynamic Palettes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Dynamic-Palettes)
+  * [Exposeed's Original Dynamic Palettes (outdated)](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)
+  * [AsparagusEduardo's Updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals)
+
+- [**Yak Attack**](https://github.com/Petuuuhhh/pokeemerald)
+  * [Vanilla port of pokeemerald-expansion 1.6.1's CalculateMoveDamage](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
 
 # Feature Branch Details
 
@@ -446,6 +446,8 @@ For the first parameter you pass the id, the second one is the movement and the 
 
 If you need support for this, want to give an opinion on this Branch for improvements or fixes or simply want to say hello, you can contact me in the discord DMs at the nickname theleonix or you can find me in the RH Hideout discord server!
 
+***
+
 ## mudskip
 
 Repo: https://github.com/mudskipper13/pokeemerald
@@ -481,6 +483,8 @@ Note that some texts from vanilla Emerald or the ones you made may get truncated
 This should prevent poryscript from accidentally truncating the texts that uses `format()`. As for those who don't use poryscript, you may have to go on your own there. ^^
 
 I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits. Please let me know if you find issues by pinging/DM me (mudskipper694313) on Discord!
+
+***
 
 ## RavePossum
 
@@ -520,6 +524,8 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 
 A shiny new battle UI for the expansion. Includes single battles, double battles and safari. Free to use and edit with credits. I can't guarantee there won't be any issues with pulling this, and for anything feel free to contact `nico_swag` on Discord.
 
+***
+
 ## wiz1989
 
 ### [Castform Weather Change](https://github.com/wiz1989/pokeemerald-expansion-master/tree/castform_weather_change)
@@ -534,11 +540,31 @@ Here is what's included:
 - ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
 - updated stats and movesets for Castform to suit his new concept
 
+***
+
 ## Archie
 
-## [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
+Github repo: https://github.com/TeamAquasHideout/pokeemerald
 
 ### [EV/IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
+
+Adds a stat editor to the game that allows you to modify a Pokémon EVs and IVs
+
+![pic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/c4287a1b-709c-4a95-a79b-d3db23750eeb)
+
+### [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
+
+Adds a new start menu UI with gender color difference, clock and party menu
+
+![male](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/45d604d4-29bc-4187-aa50-921346c3697a)
+![female](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/107f6234-8cce-4415-acb0-e5d21cbae7a7)
+
+### [Fully Custom Starters](https://github.com/pret/pokeemerald/wiki/New-Birch's-Briefcase-With-Fully-Custom-Starters-by-Archie-and-Mudskip)
+
+Adds fully customizable starter optiosn and expands the number to 9!
+
+![multiplestarters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
+
 
 ### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
 
