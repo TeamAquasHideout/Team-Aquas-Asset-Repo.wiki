@@ -54,9 +54,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Yak Attack**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#yak-attack)
   * [CalculateMoveDamage in vanilla](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#calculatemovedamage-in-vanilla)
 
-- [**KyuZee**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KyuZee)
-  * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#speed-up-held-item-animation)
-
 - [**Leonix**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
   * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
 
@@ -437,38 +434,6 @@ GitHub Repo: https://github.com/Petuuuhhh/pokeemerald
 ### [CalculateMoveDamage in vanilla](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
 Ports pokeemerald-expansion's CalculateMoveDamage function to vanilla pokeemerald!
 
-***
-
-## KyuZee
-### Speed Up Held Item Animation
-This isn't a branch, just a quick change. This speeds up the animation by just using the last part of it rather than the entire thing, as seen below.
-
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/5fed025c-e187-411e-8a62-84718b7ff80f
-
-To implement the change, in `data/battle_anim_scripts.s`:
-```diff
-General_HeldItemEffect:
-	loadspritegfx ANIM_TAG_THIN_RING
--	loadspritegfx ANIM_TAG_SPARKLE_2
-	delay 0
--	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
--	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
--	waitforvisualfinish
--	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
--	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
--	waitforvisualfinish
--	playsewithpan SE_M_TAKE_DOWN, SOUND_PAN_ATTACKER
--	createvisualtask AnimTask_RotateMonToSideAndRestore, 2, 16, 128, ANIM_ATTACKER, 2
--	waitforvisualfinish
--	playsewithpan SE_M_MORNING_SUN, SOUND_PAN_ATTACKER
--	call GrantingStarsEffect
--	waitforvisualfinish
-	playsewithpan SE_SHINY, SOUND_PAN_ATTACKER
-	createsprite gSimplePaletteBlendSpriteTemplate, ANIM_ATTACKER, 2, F_PAL_ATTACKER, 3, 7, 0, RGB(17, 31, 25)
-	createsprite gThinRingExpandingSpriteTemplate, ANIM_ATTACKER, 3, 0, 0, 0, 0
-	waitforvisualfinish
-	end
-```
 ***
 
 ## Leonix
