@@ -44,6 +44,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
   * [Dynamic move type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#dynamic-move-type)
 
+- [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
+  * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
+  * [Custom (Overworld) Message Box Design](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#custom-overworld-message-box-design)
+
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
@@ -55,10 +59,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Leonix**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
   * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
-
-- [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
-  * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
-  * [Custom (Overworld) Message Box Design](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#custom-overworld-message-box-design)
 
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
@@ -384,6 +384,43 @@ Shows the move's dynamic type in the summary screen and battle menu.
 
 ***
 
+## mudskip
+GitHub repo: https://github.com/mudskipper13/pokeemerald
+
+### Outfits System
+
+Branches:
+
+[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/outfits)
+
+[pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh)
+
+
+This is an implementation of outfits system, that basically gives you the ability to change your look in-game. For anything else that is also added, check out the README of both branches.
+
+There's two branches I've provided, please use only _one_ of them. `outfits` for those who use normal [pokeemerald](<https://github.com/pret/pokeemerald>), and `outfits-rhh` for those who use [pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>)
+
+If there's anything, please reach out to me either in Team Aqua's Hideout server or DMs on Discord. My Discord is `mudskipper694313`.
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-409f-924a-d98be8361e5f
+
+(TODO: Add a guide for adding new outfit)
+
+### [Custom (Overworld) Message Box Design](https://github.com/mudskipper13/pokeemerald/tree/msgbox)
+
+This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs.
+
+Note that some texts from vanilla Emerald or the ones you made may get truncated as the result of decreasing the width size of the new message box; This is something that the user needs to fix on their end to avoid too much conflicts coming from the branch. However, if you are using poryscript and use `format()` for your texts (vanilla texts are not included as they're not originally in poryscript `format()`), this can be fixed automatically by editing the Makefile on this particular part:
+```diff
+-data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json
++data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json -l 198
+```
+This should prevent poryscript from accidentally truncating the texts that uses `format()`. As for those who don't use poryscript, you may have to go on your own there. ^^
+
+I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits. Please let me know if you find issues by pinging/DM me (mudskipper694313) on Discord!
+
+***
+
 ## Voluptua
 GitHub Repo: https://github.com/Voluptua/pokeemerald
 
@@ -487,43 +524,6 @@ WOAH! Already done!
 For the first parameter you pass the id, the second one is the movement and the third one is the text!
 
 If you need support for this, want to give an opinion on this Branch for improvements or fixes or simply want to say hello, you can contact me in the discord DMs at the nickname theleonix or you can find me in the RH Hideout discord server!
-
-***
-
-## mudskip
-GitHub repo: https://github.com/mudskipper13/pokeemerald
-
-### Outfits System
-
-Branches:
-
-[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/outfits)
-
-[pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh)
-
-
-This is an implementation of outfits system, that basically gives you the ability to change your look in-game. For anything else that is also added, check out the README of both branches.
-
-There's two branches I've provided, please use only _one_ of them. `outfits` for those who use normal [pokeemerald](<https://github.com/pret/pokeemerald>), and `outfits-rhh` for those who use [pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>)
-
-If there's anything, please reach out to me either in Team Aqua's Hideout server or DMs on Discord. My Discord is `mudskipper694313`.
-
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-409f-924a-d98be8361e5f
-
-(TODO: Add a guide for adding new outfit)
-
-### [Custom (Overworld) Message Box Design](https://github.com/mudskipper13/pokeemerald/tree/msgbox)
-
-This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs.
-
-Note that some texts from vanilla Emerald or the ones you made may get truncated as the result of decreasing the width size of the new message box; This is something that the user needs to fix on their end to avoid too much conflicts coming from the branch. However, if you are using poryscript and use `format()` for your texts (vanilla texts are not included as they're not originally in poryscript `format()`), this can be fixed automatically by editing the Makefile on this particular part:
-```diff
--data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json
-+data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json -l 198
-```
-This should prevent poryscript from accidentally truncating the texts that uses `format()`. As for those who don't use poryscript, you may have to go on your own there. ^^
-
-I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits. Please let me know if you find issues by pinging/DM me (mudskipper694313) on Discord!
 
 ***
 
