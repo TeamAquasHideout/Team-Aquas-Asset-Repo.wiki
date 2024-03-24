@@ -534,7 +534,7 @@ Here is what's included:
 
 ## Archie
 
-## [Full Screen Start Menu][https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip]
+## [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
 
 ### [EV/IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
 
