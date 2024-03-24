@@ -62,9 +62,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
 - [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
-  * [EV / IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/_edit#eviv-stat-editor)
-  * [Full Screen Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/_edit#full-screen-start-menu)
-  * [Fully Custom Starters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/_edit#fully-custom-starters)
+  * [EV / IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
+  * [Full Screen Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
+  * [Fully Custom Starters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
   * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
