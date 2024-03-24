@@ -11,7 +11,7 @@ List of feature branches by author, as well as descriptions / pictures / video o
 ### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
 Tutorial aimed at brand new GitHub users who want to incorporate GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
 
-### [Other Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Other-Tutorials)
+### [Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Tutorials)
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
 ## Other Useful Links
@@ -31,13 +31,14 @@ Assorted tutorial pages that aren't necessarily accompanied by specific feature 
 * [Poryscript](https://github.com/huderlem/poryscript)
   * [Poryscript Text Formatting Spreadsheet](https://docs.google.com/spreadsheets/d/1ddoAyFxiOY4c792pM1Gr6VNt3--rTuG9OktE4K_aMFE/edit#gid=2137446745)
   * [Poryscript Playground](https://www.huderlem.com/poryscript-playground/)
-* [Porymoves](https://github.com/AsparagusEduardo/PoryMoves)
+* [PoryMoves](https://github.com/AsparagusEduardo/PoryMoves)
 * [Porytiles](https://github.com/grunt-lucas/porytiles)
-* [Porydelete](https://github.com/Voluptua/porydelete/tree/0.2.0)
+* [Porydelete](https://github.com/Voluptua/porydelete)
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
-* [Porysuite](https://github.com/jschoeny/PorySuite)
+* [PorySuite](https://github.com/jschoeny/PorySuite)
 
 ### Misc. Pokecommunity Tutorials
+* [How to build the Pokémon GBA decomps using WSL (Win10/11)](https://www.pokecommunity.com/threads/tutorial-how-to-build-the-pok%C3%A9mon-gba-decomps-using-wsl-win10.432351/)
 * [Adding Battle Backgrounds](https://www.pokecommunity.com/showthread.php?t=455366)
 * [Remove "Green Flash" In Intro](https://www.pokecommunity.com/showpost.php?p=10529424)
 * [Tile Insertion And Animation](https://www.pokecommunity.com/showthread.php?t=422362)
