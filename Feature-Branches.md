@@ -343,6 +343,7 @@ Shows the move's dynamic type in the summary screen and battle menu.
 ***
 
 ## Voluptua
+GitHub Repo: https://github.com/Voluptua/pokeemerald
 
 ### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
@@ -394,6 +395,7 @@ General_HeldItemEffect:
 ***
 
 ## Leonix
+GitHub Repo: https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink
 
 ### [Talk And Think Icon](https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink)
 
@@ -449,8 +451,7 @@ If you need support for this, want to give an opinion on this Branch for improve
 ***
 
 ## mudskip
-
-Repo: https://github.com/mudskipper13/pokeemerald
+GitHub repo: https://github.com/mudskipper13/pokeemerald
 
 ### Outfits System
 
@@ -487,6 +488,7 @@ I put this on a branch so that you only need to implement this by pulling/cherry
 ***
 
 ## RavePossum
+GitHub Repo: https://github.com/ravepossum/pokeemerald
 
 ### [BSBob's Map Popups](https://github.com/ravepossum/pokeemerald/tree/bsbob_map_popups)
 
@@ -518,6 +520,7 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 - You can pull each menu individually or all 3 at once with the `debug_suite` branch.
 
 ## Nico
+GitHub Repo: https://github.com/NicoSwag/pokeemerald-expansion
 
 ### [Nico's Cool UI](https://github.com/NicoSwag/pokeemerald-expansion/tree/nicos_cool_ui)
 ![](https://github.com/NicoSwag/pokeemerald-expansion/blob/nicos_cool_ui/pokeyaeeh-124.png)
@@ -527,6 +530,7 @@ A shiny new battle UI for the expansion. Includes single battles, double battles
 ***
 
 ## wiz1989
+GitHub Repo: https://github.com/wiz1989/pokeemerald-expansion-master
 
 ### [Castform Weather Change](https://github.com/wiz1989/pokeemerald-expansion-master/tree/castform_weather_change)
 
@@ -544,7 +548,7 @@ Here is what's included:
 
 ## Archie
 
-Github repo: https://github.com/TeamAquasHideout/pokeemerald
+GitHub Repo: https://github.com/TeamAquasHideout/pokeemerald
 
 ### [EV/IV Stat Editor](https://github.com/pret/pokeemerald/wiki/Add-a-EV---IV-Stat-Editor-UI)
 
