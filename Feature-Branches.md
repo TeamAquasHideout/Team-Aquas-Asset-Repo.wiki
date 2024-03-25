@@ -47,6 +47,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
   * [Custom (Overworld) Message Box Design](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#custom-overworld-message-box-design)
+  * [New Shop Menu UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
 
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
@@ -397,8 +398,6 @@ This is an implementation of outfits system, that basically gives you the abilit
 
 There's two branches I've provided, please use only _one_ of them. `outfits` for those who use normal [pokeemerald](<https://github.com/pret/pokeemerald>), and `outfits-rhh` for those who use [pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>)
 
-If there's anything, please reach out to me either in Team Aqua's Hideout server or DMs on Discord. My Discord is `mudskipper694313`.
-
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-409f-924a-d98be8361e5f
 
 (TODO: Add a guide for adding new outfit)
@@ -414,7 +413,34 @@ Note that some texts from vanilla Emerald or the ones you made may get truncated
 ```
 This should prevent poryscript from accidentally truncating the texts that uses `format()`. As for those who don't use poryscript, you may have to go on your own there. ^^
 
-I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits. Please let me know if you find issues by pinging/DM me (mudskipper694313) on Discord!
+I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits.
+
+### New Shop Menu UI
+
+Branches:
+
+[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui)
+
+[pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui-rhh)
+
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/b3463725-f7d6-4671-a614-898a8c367c5b
+
+https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/05ee10b7-ae92-4083-8dd5-7796325d8b85
+
+
+These branches creates a new interface design for the shop menu and replaces the vanilla one. Notable features include:
+
+* Object Event Graphics ID-based Shopkeeper Mugshots
+* Scrolling BG replacing OW view
+* 3x2 grid-based item navigation
+* New graphics following the original vanilla style
+* Assets template folder included for easier configuration
+* LGPE+ Premier Balls (for pokeemerald branch, the expansion has one since 1.8.0)
+* Support for Decoration Shops
+* And likely more I didn't mention here
+
+Similar to the Outfits System, I've provided two branches here as well. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
 
 ***
 
