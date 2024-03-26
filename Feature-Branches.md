@@ -24,9 +24,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 # Feature Branch List
 
 - [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
-  * [EV / IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor) (Graphics by Jaizu)
-  * [Full Screen Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu) (Graphics by Mudskip)
-  * [Fully Custom Starters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters) (Graphics by Mudskip)
+  * [EV / IV Stat Editor (Graphics by Jaizu)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
+  * [Full Screen Start Menu (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
+  * [Fully Custom Starters (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
   * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
 
 - [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
