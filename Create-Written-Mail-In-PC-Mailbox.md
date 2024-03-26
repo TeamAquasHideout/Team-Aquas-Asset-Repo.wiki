@@ -1,4 +1,4 @@
-By wiz1989
+By wiz1989. 
 
 Creating mail (in the PC mailbox) can be a convenient way for a ROM hacker to communicate with the player. You could give additional instructions, hints or simply troll the user (Archie, this could be one for you). Whatever suits you best.
 
