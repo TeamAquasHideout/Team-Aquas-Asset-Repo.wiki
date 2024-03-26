@@ -1,6 +1,6 @@
-_PCG_
+By PCG. 
 
-_**Note: As of 2024/02/05 at the latest, this is outdated for pokeemerald-expansion**_
+_**Note: As of 2024/02/05 at the latest, this is outdated for pokeemerald-expansion v1.7.0 and above.**_
 
 This tutorial will show you how to make a new move.
 
