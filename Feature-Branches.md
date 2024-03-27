@@ -43,6 +43,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
   * [Dynamic move type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#dynamic-move-type)
+  * [Fog Weather](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#fog-weather)
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
@@ -378,6 +379,11 @@ Shows the move's dynamic type in the summary screen and battle menu.
 ![pokeemerald-117](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/4415e7e2-2cba-4c0f-92d0-b6df39c39569)
 ![pokeemerald-118](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/d1b93727-6644-41b8-b9a3-53a0ec0ed18a)
 ![pokeemerald-120](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/ce76ba68-1156-4bd1-bd20-f214576c465f)
+
+### [Fog Weather](https://github.com/PCG06/pokeemerald/tree/b_weather_fog)
+Adds the Fog weather from the Gen 4 games and adds fog removing functionality to Defog.
+
+![defog](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/b61f1ba1-1cdc-4a69-b59e-12f297191085)
 
 
 ***
