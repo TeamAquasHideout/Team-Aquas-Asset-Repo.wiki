@@ -363,7 +363,7 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-4
 Github Repo: https://github.com/PCG06/pokeemerald
 
 ### [Move info](https://github.com/PCG06/pokeemerald/tree/battle-move-info)
-Adds a feature in the battle UI where pressing R shows the move's base power, accuracy and contact/no contact.
+Adds a feature in the battle UI where pressing R shows the move's base power, accuracy and contact/no contact. Ported from Elite Redux!
 
 With Modified Calc
 
@@ -374,14 +374,14 @@ Without Modified Calc
 ![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
 
 ### [Dynamic move type](https://github.com/PCG06/pokeemerald/tree/dynamic_move_type)
-Shows the move's dynamic type in the summary screen and battle menu.
+Shows the move's dynamic type in the summary screen and battle menu. Ported from Elite Redux!
 
 ![pokeemerald-117](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/4415e7e2-2cba-4c0f-92d0-b6df39c39569)
 ![pokeemerald-118](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/d1b93727-6644-41b8-b9a3-53a0ec0ed18a)
 ![pokeemerald-120](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/ce76ba68-1156-4bd1-bd20-f214576c465f)
 
 ### [Fog Weather](https://github.com/PCG06/pokeemerald/tree/b_weather_fog)
-Adds the Fog weather from the Gen 4 games and adds fog removing functionality to Defog.
+Adds the Fog weather from the Gen 4 games and adds fog removing functionality to Defog. Ported from Complete FireRed Upgrade!
 
 ![defog](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/b61f1ba1-1cdc-4a69-b59e-12f297191085)
 
