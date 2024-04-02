@@ -2,6 +2,8 @@ If you're looking for information about a specific feature branch, please refer 
 
 Feel free to add new tutorials here or update any as you like, but do please state so in the [Discord server](https://discord.gg/sNNCZxcXnA).
 
+Note also that if you can't find something here, try checking the [Pokeemerald Tutorials Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials).
+
 List of tutorials:
 * #### [UI and Menu Help Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-help-resources)
 * #### [How To Make A New Move](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
