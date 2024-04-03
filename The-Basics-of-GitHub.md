@@ -138,7 +138,7 @@ Much like what the terminal said, this is a list of files that have conflicts in
 
 ![VSCode Version Control](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/2564de9e-a8b8-4226-bad6-751edd8804d3)
 
-You can see a list of all the files that have conflicts, and then a list of all the files that have changes as a result of the merge but don't have conflicts. This screenshot is just a section of the list of conflicts. If you click on one of the listed files VSCode will take you there, and you can use the arrows in the top right to move up and down between individual conflicts. You can also click the "Resolve in Merge Editor" button, which gives you a pane on the left of the incoming changes, a pane on the right of your current codebase, and a pane at the bottom showing your merged version, which is super useful.
+You can see a list of all the files that have conflicts, and then a list of all the files that have changes as a result of the merge but don't have conflicts. This screenshot is just a section of the list of conflicts. If you click on one of the listed files VSCode will take you there. You can also click the "Resolve in Merge Editor" button, which gives you a pane on the left of the incoming changes, a pane on the right of your current codebase, and a pane at the bottom showing your merged version, which is super useful. You can use the arrows in the top right to move up and down between individual conflicts. 
 
 You'll then need to do the actual merge conflict resolution, which will vary enormously depending on what you're doing. Once you're done, you can tab back over to GitHub Desktop, which will tell you that all your conflicts have been resolved and you're ready to merge.
 
