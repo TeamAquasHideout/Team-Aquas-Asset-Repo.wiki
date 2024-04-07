@@ -404,7 +404,7 @@ This is an implementation of outfits system, that basically gives you the abilit
 
 There's two branches I've provided, please use only _one_ of them. `outfits` for those who use normal [pokeemerald](<https://github.com/pret/pokeemerald>), and `outfits-rhh` for those who use [pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>)
 
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/10516f3e-ff0d-409f-924a-d98be8361e5f
+![ui-complete](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/89f26d44-d894-4ad5-8e9c-fee427b5efb4)
 
 (TODO: Add a guide for adding new outfit)
 
