@@ -70,6 +70,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
+- [**redsquidz**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#redsquidz)
+  * [Craft Menu / Crafting System!](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -580,6 +583,16 @@ Here is what's included:
 - Solar Beam recognizes the self inflicted weather change and turns into a single-turn move
 - ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
 - updated stats and movesets for Castform to suit his new concept.
+
+## redsquidz
+
+### [Craft Menu](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu)
+
+Choose up to four items and craft them together à la Minecraft. Discover recipes or unlock them through flags! Intended to accompany your own custom items, but there's plenty that can be done with vanilla too. Check out the link, there's a bunch more info & screenshots there!
+
+<img src="https://github.com/redsquidz/pokeemerald/assets/117706036/b5eebac7-24fe-4094-ac66-908d37cf9023" width="250"/>
+<img src="https://github.com/redsquidz/pokeemerald/assets/117706036/fd2c8518-6855-4f2a-9c4d-b1ce529b9de0" width="250"/>
+<img src="https://github.com/redsquidz/pokeemerald/assets/117706036/8e813c4b-b175-4407-8cdf-abcabb56e68d" width="250"/>
 
 ## Dynamic Palettes
 
