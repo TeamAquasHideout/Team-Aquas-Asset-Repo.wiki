@@ -586,9 +586,9 @@ Here is what's included:
 
 ## redsquidz
 
-### [Craft Menu](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu)
+### Craft Menu
 
-Choose up to four items and craft them together à la Minecraft. Discover recipes or unlock them through flags! Intended to accompany your own custom items, but there's plenty that can be done with vanilla too. Check out the link, there's a bunch more info & screenshots there!
+Choose up to four items and craft them together à la Minecraft. Discover recipes or unlock them through flags! Intended to accompany your own custom items, but there's plenty that can be done with vanilla too. [Check out the link](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu), there's a bunch more info & screenshots there!
 
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/b5eebac7-24fe-4094-ac66-908d37cf9023" width="250"/>
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/fd2c8518-6855-4f2a-9c4d-b1ce529b9de0" width="250"/>
