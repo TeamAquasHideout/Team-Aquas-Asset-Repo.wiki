@@ -6,7 +6,7 @@ Want Pokémon to do a little jig on the grave of their enemies? This is the tuto
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/140973355/ffe149c6-cce6-41ab-85d0-5cc80c6290f1
 
 
-To implement the change, do the following in `src/battle_controller.c`:
+To implement the change, do the following in `src/battle_controllers.c`:
 
 First, add this line at the very top:
 
