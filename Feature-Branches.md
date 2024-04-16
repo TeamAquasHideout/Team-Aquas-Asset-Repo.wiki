@@ -111,8 +111,7 @@ Adds a stat editor to the game that allows you to modify a Pokémon EVs and IVs
 
 Adds a new start menu UI with gender color difference, clock and party menu
 
-![male](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/45d604d4-29bc-4187-aa50-921346c3697a)
-![female](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/107f6234-8cce-4415-acb0-e5d21cbae7a7)
+![316280491-79d4fd72-ec2f-4b1b-bbe3-6792f284adbb](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/108838662/857b75dd-4465-4dad-8176-6431cc70da18)
 
 ### [Fully Custom Starters](https://github.com/pret/pokeemerald/wiki/New-Birch's-Briefcase-With-Fully-Custom-Starters-by-Archie-and-Mudskip)
 
