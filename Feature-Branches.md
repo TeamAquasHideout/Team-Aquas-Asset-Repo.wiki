@@ -103,6 +103,9 @@ Adds a stat editor to the game that allows you to modify a Pokémon EVs and IVs
 
 ### [New Main Menu with Mudskip](https://github.com/pret/pokeemerald/wiki/New-Main-Menu-UI-With-Mugshot-by-Archie-and-Mudskip)
 
+![main_menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/108838662/8328a10d-2f20-4cfa-b17a-9eec41228e86)
+
+
 ### [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
 
 Adds a new start menu UI with gender color difference, clock and party menu
