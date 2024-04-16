@@ -25,6 +25,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
   * [EV / IV Stat Editor (Graphics by Jaizu)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
+  * [New Main Menu UI (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-main-menu-with-mudskip)
   * [Full Screen Start Menu (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
   * [Fully Custom Starters (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
   * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
