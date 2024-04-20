@@ -243,10 +243,18 @@ _RavePossum_
 
 # Common Errors
 ## Divergent Branches
-Error:
+**Error:**
 The details of how and why this error works are beyond the scope of this guide, but it essentially requires you to change your merge settings.
 
 ![DivergentBranches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/d8570752-7340-40a7-8a98-c625cd42e850)
 
-Fix:
+**Fix:**
 Run `git config --global pull.rebase false` to turn rebase merging off. This is a pretty common error when you're merging for the first time ever, and only needs to be run once. Once you've run this command, run the pull or merge command you ran previously again.
+
+**Error:**
+In the wise words of RavePossum, GitHub has a rough time when you use HTTP 2.0 for some reason.
+
+![HTTPError](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b805aaff-ac0c-4488-84a4-487a9180ebb5)
+
+**Fix:**
+You can force GitHub to use HTTP1.1 by running `git config --global http.version HTTP/1.1`, and then running whatever you ran previously again.
