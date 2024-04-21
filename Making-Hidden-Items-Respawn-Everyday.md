@@ -2,13 +2,14 @@ By PCG.
 
 ## Defining flag end's constant.
 
-In `include/constants/flags.h`, at the end of the hidden items flags,create a new constant `FLAG_HIDDEN_ITEMS_END`.
+In `include/constants/flags.h`, at the end of the hidden items flags. below `FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL`, create a new constant `FLAG_HIDDEN_ITEMS_END`.
 
 ```c
 #define FLAG_HIDDEN_ITEMS_END FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL
 ```
+You can either have this constant, or just use `FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL`. Your choice.
 
-## Declaring function
+## Declaring the function.
 
 We need to declare our new function in `include/event_data.h`. I declared mine right below `void ClearDailyFlags(void)`
 
@@ -16,7 +17,7 @@ We need to declare our new function in `include/event_data.h`. I declared mine r
 void ClearDailyHiddenItemFlags(void);
 ```
 
-## Defining the function
+## Defining the function.
 
 In `src/event_data.c`, preferably under `void ClearDailyFlags(void)`.
 
@@ -32,7 +33,7 @@ void ClearDailyHiddenItemFlags(void)
 }
 ```
 
-## Calling the function 
+## Calling the function.
 
 In `src/clock.c`, you need to call the function in `static void UpdatePerDay(struct Time *localTime)`
 
