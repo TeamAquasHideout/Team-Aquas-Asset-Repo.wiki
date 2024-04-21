@@ -1,16 +1,8 @@
 By PCG. 
 
-_**Note: As of 2024/02/05 at the latest, this is outdated for pokeemerald-expansion v1.7.0 and above.**_
+_**Note: As of 2024/02/05 at the latest, this is outdated for pokeemerald-expansion v1.8.0 and above. Click [here](https://github.com/rh-hideout/pokeemerald-expansion/wiki/How-to-add-a-new-move-(Version-1.8.0-and-higher)) for an updated tutorial.**_
 
 This tutorial will show you how to make a new move.
-
-I'm using RHH's pokeemrald Expansion for this tutorial, but it should work similarly with pokeemerald, too.
-
-The only difference is how moves get their data in base pokeemerald.
-
-In Expansion, bitfields are used.
-
-In base pokeemerald, flags are used.
 
 ![jetsreamsingles](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/b0736cdc-a9f2-4305-82fe-33028e376c2a)
 
