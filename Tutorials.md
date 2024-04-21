@@ -6,13 +6,14 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 
 ### Tutorial Wiki Pages
 * [UI and Menu Help Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-help-resources)
-* [How To Make A New Move](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
+* [~How To Make A New Move~ [OUTDATED]](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
 * [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
 * [Adding A Status Effect](https://docs.google.com/document/d/1P-ZYki7g_0QYFszK5aQfetR3brFhoQEho2isDpo1zdE/edit#heading=h.q559j3b0ywtd)
 * [Create Written Mail In PC Mailbox](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Written-Mail-In-PC-Mailbox)
 * [Generating Title Screen Text Graphic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Generating-Title-Screen-Text-Graphic)
 * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Speed-Up-Held-Item-Animation)
 * [Make Pokémon animate after a KO](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Make-Pok%C3%A9mon-animate-after-a-KO)
+* [Making Hidden Items Respawn Everyday](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Making-Hidden-Items-Respawn-Everyday)
 
 ### Pokecommunity Tutorials
 * [How to build the Pokémon GBA decomps using WSL (Win10/11)](https://www.pokecommunity.com/threads/tutorial-how-to-build-the-pok%C3%A9mon-gba-decomps-using-wsl-win10.432351/)
