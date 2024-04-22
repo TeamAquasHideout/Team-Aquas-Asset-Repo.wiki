@@ -5,7 +5,7 @@ Feel free to add new tutorials here or update any as you like, but do please sta
 Note also that if you can't find something here, try checking the [Pokeemerald Tutorials Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials).
 
 ### Tutorial Wiki Pages
-* [UI and Menu Help Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-help-resources)
+* [UI and Menu Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-resources)
 * [~How To Make A New Move~ [OUTDATED]](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
 * [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
 * [Adding A Status Effect](https://docs.google.com/document/d/1P-ZYki7g_0QYFszK5aQfetR3brFhoQEho2isDpo1zdE/edit#heading=h.q559j3b0ywtd)
