@@ -12,7 +12,7 @@ These do require some familiarity with how the code runs (namely, Tasks and Call
 
 > Aside from providing the base for the extremely popular Debug Menu you'll more than likely see circulating through the decomp community, this is a wonderful example of how to create your first window and populate it with actions. The author, Ketsuban, even gives a detailed breakdown of what is happening in each section of the code to make it digestible. An excellent starting point!
 
-[Sample-Ui](https://github.com/rh-hideout/pokeemerald-expansion/compare/master...grunt-lucas:pokeemerald-expansion:sample-ui) (by **grunt-lucas**)
+[Sample-Ui](https://github.com/grunt-lucas/pokeemerald-expansion/blob/sample-ui/README.md) (by **grunt-lucas**)
 
 > This is a heavily commented user interface that, in game, simply provides a template for a pokedex. However, it goes into inserting and animating sprites, transitioning between the overworld and the ui, reading and handling player input, and much much more! It's perfect for those looking to do a deep-dive and have a huge amount of relevant information presented in one place. The author, Grunt Lucas, has some suggested background reading material throughout which I'll link in the **Helpful Links!** drop down below for easy-clicking.
 
