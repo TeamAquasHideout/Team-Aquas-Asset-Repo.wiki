@@ -2,7 +2,7 @@ If you're looking for information about a specific feature branch, please refer 
 
 Feel free to add new tutorials here or update any as you like, but do please state so in the [Discord server](https://discord.gg/sNNCZxcXnA).
 
-Note also that if you can't find something here, try checking the [Pokeemerald Tutorials Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials).
+Note also that if you can't find something here, try checking the [Pokeemerald Tutorials Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials) and the [Pokeemerald Expansion Tutorials Wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki/Tutorials).
 
 ### Tutorial Wiki Pages
 * [UI and Menu Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-resources)
