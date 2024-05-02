@@ -140,22 +140,30 @@ pokemart TestVariableMart, 1
 GitHub Repo: https://github.com/Pawkkie/pokeemerald-expansion
 
 ### [Start Menu Clock](https://github.com/Pawkkie/pokeemerald-expansion/tree/start-menu-clock)
+_Written for pokeemerald-expansion 1.7.X_
+
 Adds a clock that tracks the in-game time to the start menu, as seen below. See the branch for details.
 
 ![start_menu_clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/61a7e694-7891-4da6-89c3-7727d18eea6f)
 
 ### [Ability Changer](https://github.com/Pawkkie/pokeemerald-expansion/tree/ability-changer)
+_Written for pokeemerald-expansion 1.7.X_
+
 Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patch in one, letting the player select either ability. Handles 1 and 2 ability mons appropriately.
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
 
 ### [Gen 1 Crit Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/gen1_crit_chance)
+_Written for pokeemerald-expansion 1.7.X_
+
 Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixes Focus Energy to scale up by 4 instead of down by 4 as that was a bug in vanilla. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
 
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
 
 
 ### [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
+_Written for pokeemerald-expansion 1.7.X_
+
 Both of the implementations here have bugs. Up to you whether the bugs are worth it. Feel free to iterate on the branches and post fixed versions!
 
 This combines Disturbo's overworld shadows [branch](https://github.com/NotToDisturb/pokeemerald/compare/master...shadows) with fixes and updates from merrp's lighting [branch](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald), isolated as best I can. Dynamic palettes is not required, but the shadows are disabled in sandstorms and fog due to visual bugs I'm unable to fix.
