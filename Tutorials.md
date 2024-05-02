@@ -1,6 +1,6 @@
 If you're looking for information about a specific feature branch, please refer instead to the [Feature Branch Wiki](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches).
 
-Feel free to add new tutorials here or update any as you like, but do please ask in the [Discord server](https://discord.gg/sNNCZxcXnA) before altering anyone else's work. Tutorials both big and small are welcome! :D
+Feel free to add new tutorials here or update any as you like, but please ask in the [Discord server](https://discord.gg/sNNCZxcXnA) before altering anyone else's work. Tutorials both big and small are welcome! :D
 
 Note also that if you can't find something here, try checking the [Pokeemerald Tutorials Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials) and the [Pokeemerald Expansion Tutorials Wiki](https://github.com/rh-hideout/pokeemerald-expansion/wiki/Tutorials).
 
