@@ -552,7 +552,7 @@ GitHub Repo: https://github.com/ravepossum/pokeemerald
 This is a demake of the Gen 5 summary screen with some extra configuration and features. Please see the wiki links below for more information and credits.
 
 - [Vanilla pokeemerald version](https://github.com/ravepossum/pokeemerald/wiki#bw_summary_screen)
-- [pokeemerald-expansion version](https://github.com/ravepossum/pokeemerald-expansion/wiki#bw_summary_screen)
+- [pokeemerald-expansion version](https://github.com/ravepossum/pokeemerald-expansion/wiki#bw_summary_screen_expansion)
 
 ### [BSBob's Map Popups](https://github.com/ravepossum/pokeemerald/tree/bsbob_map_popups)
 
