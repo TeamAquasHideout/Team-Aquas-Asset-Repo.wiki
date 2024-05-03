@@ -27,3 +27,6 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 
 ### Archie's Video Tutorials
 * [Team Aqua's Hideout - ROM Hacking Tutorials (YouTube)](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU)
+
+### [WIP] Tutorials
+* [WIP-test](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/WIP-test)
