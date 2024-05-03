@@ -61,6 +61,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
 
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
+  * [BW Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bw-summary-screen)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
   * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
   * [pokefirered Debug Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
@@ -542,6 +543,16 @@ If you need support for this, want to give an opinion on this Branch for improve
 
 ## RavePossum
 GitHub Repo: https://github.com/ravepossum/pokeemerald
+
+### BW Summary Screen
+![bwsummaryscreendemo1](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/ae91c4a4-0caa-4ae4-9c6a-995855694fa1)
+![bwsummaryscreendemo2](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/70c74d0d-f4e0-43fc-9a2c-327b42b623fc)
+![bwsummaryscreendemo3](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/a768d4e5-0852-4b52-accb-8ac1388372dc)
+
+This is a demake of the Gen 5 summary screen with some extra configuration and features. Please see the wiki links below for more information and credits.
+
+- [Vanilla pokeemerald version](https://github.com/ravepossum/pokeemerald/wiki#bw_summary_screen)
+- [pokeemerald-expansion version](https://github.com/ravepossum/pokeemerald-expansion/wiki#bw_summary_screen)
 
 ### [BSBob's Map Popups](https://github.com/ravepossum/pokeemerald/tree/bsbob_map_popups)
 
