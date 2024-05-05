@@ -75,6 +75,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**redsquidz**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#redsquidz)
   * [Craft Menu / Crafting System!](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu)
 
+- [**Graion Dilach**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#graion-dilach)
+  * [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -617,6 +620,16 @@ Choose up to four items and craft them together à la Minecraft. Discover recipe
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/b5eebac7-24fe-4094-ac66-908d37cf9023" width="250"/>
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/fd2c8518-6855-4f2a-9c4d-b1ce529b9de0" width="250"/>
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/8e813c4b-b175-4407-8cdf-abcabb56e68d" width="250"/>
+
+## Graion Dilach
+
+### Apricorn Trees
+
+A [branch](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) based on pokeeemerald-expansion and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
+
+[See here for detailed documentation.](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
+
+![apricot_tree](https://github.com/GraionDilach/spinarakgreen/assets/1136302/0f0c3f8c-1130-42f2-9f3c-8a31d6bcf98a)
 
 ## Dynamic Palettes
 
