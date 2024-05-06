@@ -625,7 +625,7 @@ Choose up to four items and craft them together à la Minecraft. Discover recipe
 
 ### Apricorn Trees
 
-A [branch](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) based on pokeeemerald-expansion and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
+A [branch](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) based on pokeeemerald-expansion 1.8.2 and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
 
 [See here for detailed documentation.](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
 
