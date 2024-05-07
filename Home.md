@@ -40,6 +40,11 @@ Assorted tutorial pages that aren't necessarily accompanied by specific feature 
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
 * [PorySuite](https://github.com/jschoeny/PorySuite)
 
+### Other Asset Resources
+* [Relic Castle Resource Archive](https://docs.google.com/spreadsheets/d/1_n2Tp1TIljLL1E-uBTzV6TTfDQzIxc58-8ZcvLI2LKM/edit#gid=0)
+* [Pokecommunity Forums](https://www.pokecommunity.com)
+* [EeveeExpo Forums](https://eeveeexpo.com)
+
 ### Discords
 * [Team Aqua's Hideout](https://discord.gg/hX3a63RYzZ)
 * [RHH](https://discord.com/invite/6CzjAG6GZk ) (pokeemerald-expansion)
