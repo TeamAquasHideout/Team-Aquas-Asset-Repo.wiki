@@ -477,7 +477,7 @@ GitHub Repo: https://github.com/Voluptua/pokeemerald
 ### [Custom Start Menu](https://github.com/Voluptua/pokeemerald/tree/start_menu_1)
 _Written for base pokeemerald_
 
-Adds a custom start menu to the game. Currently based on pokeemerald not expansion, and not compatible with dynamic overworld palettes or day night systems (2024/05/07).
+Adds a custom start menu to the game. Currently not compatible with dynamic overworld palettes or day night systems (2024/05/07).
 
 ![StartMenu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
 
