@@ -52,6 +52,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [New Shop Menu UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
 
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
+  * [Custom Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
 - [**Yak Attack**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#yak-attack)
@@ -472,6 +473,11 @@ Similar to the Outfits System, I've provided two branches here as well. This mea
 
 ## Voluptua
 GitHub Repo: https://github.com/Voluptua/pokeemerald
+
+### [Custom Start Menu](https://github.com/Voluptua/pokeemerald/tree/start_menu_1)
+Adds a custom start menu to the game. Currently based on pokeemerald not expansion, and not compatible with dynamic overworld palettes or day night systems (2024/05/07).
+
+![StartMenu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
 
 ### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
