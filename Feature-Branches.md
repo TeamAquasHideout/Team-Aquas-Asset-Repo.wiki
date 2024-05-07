@@ -475,11 +475,13 @@ Similar to the Outfits System, I've provided two branches here as well. This mea
 GitHub Repo: https://github.com/Voluptua/pokeemerald
 
 ### [Custom Start Menu](https://github.com/Voluptua/pokeemerald/tree/start_menu_1)
+_Written for base pokeemerald_
 Adds a custom start menu to the game. Currently based on pokeemerald not expansion, and not compatible with dynamic overworld palettes or day night systems (2024/05/07).
 
 ![StartMenu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
 
 ### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
+_Written for base pokeemerald_
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
 
 [2023-09-24 19-06-58.mp4](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/68ab73ab-918f-445b-ae93-b234d7ae5e69)
