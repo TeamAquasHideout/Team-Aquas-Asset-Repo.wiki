@@ -28,6 +28,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [New Main Menu UI (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-main-menu-with-mudskip)
   * [Full Screen Start Menu (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
   * [Fully Custom Starters (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
+  * [Gen 5ish Party Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-5ish-party-menu)
   * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
 
 - [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
@@ -124,6 +125,11 @@ Adds fully customizable starter optiosn and expands the number to 9!
 
 ![multiplestarters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
 
+### [Gen 5ish Party Menu](https://github.com/TeamAquasHideout/pokeemerald/tree/gen5ish_party_menu)
+_Written for base pokeemerald_
+- Basically a reskin of theXamans gen 4 party menu
+
+![summary_screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/6fd24aff-d0f8-4c15-b7be-0dbb90c457a3)
 
 ### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
 
