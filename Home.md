@@ -40,6 +40,10 @@ Assorted tutorial pages that aren't necessarily accompanied by specific feature 
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
 * [PorySuite](https://github.com/jschoeny/PorySuite)
 
+### TONC
+* [GBADev.net](https://gbadev.net/tonc/intro.html)
+* [Coranac.com](https://www.coranac.com/tonc/text/toc.htm)
+
 ### Other Asset Resources
 * [Relic Castle Resource Archive](https://docs.google.com/spreadsheets/d/1_n2Tp1TIljLL1E-uBTzV6TTfDQzIxc58-8ZcvLI2LKM/edit#gid=0)
 * [Pokecommunity Forums](https://www.pokecommunity.com)
