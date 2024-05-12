@@ -16,6 +16,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Speed Up Held Item Animation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Speed-Up-Held-Item-Animation)
 * [Make Pokémon animate after a KO](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Make-Pok%C3%A9mon-animate-after-a-KO)
 * [Making Hidden Items Respawn Everyday](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Making-Hidden-Items-Respawn-Everyday)
+* [Dynamic Warp](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Dynamic-Warp)
 
 ### Pokecommunity Tutorials
 * [How to build the Pokémon GBA decomps using WSL (Win10/11)](https://www.pokecommunity.com/threads/tutorial-how-to-build-the-pok%C3%A9mon-gba-decomps-using-wsl-win10.432351/)
