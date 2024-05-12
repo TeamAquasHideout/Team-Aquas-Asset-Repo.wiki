@@ -1,0 +1,1 @@
+_[author], written for pokeemerald-expansion [expansion version]_
