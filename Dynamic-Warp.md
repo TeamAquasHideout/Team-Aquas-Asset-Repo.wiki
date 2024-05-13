@@ -1,4 +1,4 @@
-_BendIt, written for pokeemerald-expansion [expansion version]_
+_BendIt, written for pokeemerald-expansion 1.7.4_
 
 # Dynamic Warp Editing
 
