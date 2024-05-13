@@ -212,10 +212,6 @@ Reset
 * Resets your project to the exact state it was at Commit#, and obliterates the history and existence of any commits in between. If you're working on a solo project, this is usually not a big concern, I've used this personally a few times especially starting out. This is a huge deal in collaborative projects, if you're working on the same repo as others and are all contributing and you're using this guide you need to do more research beyond this bullet point.
 * Generally needs to be followed up with `git push -f origin <BranchName>`, which will generally also require you to enter your password 
 
-Restore
-* `git restore <filename>` for specific file
-* `git restore .` for all files
-* Restores specified file to what it was prior to any changes being made. Doesn't update your branch or make a new commit, just gets rid of changes to restore the file to the way it started. 
 Log
 * `git log`
 * Displays a list of all commits. You can use the arrow keys to navigate or press Q to exit the log.
