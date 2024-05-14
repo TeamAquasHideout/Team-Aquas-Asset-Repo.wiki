@@ -1,4 +1,4 @@
-
+_MelonSpeedruns, written for pokeemerald-expansion 1.8.1_
 
 By default, Pokémon Emerald doesn't support cities on the Fly Map that have a map section defined as a 2x2 square. Simply look at Jubilife City from Pokémon DPP as an example of what this guide will allow you to achieve.
 
