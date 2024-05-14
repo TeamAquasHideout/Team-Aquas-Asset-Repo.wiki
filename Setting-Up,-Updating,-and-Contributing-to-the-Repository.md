@@ -61,6 +61,8 @@ There are two ways of doing this, pull requests and sending material to Discord.
 ## Pull Request
 If you're intending to submit material yourself, you'll need to **keep your repository updated before you submit**, following the instructions in a previous section.
 
+Pull requests are basically going "okay I can see that the parent repository (that's TAAR), and I can see that you have a personalized fork of the parent repository (that's your local copy), and I can see that you have made changes on top of what the parent repository has (that's the new assets you commit), would you like me to submit your changes to the parent repository? (that's the pull request, or PR)"
+
 Once your repository is updated, go to the [main repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo) and click on the "Pull Requests" tab. If everything is green, your repository is up to date and you're good to go! Click on "Create pull request", and it'll submit your assets to the main repository. If everything is not green, check that your repository is updated properly; if it is, ask for assistance in Discord.
 
 Please use the README_sample.md as a template to include alongside your own asset submissions, it's very short and contains simple instructions for how to properly credit creators and add preview images.
