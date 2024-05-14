@@ -201,6 +201,7 @@ Cherry Pick
 * `git cherry-pick <Commit#>`
 * Lets you pull individual commits
 * Has extensive alternate forms where you can specify a branch or a list of commits within a branch etc. Google around for more detailed documentation, it's out of scope for an introductory guide.
+* `git cherry-pick -m <Commit#>` can be used to pull the merge commit of an entire PR. This is really useful if you're say, me (Pawkkie), with a project somewhere between 1.7.4 and 1.8.0 who needs to update through several very significant refactors, and you want to go PR by PR to make sure you can isolate the more complicated problems. You can scroll the Pull Requests of the parent repository, find the commit that merged it, and use this version of cherry pick to grab just that PR.
 
 Revert
 * `git revert <Commit#>`
