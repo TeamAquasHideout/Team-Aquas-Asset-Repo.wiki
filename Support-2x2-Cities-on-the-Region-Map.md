@@ -67,7 +67,7 @@ else
 ```
 This allows us to see if a city that has been registered as a section has a size of 2x2.
 
-Then a bit further down, right above the `gSprites[spriteId].oam.shape  = shape;` line, add this:
+Then a bit further down, right above the `gSprites[spriteId].oam.shape = shape;` line, add this:
 ```c
 if (shape == 200) {
 	gSprites[spriteId].oam.size = SPRITE_SIZE(16x16);
