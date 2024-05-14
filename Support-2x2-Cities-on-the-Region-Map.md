@@ -1,9 +1,15 @@
 
+
 By default, Pokémon Emerald doesn't support cities on the Fly Map that have a map section defined as a 2x2 square. Simply look at Jubilife City from Pokémon DPP as an example of what this guide will allow you to achieve.
 
 First step, go in your `graphics\pokenav\region_map` folder and drop this new png file in, replacing the original one:
 
 ![enter image description here](https://i.imgur.com/b1gJ2XX.png)
+
+First of all, in `src/region_map.c`, add the following line above `#define FLYDESTICON_RED_OUTLINE 6`:
+```c
+#define MAP_SPRITE_16X16 200
+```
 
 Next, find `u8 tileBuffer[0x1c0];` in `src/region_map.c` and replace it with `u8 tileBuffer[0x2c0];` to increase the buffer size where the png file is written into, since it was modified and made bigger.
 
@@ -35,12 +41,10 @@ static const union AnimCmd *const sFlyDestIcon_Anims[] =
 	[SPRITE_SHAPE(16x8) + 3] = sFlyDestIcon_Anim_16x8CantFly,
 	[SPRITE_SHAPE(8x16) + 3] = sFlyDestIcon_Anim_8x16CantFly,
 	[FLYDESTICON_RED_OUTLINE] = sFlyDestIcon_Anim_RedOutline,
-	[200] = sFlyDestIcon_Anim_16x16CanFly,
-	[200 + 3] = sFlyDestIcon_Anim_16x16CantFly,
+	[MAP_SPRITE_16X16] = sFlyDestIcon_Anim_16x16CanFly,
+	[MAP_SPRITE_16X16 + 3] = sFlyDestIcon_Anim_16x16CantFly,
 };
 ```
-
-This 200 value is somewhat of a hack to get things going. If you can think of a better solution, do let me know.
 
 Next, in the `CreateFlyDestIcons` void function, there is this piece of code inside:
 
@@ -57,7 +61,7 @@ Simply add a check above to see if width and height is 2. It should look like th
 
 ```c
 if (width == 2 && height == 2)
-	shape = 200;
+	shape = MAP_SPRITE_16X16;
 else if (width == 2)
 	shape = SPRITE_SHAPE(16x8);
 else if (height == 2)
@@ -69,7 +73,7 @@ This allows us to see if a city that has been registered as a section has a size
 
 Then a bit further down, right above the `gSprites[spriteId].oam.shape = shape;` line, add this:
 ```c
-if (shape == 200) {
+if (shape == MAP_SPRITE_16X16) {
 	gSprites[spriteId].oam.size = SPRITE_SIZE(16x16);
 }
 ```
