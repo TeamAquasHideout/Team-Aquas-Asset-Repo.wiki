@@ -115,7 +115,7 @@ If you want to add an additional feature branch from the same author, you don't 
 
 Note that once you've pulled the branch this way, you may have [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) to solve. Once you've solved them (if there were any), you'll then need to push your changes to your remote repo as you would normally. GitHub Desktop will prompt you to accept the merge if there are no conflicts and warn you if there are, and once you accept them and make the commit you'll be good to go.
 
-Note also that if you want to remove the connection for whatever reason, you can run `git remote rm <SomeUrl>` or `git remote rm <SomeLabel>`, both work.
+Note also that if you want to remove the connection for whatever reason, you can run `git remote rm <SomeUrl>` or `git remote rm <SomeLabel>`, both work. You can also rename the remote with `git remote rename <CurrentLabel> <NewLabel>`.
 
 # Merge Conflicts
 Merge conflicts are what happens when git can't automatically figure out how to put two codebases together. They're exceedingly common, and if you're pulling new feature branches or updating your repo with upstream changes you'll likely run into them at some point. There's no one-size-fits-all solution to resolving merge conflicts, and questions around resolving them are some of the most common fielded in any of the romhacking Discord servers.
