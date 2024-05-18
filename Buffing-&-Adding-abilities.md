@@ -3,11 +3,30 @@
 # Adding a new Ability (1.8.x and newer)
 First things first, head over to `include\contstants\abilities.h` and #define our new ability. Either replace one of the unused abilities or add it to the bottom. Make sure to correct the `ABILITIES_COUNT_GEN_9` if you add the ability to the bottom of this list.
 
-Next, in `src\data\abilities.h` you need to add the ability to the `Ability` struct. this is where all the information for your ability will go: 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/e2b0aeab-f87f-4d9c-b24f-1f96e0d7ec80)
+
+Next, in `src\data\abilities.h` you need to add the ability to the `Ability` struct, as seen in this example below:
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/6c86b1eb-84fd-4931-aa48-2ed332185e75)
+
+This is where all the information for your ability will go: 
 - its in game name
-- its in game name if you are not using expanded ability names
+- its in game name if you are not using expanded ability names (only needed if your ability name is longer than 12 characters)
 - description that appears in game
 - AI rating for your ability
+  - this is essentially giving a grade to the AI on how "good" an ability is on determining if it should try to use Skill Swap, Entrainment, etc. or not
+- any other applicable factors, including:
+
+      - `.breakable` : Mold Breaker bypasses this ability's effects
+      - `.cantBeSwapped` : Ability cannot be swapped via the move Skill Swap
+      - `.cantBeTraced` : Ability cannot be copied via the ability Trace
+      - `.cantBeCopied` : Ability cannot be copied via a move such as Entrainment or Role Play
+      - `.cantBeOverwritten` : Ability cannot be replaced with another ability via a move like Worry Seed overwritting the ability to Insomnia
+      - `.cantBeSuppressed` : Ability cannot be suppressed by another ability's effect, such as Mummy
+
+So as an example, if I didn't want my ability to be traceable, its as easy as writing
+`.cantBeTraced = True,`
+inside the struct for that ability. 
 
 And then hey presto! Your ability is in the game! It doesn't do anything yet, but it exists and can be given to a pokemon.
 
@@ -77,10 +96,10 @@ Ok, so we've changed how an ability works, given an ability new additonal effect
 
 Jokes aside, I got this idea from a YouTube short by PokedexFillers. It works like this: you will Always move last in your priority bracket, but ALL moves do more damage based on how fast the foe is. Thematically, this makes sense since the faster you try to move in quicksand, the faster you sink.
 
-So once we define our ability as outlined above, how do we make this happen?
+Once we define our ability as outlined above, how do we make this happen?
 Well, always moving last in your priority bracket is exactly what the ability Stall does.
 
-So if we find where the code handles Stall, which is found in `battle_main.c`, we can go in there and similarly add Sinking Sands:
+If we find where the code handles Stall, which is found in `battle_main.c`, we can go in there and similarly add Sinking Sands:
 
 ![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/55e7652e-93d7-4f86-a931-6cf19937de3b)
 
