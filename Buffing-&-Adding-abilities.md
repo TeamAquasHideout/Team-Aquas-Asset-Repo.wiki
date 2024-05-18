@@ -43,9 +43,9 @@ And then hey presto! Your ability is in the game! It doesn't do anything yet, bu
 The beauty of decomps is, pretty much anything you think of, can be coded in with the right know how! This post will be made with those less knowledgeable in decomps/coding/compsci, and I'll try to explain what's happening on the backend side as best I can, so that maybe you can use some of this knowledge to make your own ability changes!
 Without further ado, I'll share a few abilities I've worked on:
 
-- [Reworked Color Change](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-%26-Adding-abilities/_edit#reworked-color-change>)
-- [Unnerve Buff](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-%26-Adding-abilities/_edit#unnerve-buff>)
-- [Sinking Sands](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-%26-Adding-abilities/_edit#sinking-sands>)
+- [Reworked Color Change](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-%26-Adding-abilities/_#reworked-color-change>)
+- [Unnerve Buff](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-%26-Adding-abilities/_#unnerve-buff>)
+- [Sinking Sands](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-%26-Adding-abilities/_#sinking-sands>)
 
 *And likely more to come! Feel free to drop me a line with any ideas!*
 
