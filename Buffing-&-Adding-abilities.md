@@ -14,7 +14,7 @@ This is where all the information for your ability will go:
 - its in game name if you are not using expanded ability names (only needed if your ability name is longer than 12 characters)
 - description that appears in game
 - AI rating for your ability
-  - this is essentially giving a grade to the AI on how "good" an ability is on determining if it should try to use Skill Swap, Entrainment, etc. or not
+  - this is essentially giving a grade to the AI on how "good" an ability is to determine if it should try to use Skill Swap, Entrainment, etc. or not
 - any other applicable factors, including:
 
   `.breakable` : Mold Breaker bypasses this ability's effects
