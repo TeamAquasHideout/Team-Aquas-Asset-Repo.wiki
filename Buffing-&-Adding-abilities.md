@@ -17,12 +17,17 @@ This is where all the information for your ability will go:
   - this is essentially giving a grade to the AI on how "good" an ability is on determining if it should try to use Skill Swap, Entrainment, etc. or not
 - any other applicable factors, including:
 
-      - `.breakable` : Mold Breaker bypasses this ability's effects
-      - `.cantBeSwapped` : Ability cannot be swapped via the move Skill Swap
-      - `.cantBeTraced` : Ability cannot be copied via the ability Trace
-      - `.cantBeCopied` : Ability cannot be copied via a move such as Entrainment or Role Play
-      - `.cantBeOverwritten` : Ability cannot be replaced with another ability via a move like Worry Seed overwritting the ability to Insomnia
-      - `.cantBeSuppressed` : Ability cannot be suppressed by another ability's effect, such as Mummy
+  `.breakable` : Mold Breaker bypasses this ability's effects
+
+  `.cantBeSwapped` : Ability cannot be swapped via the move Skill Swap
+
+  `.cantBeTraced` : Ability cannot be copied via the ability Trace
+
+  `.cantBeCopied` : Ability cannot be copied via a move such as Entrainment or Role Play
+
+  `.cantBeOverwritten` : Ability cannot be replaced with another ability via a move like Worry Seed overwritting the ability to Insomnia
+
+  `.cantBeSuppressed` : Ability cannot be suppressed by another ability's effect, such as Mummy
 
 So as an example, if I didn't want my ability to be traceable, its as easy as writing
 `.cantBeTraced = True,`
