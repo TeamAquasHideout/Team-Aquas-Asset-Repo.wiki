@@ -2,7 +2,7 @@
 
 So you tried to push some code to GitHub, and it's refusing to connect because you're using a username and password?
 
-You'll need to configure authentication. Unlike GitHub Desktop, command line git will not allow you to use your username and password for authentication. You'll need to set up an alternative method. Here I'll cover using SSH keys.
+You'll need to configure authentication. Unlike GitHub Desktop, command line git will not allow you to use your username and password for authentication. You'll need to set up an alternative method. Here I'll cover using SSH keys. You can also use a personal access token, [which GitHub covers in detail here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
 
 I'm going to assume you're using WSL, but these steps should be very similar for Linux in general.
 
