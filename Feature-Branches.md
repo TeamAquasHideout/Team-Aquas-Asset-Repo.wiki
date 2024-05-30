@@ -158,6 +158,15 @@ Adds a clock that tracks the in-game time to the start menu, as seen below. See 
 
 ![start_menu_clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/61a7e694-7891-4da6-89c3-7727d18eea6f)
 
+### [Trainer Class Switch Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/trainer-class-switch-chance)
+_Written for pokeemerald-expansion 1.8.X_
+
+`HasBadOdds` is a function that, in general terms, prompts mid-battle switches when the AI does not have a good matchup and has a good switchin candidate in their party. This function has always had a hardcoded 50% chance to return FALSE to avoid excessive switching that can bog down gameplay.
+
+I thought it would be fun to tie this switching chance to Trainer Class, so Jugglers could switch constantly if appropriate, Gym Leaders could switch more than the average trainer, and Youngsters could barely switch at all, with all of those switches still being sensible ones based on the `HasBadOdds` check.
+
+All of the trainer classes have been set to what was the hardcoded 50% chance by default. There's an example comment you can follow if you search for SAMPLE TRAINER_CLASS to modify the chances as you see fit! Any trainer classes without a specified switch chance will just use the default.
+
 ### [Ability Changer](https://github.com/Pawkkie/pokeemerald-expansion/tree/ability-changer)
 _Written for pokeemerald-expansion 1.7.X_
 
@@ -172,15 +181,6 @@ Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bu
 
 Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
 
-
-### [Trainer Class Switch Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/trainer-class-switch-chance)
-_Written for pokeemerald-expansion 1.8.X_
-
-`HasBadOdds` is a function that, in general terms, prompts mid-battle switches when the AI does not have a good matchup and has a good switchin candidate in their party. This function has always had a hardcoded 50% chance to return FALSE to avoid excessive switching that can bog down gameplay.
-
-I thought it would be fun to tie this switching chance to Trainer Class, so Jugglers could switch constantly if appropriate, Gym Leaders could switch more than the average trainer, and Youngsters could barely switch at all, with all of those switches still being sensible ones based on the `HasBadOdds` check.
-
-All of the trainer classes have been set to what was the hardcoded 50% chance by default. There's an example comment you can follow to modify the chances as you see fit! Any trainer classes without a specified switch chance will just use the default.
 
 
 ### [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
