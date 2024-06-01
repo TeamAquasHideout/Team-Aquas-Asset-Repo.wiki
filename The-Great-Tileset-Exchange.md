@@ -1,0 +1,21 @@
+After some discussion in the Discord about how time consuming making tilesets is and how it can limit the scope of what's feasible in a romhack, the suggestion was made to source a community "hitlist" of tilesets, with the intent of various members of the community signing up to contribute various tilesets from the list with the commitment of sharing them on the asset repository when they're finished. This was everyone can use all the tilesets made, and hopefully we can all reduce one another's workload while mutually benefiting. **Credits are definitely still required.**
+
+Feel free to add new tilesets to the hitlist, and to sign up to make tilesets that still need a designer!
+
+### The Hitlist
+
+* Underground village in a gemstone mine
+* Cherry blossom forest town
+* Fall theme town with lighthouse
+* Undercity sewers
+* Run-down city, like a more grey version of Pyrite town from Pokémon Colosseum
+* Swamp
+* Some sort of shogun city with pagodas with gold and jade etc.
+* A messy Asian market with signs hanging everywhere and a million different products, Pokémon in crates, rows of cakes and vegetables, etc.
+* Botanical garden with metal hoops around the grass and a lot of plants with signs saying what they are
+* A volcano (indoor + outdoor areas) that looks nicer that Mt. Chimney
+* Underwater old temple ruins
+
+### Works In Progress
+
+Snowy forest / mountaintop - Pawkkie
