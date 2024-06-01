@@ -1,3 +1,5 @@
+## What Is This?
+
 After some discussion in the Discord about how time consuming making tilesets is and how it can limit the scope of what's feasible in a romhack, the suggestion was made to source a community "hitlist" of tilesets, with the intent of various members of the community signing up to contribute various tilesets from the list with the commitment of sharing them on the asset repository when they're finished. This way everyone can use all the tilesets made, and hopefully we can all reduce one another's workload while mutually benefiting. **Credits are definitely still required.**
 
 Do not feel like you have to follow a hitlist suggestion verbatim either! Exercise your own creativity.
@@ -15,7 +17,7 @@ Feel free to add new tilesets to the hitlist, and to sign up to make tilesets th
 
 Here's a quick link to the accompanying [asset folder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange).
 
-### The Hitlist
+## The Hitlist
 
 * Underground village in a gemstone mine
 * Cherry blossom forest town
@@ -29,11 +31,11 @@ Here's a quick link to the accompanying [asset folder](https://github.com/Pawkki
 * A volcano (indoor + outdoor areas) that looks nicer that Mt. Chimney
 * Underwater old temple ruins
 
-### Works In Progress
+## Works In Progress
 
 * Snowy forest / mountaintop - Pawkkie
 
-### Finished
+## Finished
 
 * [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Autumn%20Ruins) - Ekat's team, Rahtak
 
