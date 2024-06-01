@@ -7,7 +7,7 @@ The only submission criteria is as follows:
 * The tilesets are formatted to be readily inserted into pokeemerald
 * Credits are included
 
-If you have custom tilesets that use a thousand colours, feel free to submit them to the repository! That is just not the goal of the Exchange, which is to make readily usable tilesets more freely available.
+If you have custom tilesets that use a thousand colours etc., feel free to submit them to the repository! That is just not the goal of the Exchange, which is to make readily usable tilesets more freely available.
 
 Feel free to add new tilesets to the hitlist, and to sign up to make tilesets that still need a designer!
 
