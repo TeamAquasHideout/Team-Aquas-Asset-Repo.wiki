@@ -19,6 +19,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Dynamic Warp](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Dynamic-Warp)
 * [Support 2x2 Cities on the Region Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Support-2x2-Cities-on-the-Region-Map)
 * [Buffing & Adding Abilities](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-&-Adding-abilities>)
+* [Micro Tileset Insertion Summary](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Micro-Tileset-Insertion-Summary>)
 
 ### Pokecommunity Tutorials
 * [How to build the Pokémon GBA decomps using WSL (Win10/11)](https://www.pokecommunity.com/threads/tutorial-how-to-build-the-pok%C3%A9mon-gba-decomps-using-wsl-win10.432351/)
