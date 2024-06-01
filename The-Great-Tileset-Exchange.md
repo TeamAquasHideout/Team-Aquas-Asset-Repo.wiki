@@ -17,6 +17,30 @@ Feel free to add new tilesets to the hitlist, and to sign up to make tilesets th
 
 Here's a quick link to the accompanying [asset folder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange).
 
+## How Do I Make A Tileset?
+
+That's outside the scope of this wiki page, but there's an excellent [Tile insertion guide](https://www.pokecommunity.com/threads/tile-inserting-animating-tutorial.422362/) on Pokecommunity for the conventional manual approach, and also the [Porytiles Wiki](https://github.com/grunt-lucas/porytiles/wiki) if you're interested in a newer, more automated approach.
+
+## How Do I Export My Tileset To Upload?
+
+There are two ways of doing this, exporting from porymap, and just copying parts of the folders porymap is accessing. I recommend the latter, as it's faster.
+
+1. Navigate to `pokeemerald -> data -> tilesets`, then the primary or secondary directory depending on your tileset, then the folder with your tileset's name on it. It's contents should look something like this.
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/e6b8cf1c-b748-45ce-8345-2a9e76d360fe)
+
+2. Grab the following files:
+- `metatile_attributes.bin`
+- `metatiles.bin`
+- `tiles.4bpp`
+- `tiles.4bpp.lz`
+- `tiles.png`
+- the entire `palettes` folder
+
+Put them in a new folder that you'll be submitting to the asset repository labeled with your tileset name on it. This is all the material needed to insert your tileset.
+
+3. Add a README.md file based on the [this template](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange). Please include an example map using your tileset so users can see how pretty it can look! If you name it `example.png` in the folder, then the README will display it for you as is.
+
 ## The Hitlist
 
 * Underground village in a gemstone mine
