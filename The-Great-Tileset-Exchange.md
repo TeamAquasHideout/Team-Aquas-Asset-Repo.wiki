@@ -56,3 +56,5 @@ Here's a quick link to the accompanying [asset folder](https://github.com/Pawkki
 * [Pyramid Interior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Pyramid%20Interior%20Secondary) - Various, ported by Rahtak
 
 * [Vanilla With Snow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Emerald%20Slide) - Ryu, Archie, Pawkkie
+
+* [Valencia Island](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Valencia%20Island) - Various
