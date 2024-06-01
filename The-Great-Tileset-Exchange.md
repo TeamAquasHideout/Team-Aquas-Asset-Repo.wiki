@@ -27,4 +27,10 @@ Feel free to add new tilesets to the hitlist, and to sign up to make tilesets th
 
 ### Works In Progress
 
-Snowy forest / mountaintop - Pawkkie
+* Snowy forest / mountaintop - Pawkkie
+
+### Finished
+
+* [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Autumn%20Ruins) - Ekat's team + Rahtak
+
+* [Vanilla With Snow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Emerald%20Slide) - Ryu, Archie, Pawkkie
