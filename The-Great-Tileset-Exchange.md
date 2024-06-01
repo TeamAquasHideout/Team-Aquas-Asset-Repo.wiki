@@ -1,5 +1,12 @@
 After some discussion in the Discord about how time consuming making tilesets is and how it can limit the scope of what's feasible in a romhack, the suggestion was made to source a community "hitlist" of tilesets, with the intent of various members of the community signing up to contribute various tilesets from the list with the commitment of sharing them on the asset repository when they're finished. This was everyone can use all the tilesets made, and hopefully we can all reduce one another's workload while mutually benefiting. **Credits are definitely still required.**
 
+The only submission criteria is as follows:
+
+* The tilesets are formatted to be readily inserted into pokeemerald
+* Credits are included
+
+If you have custom tilesets that use a thousand colours, feel free to submit them to the repository! That is just not the goal of the Exchange, which is to make readily usable tilesets more freely available.
+
 Feel free to add new tilesets to the hitlist, and to sign up to make tilesets that still need a designer!
 
 **If you're making a tileset that _isn't_ on this list, but you'd still like to share it, please feel free to contribute to the exchange anyways! Often people don't know what they want until they see it :D**
