@@ -35,10 +35,24 @@ Here's a quick link to the accompanying [asset folder](https://github.com/Pawkki
 
 ### Finished
 
-* [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Autumn%20Ruins) - Ekat's team, Rahtak
+* [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Autumn%20Ruins) - Ekat's team, Rahtak
 
-* [Lugia movie altar](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Lugia%20movie%20altar) Ekat's team, Rahtak
+* [Lugia movie altar](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Lugia%20Movie%20Altar) - Ekat's team, Rahtak
 
-* [Shady Forest](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Shady%20Forest) Ekat's team, Rahtak
+* [Shady Forest](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Shady%20Forest) Ekat's team, Rahtak
+
+* [Desert Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Shady%20Forest) - Various, ported by Rahtak
+
+* [Desert Pyramid Exterior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Pyramid%20Exterior%20Secondary) - Various, ported by Rahtak
+
+* [Desert Village Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Village%20Secondary) - Various, ported by Rahtak
+
+* [Dojo Exterior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Village%20Secondary)  Various, ported by Rahtak
+
+* [Dojo Interior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Dojo%20Interior%20Secondary) - Various, ported by Rahtak
+
+* [Pyramid Interior Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Pyramid%20Interior%20Primary) - Various, ported by Rahtak
+
+* [Pyramid Interior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Pyramid%20Interior%20Secondary) - Various, ported by Rahtak
 
 * [Vanilla With Snow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Emerald%20Slide) - Ryu, Archie, Pawkkie
