@@ -29,15 +29,7 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 
 ![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/e6b8cf1c-b748-45ce-8345-2a9e76d360fe)
 
-2. Grab the following files:
-- `metatile_attributes.bin`
-- `metatiles.bin`
-- `tiles.4bpp`
-- `tiles.4bpp.lz`
-- `tiles.png`
-- the entire `palettes` folder
-
-Put them in a new folder that you'll be submitting to the asset repository labeled with your tileset name on it. This is all the material needed to insert your tileset.
+2. Grab all of these files. Put them in a new folder that you'll be submitting to the asset repository labeled with your tileset name on it. This is all the material needed to insert your tileset.
 
 3. Add a README.md file based on the [this template](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange). Please include an example map using your tileset so users can see how pretty it can look! If you name it `example.png` in the folder, then the README will display it for you as is.
 
