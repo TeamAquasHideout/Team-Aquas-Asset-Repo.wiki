@@ -1,6 +1,6 @@
 After some discussion in the Discord about how time consuming making tilesets is and how it can limit the scope of what's feasible in a romhack, the suggestion was made to source a community "hitlist" of tilesets, with the intent of various members of the community signing up to contribute various tilesets from the list with the commitment of sharing them on the asset repository when they're finished. This was everyone can use all the tilesets made, and hopefully we can all reduce one another's workload while mutually benefiting. **Credits are definitely still required.**
 
-Do not feel like you have to follow a hitlist suggestion verbatim either! Exercise your own creativity :D
+Do not feel like you have to follow a hitlist suggestion verbatim either! Exercise your own creativity.
 
 The only submission criteria is as follows:
 
