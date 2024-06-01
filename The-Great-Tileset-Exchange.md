@@ -2,7 +2,7 @@ After some discussion in the Discord about how time consuming making tilesets is
 
 Feel free to add new tilesets to the hitlist, and to sign up to make tilesets that still need a designer!
 
-If you're making a tileset that _isn't_ on this list, but you'd still like to share it, please feel free to contribute to the exchange anyways! Often people don't know what they want until they see it :D
+**If you're making a tileset that _isn't_ on this list, but you'd still like to share it, please feel free to contribute to the exchange anyways! Often people don't know what they want until they see it :D**
 
 ### The Hitlist
 
