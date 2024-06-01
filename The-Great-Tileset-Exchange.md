@@ -13,7 +13,7 @@ Feel free to add new tilesets to the hitlist, and to sign up to make tilesets th
 
 **If you're making a tileset that _isn't_ on this list, but you'd still like to share it, please feel free to contribute to the exchange anyways! Often people don't know what they want until they see it :D**
 
-Accompanying [asset folder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange).
+Here's a quick link to the accompanying [asset folder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange).
 
 ### The Hitlist
 
