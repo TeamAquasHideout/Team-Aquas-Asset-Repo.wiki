@@ -19,7 +19,7 @@ Here's a quick link to the accompanying [asset folder](https://github.com/Pawkki
 
 ## How Do I Make A Tileset?
 
-That's outside the scope of this wiki page, but there's an excellent [Tile insertion guide](https://www.pokecommunity.com/threads/tile-inserting-animating-tutorial.422362/) on Pokecommunity for the conventional manual approach, and also the [Porytiles Wiki](https://github.com/grunt-lucas/porytiles/wiki) if you're interested in a newer, more automated approach.
+That's outside the scope of this wiki page, but there's an excellent [ile insertion guide](https://www.pokecommunity.com/threads/tile-inserting-animating-tutorial.422362/) on Pokecommunity for the conventional manual approach, and also the [Porytiles Wiki](https://github.com/grunt-lucas/porytiles/wiki) if you're interested in a newer, more automated approach.
 
 ## How Do I Export My Tileset To Upload?
 
