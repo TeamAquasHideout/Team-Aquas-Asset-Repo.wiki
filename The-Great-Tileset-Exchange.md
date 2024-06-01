@@ -37,4 +37,8 @@ Here's a quick link to the accompanying [asset folder](https://github.com/Pawkki
 
 * [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Autumn%20Ruins) - Ekat's team, Rahtak
 
+* [Lugia movie altar](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Lugia%20movie%20altar) Ekat's team, Rahtak
+
+* [Shady Forest](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Ekat/Shady%20Forest) Ekat's team, Rahtak
+
 * [Vanilla With Snow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Emerald%20Slide) - Ryu, Archie, Pawkkie
