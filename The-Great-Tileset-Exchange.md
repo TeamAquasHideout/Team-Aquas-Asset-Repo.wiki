@@ -31,7 +31,7 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 
 2. Grab all of these files. Put them in a new folder that you'll be submitting to the asset repository labeled with your tileset name on it. This is all the material needed for anyone to insert your tileset!
 
-3. Add a README.md file based on the [this template](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange). Please include an example map using your tileset so users can see how pretty it can look! If you name it `example.png` in the folder, then the README will display it for you as is.
+3. Add a README.md file based on the [this template](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange). Please include an example map using your tileset so users can see how pretty it can look, and have an idea of how the tiles go together! If you name it `example.png` in the folder, then the README will display it for you as is.
 
 ## The Hitlist
 
