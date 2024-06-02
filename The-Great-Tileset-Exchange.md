@@ -44,7 +44,7 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 * Some sort of shogun city with pagodas with gold and jade etc.
 * A messy Asian market with signs hanging everywhere and a million different products, Pokémon in crates, rows of cakes and vegetables, etc.
 * Botanical garden with metal hoops around the grass and a lot of plants with signs saying what they are
-* A volcano (indoor + outdoor areas) that looks nicer that Mt. Chimney
+* Volcano indoor areas
 * Underwater old temple ruins
 
 ## Works In Progress
@@ -76,3 +76,5 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 * [Vanilla With Snow](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Emerald%20Slide) - Ryu, Archie, Pawkkie
 
 * [Valencia Island](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Valencia%20Island) - Various, submitted by Yak Attack
+
+* [Volcano Exterior Seconday](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Volcano) - Various, ported by Rahtak
