@@ -1,6 +1,6 @@
 Very specific tutorial incoming: having bird Pokémon that randomly spawn on roofs is a stupidly easy way to add some life to your nice little towns!
 
-> **Note:** This tutorial uses **Poryscript**. If you don't use Poryscript, ~~you should~~just paste the code in the [Poryscript Playground](https://www.huderlem.com/poryscript-playground/) to convert it back to vanilla scripting!
+> **Note:** This tutorial uses **[Poryscript](https://github.com/huderlem/poryscript/)**. If you don't use Poryscript, ~~you should~~just paste the code in the [Poryscript Playground](https://www.huderlem.com/poryscript-playground/) to convert it back to vanilla scripting!
 
 ## Solution
 
