@@ -15,7 +15,7 @@ Feel free to add new tilesets to the hitlist, and to sign up to make tilesets th
 
 **If you're making a tileset that _isn't_ on this list, but you'd still like to share it, please feel free to contribute to the exchange anyways! Often people don't know what they want until they see it :D**
 
-Here's a quick link to the accompanying [asset folder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange).
+Here's a quick link to the accompanying [asset folder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange). If you'd like to discuss your work as you're making it or have any questions, feel free to join [Team Aqua's Hideout](https://discord.gg/team-aqua-s-hideout-976252009114140682), and you'll find a thread dedicated to the Tileset Exchanged attached to the shared asset repository channel.
 
 ## How Do I Make A Tileset?
 
