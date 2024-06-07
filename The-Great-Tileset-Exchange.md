@@ -59,7 +59,7 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 
 * [Shady Forest](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Shady%20Forest) Ekat's team, Rahtak
 
-* [Desert Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Shady%20Forest) - Various, ported by Rahtak
+* [Desert Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Primary) - Various, ported by Rahtak
 
 * [Desert Pyramid Exterior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Pyramid%20Exterior%20Secondary) - Various, ported by Rahtak
 
