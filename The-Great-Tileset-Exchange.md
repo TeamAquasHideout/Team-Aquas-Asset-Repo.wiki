@@ -65,7 +65,7 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 
 * [Desert Village Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Village%20Secondary) - Various, ported by Rahtak
 
-* [Dojo Exterior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Village%20Secondary)  Various, ported by Rahtak
+* [Dojo Exterior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Dojo%20Exterior%20Secondary)  Various, ported by Rahtak
 
 * [Dojo Interior Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Dojo%20Interior%20Secondary) - Various, ported by Rahtak
 
