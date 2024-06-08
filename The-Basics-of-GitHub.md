@@ -276,3 +276,16 @@ remote: Support for password authentication was removed on August 13, 2021.
 remote: Please see https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
 fatal: Authentication failed for ...
 ```
+
+## GitHub Run Failure
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/61f0aac4-d547-4945-b0af-6acbf6e44d26)
+
+If you get an email from GitHub saying something like `Run failed`, GitHub has automatically enabled CI for your repository. CI (continuous integration) is a form of testing used on bigger projects to ensure things don't break. For most hackers' purposes, this is totally unnecessary. 
+
+You can turn it off by:
+1. Going to your repository on GitHub
+2. Selecting "Actions"
+3. Selecting "CI"
+4. Clicking the 3 dots at the top right
+5. Selecting "Disable Workflow"
