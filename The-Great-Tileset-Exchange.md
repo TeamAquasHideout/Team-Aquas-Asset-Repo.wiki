@@ -81,3 +81,5 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 * [Undercity Sewers](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Sewer) - Various, ported by Rahtak
 
 * [Gen 4 Caves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Gen%204%20Cave) - Various, ported by Rahtak
+
+* [ORAS Palette Emerald](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/All%20Tilesets%20for%20Emerald%20inspired%20by%20ORAS) - leob0505
