@@ -38,7 +38,6 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 * Underground village in a gemstone mine
 * Cherry blossom forest town
 * Fall theme town with lighthouse
-* Undercity sewers
 * Run-down city, like a more grey version of Pyrite town from Pokémon Colosseum
 * Swamp
 * Some sort of shogun city with pagodas with gold and jade etc.
@@ -78,3 +77,5 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 * [Valencia Island](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Valencia%20Island) - Various, submitted by Yak Attack
 
 * [Volcano Exterior Seconday](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Volcano) - Various, ported by Rahtak
+
+* [Undercity Sewers](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Sewer) - Various, ported by Rahtak
