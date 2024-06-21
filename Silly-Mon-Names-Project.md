@@ -68,7 +68,7 @@ Pidgey
 - Small Pigeon
 
 Pidgeotto
-- 
+- Cross Pigeon
 
 Pidgeot
 - Big Pigeon
@@ -76,12 +76,10 @@ Pidgeot
 Pidgeot (Mega)
 
 Rattata
-
-Rattata (Alolan)
+- Angry Rat
 
 Raticate
-
-Raticate (Alolan)
+- Angrier Rat
 
 Spearow
 
@@ -1073,12 +1071,11 @@ Cherrim (Overcast)
 Cherrim (Sunshine)
 
 Shellos (East)
+- Slug
 
-Shellos (West)
-
-Gastrodon (East)
-
-Gastrodon (West)
+Gastrodon 
+- Slug Slug
+- Bright Slug
 
 Ambipom
 
@@ -1111,6 +1108,10 @@ Bronzor
 Bronzong
 
 Bonsly
+- Cry Plant
+- Cry Bonsai
+- Sad Bonsai
+- Hard Tree
 
 Mime Jr.
 
