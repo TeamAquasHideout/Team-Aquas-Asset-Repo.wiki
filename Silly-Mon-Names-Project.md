@@ -26,16 +26,21 @@ Charmander
 Charmeleon
 
 Charizard
+- Fire Dragon
 
 Charizard (Mega X)
 
 Charizard (Mega Y)
 
 Squirtle
+- Sus Turtle
+- Drool Turtle
 
 Wartortle
+- Regal Turtle
 
 Blastoise
+- Gun Turtle
 
 Blastoise (Mega)
 
@@ -881,6 +886,7 @@ Castform (Snowy)
 Castform (Sunny)
 
 Kecleon
+- Weird Lizard
 
 Shuppet
 
