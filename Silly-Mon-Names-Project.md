@@ -900,6 +900,7 @@ Glalie
 Glalie (Mega)
 
 Spheal
+- Rolly Friend
 
 Sealeo
 
@@ -1090,6 +1091,7 @@ Bonsly
 Mime Jr.
 
 Happiny
+- Noisy Egg
 
 Chatot
 
