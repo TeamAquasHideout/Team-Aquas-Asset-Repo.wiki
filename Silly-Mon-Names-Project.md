@@ -45,24 +45,33 @@ Blastoise
 Blastoise (Mega)
 
 Caterpie
+- Caterpillar
+- Green Worm
 
 Metapod
+- Green Cocoon
 
 Butterfree
 
 Weedle
+- Pointy Worm
 
 Kakuna
+- Ex-worm
 
 Beedrill
+- Pointy Bee
 
 Beedrill (Mega)
 
 Pidgey
+- Small Pigeon
 
 Pidgeotto
+- 
 
 Pidgeot
+- Big Pigeon
 
 Pidgeot (Mega)
 
@@ -1931,6 +1940,7 @@ Minior (Violet Core)
 Komala
 
 Turtonator
+- Mine Turtle
 
 Togedemaru
 
