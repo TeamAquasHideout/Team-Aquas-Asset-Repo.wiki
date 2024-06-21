@@ -2035,6 +2035,7 @@ Dottler
 Orbeetle
 
 Nickit
+- Sneaky Fox
 
 Thievul
 
