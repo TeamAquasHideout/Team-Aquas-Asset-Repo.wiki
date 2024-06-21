@@ -5,6 +5,8 @@ How would you refer to a Pokémon who's name you didn't know? If you have though
 
 Names must be **no more than 12 characters total**. Feel free to write as many as you want for as many mons as you want, and add your name next to yours if you like.
 
+Full credit to PurrfectDoodle for the amazing idea!
+
 # The List
 
 Bulbasaur
