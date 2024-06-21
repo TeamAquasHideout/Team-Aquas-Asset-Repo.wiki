@@ -9,6 +9,7 @@ Instructions for how to set up a local copy of the asset repository, how to keep
 Wouldn't it be nice if you could have cool tilesets without having to make all of them yourself? What if you could make one cool tileset to share, and enjoy all of the other tilesets other collaborators have made for the same purpose? If this sounds good, The Great Tileset Exchange is for you!
 
 ### [Silly Mon Names Project](Silly-Mon-Names-Project)
+What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? Please contribute to list of not-mon-name mon names!
 
 ### [Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
 List of feature branches by author, as well as descriptions / pictures / video of what they do and how to use them, as applicable. If you'd like to contribute your branches to the wiki, send a message in our [Discord server](https://discord.gg/hX3a63RYzZ) or PM @pawkkie on Discord directly.
