@@ -15,3 +15,5 @@ POKEBLOCK   = 55 56 57 58 59
 Now, in any of your strings, you can add {POKE} and it will display "POKé" in the stylized text seen in the screenshot above.  
 The example line of code that prints that string from the screenshot is: `.string "This {POKE} looks like it can be\n"`.
 
+The last thing I'll add is that if you look in your `graphics/fonts` folder, you can see the images where these characters get pulled from, so if you want to do more things like this, I'd suggest looking at those!
+
