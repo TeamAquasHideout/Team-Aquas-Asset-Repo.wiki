@@ -18,8 +18,6 @@ Ivysaur
 Venusaur
 - Tree Dino
 
-Venusaur (Mega)
-
 Charmander
 - Spicy Lizard
 
@@ -27,10 +25,6 @@ Charmeleon
 
 Charizard
 - Fire Dragon
-
-Charizard (Mega X)
-
-Charizard (Mega Y)
 
 Squirtle
 - Sus Turtle
@@ -41,8 +35,6 @@ Wartortle
 
 Blastoise
 - Gun Turtle
-
-Blastoise (Mega)
 
 Caterpie
 - Caterpillar
@@ -62,8 +54,6 @@ Kakuna
 Beedrill
 - Pointy Bee
 
-Beedrill (Mega)
-
 Pidgey
 - Small Pigeon
 
@@ -72,8 +62,6 @@ Pidgeotto
 
 Pidgeot
 - Big Pigeon
-
-Pidgeot (Mega)
 
 Rattata
 - Angry Rat
