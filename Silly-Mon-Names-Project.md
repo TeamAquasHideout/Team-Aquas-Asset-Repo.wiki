@@ -10,15 +10,18 @@ Full credit to PurrfectDoodle for the amazing idea!
 # The List
 
 Bulbasaur
+- Bulb Dino
 
 Ivysaur
+- Ivy Dino
 
 Venusaur
+- Tree Dino
 
 Venusaur (Mega)
 
 Charmander
-
+- Spicy Lizard
 Charmeleon
 
 Charizard
@@ -264,6 +267,7 @@ Gengar
 Gengar (Mega)
 
 Onix
+- Rock Noodle
 
 Drowzee
 
@@ -274,10 +278,12 @@ Krabby
 Kingler
 
 Voltorb
+- Bad Ball
 
 Voltorb (Hisuian)
 
 Electrode
+- Worse Ball
 
 Electrode (Hisuian)
 
@@ -646,6 +652,7 @@ Sceptile
 Sceptile (Mega)
 
 Torchic
+- Hot Chick
 
 Combusken
 
@@ -716,6 +723,7 @@ Surskit
 Masquerain
 
 Shroomish
+- Angry Shroom
 
 Breloom
 
@@ -1106,6 +1114,8 @@ Garchomp
 Garchomp (Mega)
 
 Munchlax
+- Nomnomnivore
+- Big Noms
 
 Riolu
 
