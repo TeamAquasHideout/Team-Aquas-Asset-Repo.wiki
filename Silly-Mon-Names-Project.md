@@ -70,26 +70,31 @@ Raticate
 - Angrier Rat
 
 Spearow
+- Cross Sparrow
 
 Fearow
+- Angry Bird
 
 Ekans
+- Snake
 
 Arbok
+- Kobra
+- Long Snake
+- Mad Snake
 
 Pikachu
+- Shocky Mouse
+- Zappy Rodent
+- Zappy Mouse
+- e-rat
 
 Raichu
 
-Raichu (Alolan)
-
 Sandshrew
-
-Sandshrew (Alolan)
+- Earthy Mouse
 
 Sandslash
-
-Sandslash (Alolan)
 
 Nidoran (Female)
 
