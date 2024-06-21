@@ -1,5 +1,5 @@
 # Setting Up GitHub
-_Pawkkie_
+_Pawkkie and RavePossum_
 
 Before you start, you'll need to do a few things if you haven't already:
 - [Make a GitHub account](https://github.com/signup)
