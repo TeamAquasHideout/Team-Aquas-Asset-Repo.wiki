@@ -10,11 +10,10 @@ This UI has the following issues:
 
 _Simplified: The start menu is hard coded for vanilla pokeemerald!_
 
-Sooooooo..... 
-
-# Here is a list of what I wish I had known before making this UI:
- - You don't want to cleanup the overworld before entering the UI
- - You don't want to cleanup every background or sprites when leaving the UI
- - You have to copy the save window code from `src/start_menu.c` if you are creating the start menu from scratch
- - Menu options can be in different order, depending on if you have e.g. a Pokemon or the Pokenav
- - When using sprites, make sure that they'll show properly with DNS, Dynamic OW Palettes and Scanline-Effects such as caves that require flash
+# List of what I wish I had known before making this UI:
+ - **You don't want to cleanup the overworld before entering the UI**
+ - **You don't want to cleanup every background or sprites when leaving the UI**
+ - **You have to copy the save window code from `src/start_menu.c` if you are creating the start menu from scratch**
+ - **Menu options can be in different order, depending on if you have e.g. a Pokemon or the Pokenav**
+ - **When using sprites, make sure that they'll show properly with DNS, Dynamic OW Palettes and Scanline-Effects such as caves that require flash**
+ - **Make sure that there's a normal start menu and the one in the safari zone**
