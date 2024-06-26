@@ -6,5 +6,5 @@ Feel free to make new pages on here if you have at least some experience on a ce
 # Pages
 
 ### Written by Vol
-* [Start Menu]()
+* [Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Start-Menu-Caveats)
 
