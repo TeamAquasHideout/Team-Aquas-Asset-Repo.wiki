@@ -33,7 +33,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Buffing & Adding Abilities](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Buffing-&-Adding-abilities>)
 
 ### Miscellaneous
-*[Adding "POKé" as a Stylized Text Option](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-%22POK%C3%A9%22-as-a-Stylized-Text-Option)
+* [Adding "POKé" as a Stylized Text Option](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-%22POK%C3%A9%22-as-a-Stylized-Text-Option)
 
 
 ## Pokecommunity Tutorials
