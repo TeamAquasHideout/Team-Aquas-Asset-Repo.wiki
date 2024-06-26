@@ -1,1 +1,1 @@
-The pages on her are written by experienced Gen. 3 developers.
+This was written on pokeemerald-expansion v1.8.4, but I would expect it would be compatible anywhere that the graphics/fonts/latin_normal.png exists.
