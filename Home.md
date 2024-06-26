@@ -20,7 +20,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 ### [Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Tutorials)
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
-### [What you need to know before creating X]()
+### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
 Pages that tell you important things that you need to keep in mind, before creating something.
 ***
 
