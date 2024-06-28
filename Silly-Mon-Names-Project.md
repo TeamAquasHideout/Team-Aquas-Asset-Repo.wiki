@@ -500,6 +500,7 @@ Sudowoodo
 Politoed
 
 Hoppip
+- Leafy cat
 
 Skiploom
 
