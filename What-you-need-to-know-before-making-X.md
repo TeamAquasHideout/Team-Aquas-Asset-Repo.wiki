@@ -7,11 +7,9 @@ That is what this page is aiming to do: Helping you to plan your code structure 
 
 Feel free to make new pages on here if you have at least some experience on a certain topic. If you want to fix or change someones page, make sure to ask in **the** [Discord server](https://discord.gg/sNNCZxcXnA) :D
 
-# Table of Contents
-
-## Written by Vol
-* [Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Start-Menu-Caveats)
-
+# -- TABLE OF CONTENTS --
+- [Vol](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X#---written-by-vol---)
+# -- Written by Vol --
 ## Overworld Menus/UIs
 It doesn't matter if it's a `start menu` or a `shop menu`, making such UI is complex and not straight forward. Depending on the use case of the UI, you have to keep different things in mind.
 Because of that, I categorized them into two categories:
