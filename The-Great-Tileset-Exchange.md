@@ -33,6 +33,19 @@ There are two ways of doing this, exporting from porymap, and just copying parts
 
 3. Add a README.md file based on the [this template](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange). Please include an example map using your tileset so users can see how pretty it can look, and have an idea of how the tiles go together! If you name it `example.png` in the folder, then the README will display it for you as is.
 
+## How Do I Insert A Tileset From The Exchange?
+Tilesets from The Great Tileset Exchange are specifically designed to be easy to insert into gen 3 decomps. To insert a full tileset from the exchange into porymap, follow these steps:
+
+1. Download the tileset you want
+
+2. Make a new tileset in porymap, named appropriately for what you want your new tileset to be called
+
+3. Replace the newly generated folder in `data\tilesets` (primary or secondary depending on the tileset) with the folder you downloaded
+
+4. Refresh porymap
+
+If you instead want to replace an existing tileset, such as with one of LeoB's ORAS palettes, replace the existing tileset data instead of making a new tileset. 
+
 ## The Hitlist
 
 * Underground village in a gemstone mine
