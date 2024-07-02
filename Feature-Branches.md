@@ -188,7 +188,7 @@ _Written for pokeemerald-expansion 1.7.X_
 
 Both of the implementations here have bugs. Up to you whether the bugs are worth it. Feel free to iterate on the branches and post fixed versions!
 
-I _**DO NOT**_ recommend using this branch on current expansion, and with plans to add merrp's systems to expansion in the roadmap I won't be updating this further. I'm leaving it available in case anyone would like to tinker with it or needs a WIP version of this isolated feature for any reason, but I absolutely do not recommend using it as a complete and functional feature branch.
+Update 2024/07/01 - I _**DO NOT**_ recommend using this branch on current expansion, and with plans to add merrp's systems to expansion in the roadmap I won't be updating this further. I'm leaving it available in case anyone would like to tinker with it or needs a WIP version of this isolated feature for any reason, but I absolutely do not recommend using it as a complete and functional feature branch. :)
 
 This combines Disturbo's overworld shadows [branch](https://github.com/NotToDisturb/pokeemerald/compare/master...shadows) with fixes and updates from merrp's lighting [branch](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald), isolated as best I can. Dynamic palettes is not required, but the shadows are disabled in sandstorms and fog due to visual bugs I'm unable to fix.
 
