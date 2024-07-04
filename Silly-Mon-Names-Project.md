@@ -914,8 +914,10 @@ Absol (Mega)
 Wynaut
 
 Snorunt
+- Cold Dumpling
 
 Glalie
+- Angry Icecube
 
 Glalie (Mega)
 
