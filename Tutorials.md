@@ -43,6 +43,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Tile Insertion And Animation](https://www.pokecommunity.com/showthread.php?t=422362)
 * [New Map Sections And Popups](https://www.pokecommunity.com/showthread.php?t=433496)
 * [How to Add, Edit, and Understand Music in Pokéemerald](https://www.pokecommunity.com/threads/how-to-add-edit-and-understand-music-in-pokeemerald.444317/)
+* [How to Fix LF Line Endings Palette Error](https://www.pokecommunity.com/threads/error-when-trying-to-make-pokeemerald-expansion-with-show-type-effectiveness-in-battle.499342/)
 
 ## Archie's Video Tutorials
 * [Team Aqua's Hideout - ROM Hacking Tutorials (YouTube)](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU)
