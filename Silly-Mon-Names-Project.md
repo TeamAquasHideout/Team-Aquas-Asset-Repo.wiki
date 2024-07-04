@@ -3,7 +3,7 @@
 # The Concept
 How would you refer to a Pokémon who's name you didn't know? If you have thoughts on how to answer this question, please add them to the list! Would *highly* recommend using CTRL + F to find the mon you'd like to add a name to.
 
-Names must be **no more than 12 characters total**. Feel free to write as many as you want for as many mons as you want, and add your name next to your mon names if you like.
+Names must be **no more than 18 characters total**. Feel free to write as many as you want for as many mons as you want, and add your name next to your mon names if you like.
 
 Full credit to PurrfectDoodle for the amazing idea!
 
