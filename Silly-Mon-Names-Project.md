@@ -294,8 +294,10 @@ Electrode
 Electrode (Hisuian)
 
 Exeggcute
+- Omelette?
 
 Exeggutor
+- Egg Tree
 
 Exeggutor (Alolan)
 
@@ -316,6 +318,7 @@ Koffing
 Weezing
 
 Weezing (Galarian)
+- Toxic Tophat
 
 Rhyhorn
 
@@ -537,6 +540,7 @@ Unown
 Wobbuffet
 
 Girafarig
+- Aibohphobia
 
 Pineco
 
@@ -2393,12 +2397,14 @@ Annihilape
 Clodsire
 
 Farigiraf
+- Ailihphilia
 
 Dudunsparce (Two-Segment)
 
 Dudunsparce (Three Segment)
 
 Kingambit
+- Checkmate
 
 Great Tusk
 
