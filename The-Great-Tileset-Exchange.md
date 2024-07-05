@@ -96,4 +96,6 @@ If you instead want to replace an existing tileset, such as with one of LeoB's O
 
 * [ORAS Palette Emerald](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/All%20Tilesets%20for%20Emerald%20inspired%20by%20ORAS) - leob0505
 
-* [Underwater Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Secondary) - Various, ported by Rahtak
+* [Underwater Ruins Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Primary) - Various, ported by Rahtak
+
+* [Underwater Ruins Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Secondary) - Various, ported by Rahtak
