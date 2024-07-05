@@ -57,7 +57,6 @@ If you instead want to replace an existing tileset, such as with one of LeoB's O
 * A messy Asian market with signs hanging everywhere and a million different products, Pokémon in crates, rows of cakes and vegetables, etc.
 * Botanical garden with metal hoops around the grass and a lot of plants with signs saying what they are
 * Volcano indoor areas
-* Underwater old temple ruins
 
 ## Works In Progress
 
@@ -96,3 +95,5 @@ If you instead want to replace an existing tileset, such as with one of LeoB's O
 * [Gen 4 Caves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Gen%204%20Cave) - Various, ported by Rahtak
 
 * [ORAS Palette Emerald](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/All%20Tilesets%20for%20Emerald%20inspired%20by%20ORAS) - leob0505
+
+* [Underwater Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Secondary) - Various, ported by Rahtak
