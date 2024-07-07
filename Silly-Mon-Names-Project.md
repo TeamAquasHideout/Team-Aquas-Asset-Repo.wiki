@@ -45,6 +45,9 @@ Metapod
 
 Butterfree
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/758e2125-f2db-4f61-89f5-4083f6d2a826)
+
+
 Weedle
 - Pointy Worm
 
@@ -162,6 +165,9 @@ Persian (Alolan)
 
 Psyduck
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/b9be1643-d27f-4a5b-954c-3d5e3de11352)
+
+
 Golduck
 
 Mankey
@@ -184,6 +190,8 @@ Poliwrath
 
 Abra
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/ff80554e-1c90-4851-89dc-e26b3c18eccb)
+
 Kadabra
 
 Alakazam
@@ -197,6 +205,9 @@ Machoke
 Machamp
 
 Bellsprout
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/907686d6-a944-4dc3-987d-05c6ad93e881)
+
 
 Weepinbell
 
@@ -220,9 +231,14 @@ Golem (Alolan)
 
 Ponyta
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/7c300fe3-ff91-4365-862d-1d9c6b2ba900)
+
+
 Ponyta (Galarian)
 
 Rapidash
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/76a016d6-df59-4e10-8aac-a230a3f96724)
 
 Rapidash (Galarian)
 
@@ -266,6 +282,9 @@ Cloyster
 
 Gastly
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/750579d8-eeb5-4266-8c63-e68c1e2fd677)
+
+
 Haunter
 
 Gengar
@@ -273,6 +292,9 @@ Gengar
 Gengar (Mega)
 
 Onix
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/51c2b49e-dc9e-45d6-aee4-1a174e31c2b8)
+
 - Rock Noodle
 
 Drowzee
@@ -382,9 +404,18 @@ Eevee
 
 Vaporeon
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/6981751a-6a6a-46f0-9c04-6d650a71c793)
+
+
 Jolteon
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/d90a9a5e-ea2b-4bfe-9c24-d18e577b41eb)
+
+
 Flareon
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/af2d8cef-c152-4e94-8fcc-af5f7d966fdb)
+
 
 Porygon
 
@@ -470,6 +501,9 @@ Chinchou
 
 Lanturn
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/7e9d980b-8f10-487e-9fb5-eff2b11a3227)
+
+
 Pichu
 
 Cleffa
@@ -525,7 +559,13 @@ Quagsire
 
 Espeon
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/79a630cd-203f-400f-81d2-2d9eb74de1e6)
+
+
 Umbreon
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/ddbe84c2-b169-4743-9c93-7d49612f38c6)
+
 
 Murkrow
 
@@ -547,6 +587,12 @@ Pineco
 Forretress
 
 Dunsparce
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/db247cb4-8db4-4a42-9588-e79ba7c8af76)
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/3d7d070e-9a0c-4939-8021-ebc8ca69d2d5)
+
+
 
 Gligar
 
@@ -638,6 +684,9 @@ Raikou
 
 Entei
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/67e74d20-4a41-45d6-a665-23e5ee5968c0)
+
+
 Suicune
 
 Larvitar
@@ -645,6 +694,9 @@ Larvitar
 Pupitar
 
 Tyranitar
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/59d4aa90-b743-4ef1-819c-3048d992fe80)
+
 
 Tyranitar (Mega)
 
@@ -705,11 +757,17 @@ Lotad
 
 Lombre
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/786cf4e6-28e3-4585-b24e-92a494ff1cba)
+
+
 Ludicolo
 
 Seedot
 
 Nuzleaf
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/251f5d08-da4a-4856-810d-59a446652a0c)
+
 
 Shiftry
 
@@ -731,9 +789,16 @@ Gardevoir (Mega)
 
 Surskit
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/4918d943-e38f-4628-8c87-91e915c72827)
+
 Masquerain
 
 Shroomish
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/307872cf-ca24-4beb-9900-03f365560efc)
+
+^non dominant hand
+
 - Angry Shroom
 
 Breloom
@@ -754,11 +819,17 @@ Whismur
 
 Loudred
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/a004088f-de37-4523-9364-3090873b7a21)
+
+
 Exploud
 
 Makuhita
 
 Hariyama
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/f5e9b81a-b354-49fe-b74c-9b4b29d34f22)
+
 
 Azurill
 
@@ -808,6 +879,9 @@ Roselia
 
 Gulpin
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/d29d9f6a-ee4a-4fea-bae0-3ad597ed2825)
+
+
 Swalot
 
 Carvanha
@@ -822,6 +896,9 @@ Wailord
 
 Numel
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/eb60b864-b12f-421c-9d24-c842a70c166e)
+
+
 Camerupt
 
 Camerupt (Mega)
@@ -833,6 +910,9 @@ Spoink
 Grumpig
 
 Spinda
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/fe1c2dcf-cf61-44e6-a1d0-1b2b3514d20a)
+
 
 Trapinch
 
@@ -848,6 +928,9 @@ Swablu
 
 Altaria
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/cbad03c2-c784-4522-87de-9a4d35630e99)
+
+
 Altaria (Mega)
 
 Zangoose
@@ -856,7 +939,13 @@ Seviper
 
 Lunatone
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/2f938234-b3e8-4cf9-b1d7-6d9432de3ad4)
+
+
 Solrock
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/63a60a6d-53b6-45f4-aa93-661b8715ad08)
+
 
 Barboach
 
@@ -883,6 +972,10 @@ Feebas
 Milotic
 
 Castform (Normal)
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/f71546b6-f1bd-4e3a-ab8e-ea5012df9d98)
+
+-Foot Balls
 
 Castform (Rainy)
 
@@ -922,11 +1015,25 @@ Glalie
 Glalie (Mega)
 
 Spheal
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/4a952362-59b3-413c-8dfe-6806db0c7134)
+
 - Rolly Friend
 
 Sealeo
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/b791cfe9-1f87-48b2-9e6b-e25841e205d8)
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/d5d4e2c8-f249-416e-be76-f5d9ec62e643)
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/6df54346-ddde-4dd7-89d9-2f9e9afdcf7e)
+
+^non dominant hand
+
 Walrein
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/952a1aa8-0141-4685-af28-8694eb873f24)
+
 
 Clamperl
 
@@ -1074,6 +1181,9 @@ Shellos (East)
 - Slug
 
 Gastrodon 
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/9a4eefaf-6382-4f38-a36a-3974a4c36e82)
+
 - Slug Slug
 - Bright Slug
 
@@ -1106,6 +1216,8 @@ Skuntank
 Bronzor
 
 Bronzong
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/f7626821-97fc-4893-a4a3-afb4de038fb3)
 
 Bonsly
 - Cry Plant
@@ -1182,11 +1294,20 @@ Magmortar
 
 Togekiss
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/4b5a451a-e561-4c02-bb98-6b73bc62d687)
+
+
 Yanmega
 
 Leafeon
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/7bd8154a-d89e-4aa2-b74a-0f37a3a81d19)
+
+
 Glaceon
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/225f0cc0-ba09-4686-a036-2587b94cec15)
+
 
 Gliscor
 
@@ -1486,6 +1607,10 @@ Alomomola
 
 Joltik
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/fff5d883-f096-4543-98da-47c1970200bb)
+
+^non dominant hand
+
 Galvantula
 
 Ferroseed
@@ -1733,6 +1858,9 @@ Amaura
 Aurorus
 
 Sylveon
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/b12d7a15-36fe-4731-88f7-a53fac15943a)
+
 
 Hawlucha
 
@@ -2272,6 +2400,9 @@ Pawmot
 
 Tandemaus
 
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/78aceb4c-54f7-4b35-999b-420a13906ff6)
+
+
 Maushold (Family of 4)
 
 Maushold (Family of 3)
@@ -2404,6 +2535,9 @@ Farigiraf
 Dudunsparce (Two-Segment)
 
 Dudunsparce (Three Segment)
+
+![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/7c46dabe-6bca-4b81-95f2-2ce7b2dd5ab8)
+
 
 Kingambit
 - Checkmate
