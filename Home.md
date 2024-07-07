@@ -18,7 +18,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
 ### [Silly Mon Names & Drawings Project](Silly-Mon-Names-&-Drawings-Project)
-What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? Please contribute to list of not-mon-name mon names!
+What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? What would those pokemon look like if they were drawn by 4 year olds? Please contribute to list of not-mon-name mon names & drawings!
 
 ### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
 Pages that tell you important things that you need to keep in mind, before creating something.
