@@ -17,7 +17,7 @@ Tutorial aimed at brand new GitHub users who want to incorporate GitHub into the
 ### [Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Tutorials)
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
-### [Silly Mon Names Project](Silly-Mon-Names-Project)
+### [Silly Mon Names & Drawings Project](Silly-Mon-Names-Project)
 What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? Please contribute to list of not-mon-name mon names!
 
 ### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
