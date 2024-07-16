@@ -47,6 +47,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
   * [Dynamic move type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#dynamic-move-type)
   * [Fog Weather](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#fog-weather)
+  * [Mystery Gift Codes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mystery-gift-codes)
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
@@ -80,6 +81,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Graion Dilach**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#graion-dilach)
   * [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
+
+- [**AlexOnl1ne**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#alexon1ine)
+  * [Rogue_BattleSpeedUp](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rogue_battlespeedup)
 
 # Other branches to check!
 
@@ -413,6 +417,8 @@ Without Modified Calc
 
 ![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
 
+TODO: Support for RHH 1.9.0.
+
 ### [Dynamic move type](https://github.com/PCG06/pokeemerald/tree/dynamic_move_type)
 Shows the move's dynamic type in the summary screen and battle menu. Ported from Elite Redux!
 
@@ -424,6 +430,13 @@ Shows the move's dynamic type in the summary screen and battle menu. Ported from
 Adds the Fog weather from the Gen 4 games and adds fog removing functionality to Defog. Ported from Complete FireRed Upgrade!
 
 ![defog](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/b61f1ba1-1cdc-4a69-b59e-12f297191085)
+
+Will be outdated when RHH 1.9.0 releases.
+
+### [Mystery Gift Codes](https://github.com/PCG06/pokeemerald/tree/MysteryGiftCodes)
+Adds a new Mystery Gift feature which uses gift codes, rather than E-Car shenanigans, like in CFRU, although no code was used from there. Credits to Pawkkie for the base implementation, which I modified and made a script for.
+
+https://github.com/user-attachments/assets/f6093662-a7dc-490f-8c9e-33ccbeeb7c9f
 
 
 ***
@@ -662,6 +675,15 @@ A [branch](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expans
 [See here for detailed documentation.](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
 
 ![apricot_tree](https://github.com/GraionDilach/spinarakgreen/assets/1136302/0f0c3f8c-1130-42f2-9f3c-8a31d6bcf98a)
+
+## AlexOn1ine
+
+### [Rogue_BattleSpeedUp](https://github.com/AlexOn1ine/pokeemerald-expansion-1/compare/Rogue_BattleSpeedUp)
+
+Battle speed up, ported by Alex from Pokemon Emerald Rogue by Pokabbie.
+
+![battlespeed](https://github.com/user-attachments/assets/fa8512c0-1434-46a6-bef7-e761709ea0c2)
+
 
 ## Dynamic Palettes
 
