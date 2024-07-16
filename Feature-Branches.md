@@ -678,7 +678,7 @@ A branch based on pokeeemerald-expansion 1.8.2 and ghoulslash's expanded-overwor
 
 ## AlexOn1ine
 
-### [Rogue Battle Speed Up](https://github.com/AlexOn1ine/pokeemerald-expansion-1/compare/Rogue_BattleSpeedUp)
+### [Rogue Battle Speed Up](https://github.com/AlexOn1ine/pokeemerald-expansion-1/tree/Rogue_BattleSpeedUp)
 
 Battle speed up, ported by Alex from Pokemon Emerald Rogue by Pokabbie.
 
