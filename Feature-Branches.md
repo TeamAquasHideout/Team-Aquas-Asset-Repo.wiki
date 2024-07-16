@@ -77,10 +77,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
 - [**redsquidz**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#redsquidz)
-  * [Craft Menu / Crafting System!](https://github.com/redsquidz/pokeemerald/wiki/Craft-Menu)
+  * [Craft Menu / Crafting System!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#craft-menu)
 
 - [**Graion Dilach**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#graion-dilach)
-  * [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
+  * [Apricorn Trees](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#apricorn-trees)
 
 - [**AlexOn1ne**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#alexon1ine)
   * [Rogue_BattleSpeedUp](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rogue_battlespeedup)
@@ -668,9 +668,9 @@ Choose up to four items and craft them together à la Minecraft. Discover recipe
 
 ## Graion Dilach
 
-### Apricorn Trees
+### [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) 
 
-A [branch](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) based on pokeeemerald-expansion 1.8.2 and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
+A branch based on pokeeemerald-expansion 1.8.2 and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
 
 [See here for detailed documentation.](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
 
