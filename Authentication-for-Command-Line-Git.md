@@ -1,4 +1,5 @@
 # Authentication for Command Line Git
+*RavePossum*
 
 So you tried to push some code to GitHub, and it's refusing to connect because you're using a username and password?
 
@@ -103,6 +104,10 @@ git remote set-url origin git@github.com:ravepossum/Team-Aquas-Asset-Repo
 
 Now the remote connection is configured to use SSH instead of HTTPS, and you can successfully push to your GitHub repository with your new SSH keys. 
 
-You'll need to change the URL for each unique repository you plan to push code to. You can continue to use standard HTTPS URLs for public remote repos you don't intend to push code to.
+You'll need to change the URL for each unique repository you plan to push code to (or private repos you plan to pull from). You can continue to use standard HTTPS URLs for public remote repos you don't intend to push code to.
+
+When you're cloning or adding new remotes going forward, you can just grab the SSH URL instead of the HTTPS one by selecting SSH here:
+
+![image](https://github.com/user-attachments/assets/1d4af24e-bceb-4756-87c8-fc77981dd865)
 
 (this is based on [GitHub's documentation for SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh))  
