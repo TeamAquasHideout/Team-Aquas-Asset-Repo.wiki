@@ -99,3 +99,5 @@ If you instead want to replace an existing tileset, such as with one of LeoB's O
 * [Underwater Ruins Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Primary) - Various, ported by Rahtak
 
 * [Underwater Ruins Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Secondary) - Various, ported by Rahtak
+
+* [Underwater Reef](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Reef) - Various, ported by Rahtak
