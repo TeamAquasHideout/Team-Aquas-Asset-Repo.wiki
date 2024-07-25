@@ -46,6 +46,8 @@ Tilesets from The Great Tileset Exchange are specifically designed to be easy to
 
 If you instead want to replace an existing tileset, such as with one of LeoB's ORAS palettes, replace the existing tileset data instead of making a new tileset. 
 
+Note that these tilesets are meant to be compatible with *triple layer metatiles*, which you can get setup [here](https://github.com/pret/pokeemerald/wiki/Triple-layer-metatiles)
+
 ## The Hitlist
 
 * Underground village in a gemstone mine
