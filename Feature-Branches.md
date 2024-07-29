@@ -512,7 +512,7 @@ This branch adds a basic system for showing a mugshot in form of a sprite (inste
 Usage in .inc script:
 ```
 ...
-	createfieldmugshot MUGSHOT_TEST, 0
+	createfieldmugshot MUGSHOT_TEST, EMOTE_NORMAL
 	msgbox test
 	removefieldmugshot
 ...
@@ -521,7 +521,7 @@ Usage in .inc script:
 Usage in poryscript:
 ```
 ...
-	createfieldmugshot(MUGSHOT_TEST, 0)
+	createfieldmugshot(MUGSHOT_TEST, EMOTE_NORMAL)
 	msgbox("Test 1.")
 	removefieldmugshot
 ...
@@ -587,7 +587,7 @@ static const u16 sFieldMugshotPal_TestAlt[] = INCBIN_U16("graphics/field_mugshot
 And that should be it! Now to spawn the mugshot, do something like this in your desired script:
 ```
 ...
-	createfieldmugshot MUGSHOT_CYNTHIA, 0 @ spawn the needed mugshot
+	createfieldmugshot MUGSHOT_CYNTHIA @ spawn the needed mugshot
 	... other stuff ...
 	destroyfieldmugshot @ once you're done showing the sprite, destroy it
 ...
