@@ -53,6 +53,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
   * [Custom (Overworld) Message Box Design](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#custom-overworld-message-box-design)
   * [New Shop Menu UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
+  * [Field Mugshot System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#field-mugshot-system)
 
 - [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
   * [Custom Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
@@ -500,6 +501,102 @@ These branches creates a new interface design for the shop menu and replaces the
 * And likely more I didn't mention here
 
 Similar to the Outfits System, I've provided two branches here as well. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
+
+
+### [Field Mugshot System](https://github.com/mudskipper13/pokeemerald/tree/feature/field-mugshot)
+
+![image](https://github.com/user-attachments/assets/0cf15b29-5cda-48f6-b27b-7701e51e0299)
+
+This branch adds a basic system for showing a mugshot in form of a sprite (instead of a window with anon's system) within a script in the overworld.
+
+Usage in .inc script:
+```
+...
+	createfieldmugshot MUGSHOT_TEST, 0
+	msgbox test
+	removefieldmugshot
+...
+```
+
+Usage in poryscript:
+```
+...
+	createfieldmugshot(MUGSHOT_TEST, 0)
+	msgbox("Test 1.")
+	removefieldmugshot
+...
+```
+
+There's only one branch for this so it should work for expansion as well barring a few or so merge conflicts. If you get too much conflicts merging with git, you can also manual merge with the diff [here](https://github.com/pret/pokeemerald/compare/master...mudskipper13:pokeemerald:feature/field-mugshot).
+
+#### How to add new mugshots
+
+In this guide, we'll use this Cynthia sprite as the new mugshot.
+
+![image](https://github.com/user-attachments/assets/f3536415-7a0e-4f36-ae6b-5d5d5c13c593)
+
+0. Add a folder called `name` inside `graphics/field_mugshots/`, where `name` is your character's name e.g. `graphics/field_mugshots/cynthia`. After doing so, we'll save the sprite inside that as `normal.png`.
+
+1. Add a new constant called something like `MUGSHOT_CYNTHIA` and increase the value of `MUGSHOT_COUNT` by one or so depending on how many mugshots you're trying to add at once in `include/constants/field_mugshots.h`, like so:
+```diff
+#define MUGSHOT_TEST  1
++#define MUGSHOT_CYNTHIA 2
+-#define MUGSHOT_COUNT 2
++#define MUGSHOT_COUNT 3
+```
+
+2. In `src/data/field_mugshots.h`, add the INCBIN(s) for the sprite(s) after `sFieldMugshotPal_TestAlt`. Make sure that you make the INCBIN similar to the other INCBINs here (u32 and .4bpp.lz for graphics, u16 and .gbapal for palettes)
+```diff
+static const u32 sFieldMugshotGfx_TestNormal[] = INCBIN_U32("graphics/field_mugshots/test/normal.4bpp.lz");
+static const u32 sFieldMugshotGfx_TestAlt[] = INCBIN_U32("graphics/field_mugshots/test/alt.4bpp.lz");
+static const u16 sFieldMugshotPal_TestNormal[] = INCBIN_U16("graphics/field_mugshots/test/normal.gbapal");
+static const u16 sFieldMugshotPal_TestAlt[] = INCBIN_U16("graphics/field_mugshots/test/alt.gbapal");
++// Cynthia
++static const u32 sFieldMugshotGfx_CynthiaNormal[] = INCBIN_U32("graphics/field_mugshots/cynthia/normal.4bpp.lz");
++static const u16 sFieldMugshotPal_CynthiaNormal[] = INCBIN_U16("graphics/field_mugshots/cynthia/normal.gbapal");
+```
+
+3. Still inside `src/data/field_mugshots.h`, add a new entry of mugshot for Cynthia in the `sFieldMugshots` array after `MUGSHOT_TEST`.
+```diff
+...
+    [MUGSHOT_TEST] =
+    {
+        [EMOTE_NORMAL] =
+        {
+            .gfx = sFieldMugshotGfx_TestNormal,
+            .pal = sFieldMugshotPal_TestNormal,
+        },
+
+        [EMOTE_ALT] =
+        {
+            .gfx = sFieldMugshotGfx_TestAlt,
+            .pal = sFieldMugshotPal_TestAlt,
+        },
+    },
++
++    [MUGSHOT_CYNTHIA] =
++    {
++        {
++            .gfx = sFieldMugshotGfx_CynthiaNormal,
++            .pal = sFieldMugshotPal_CynthiaNormal,
++        },
++    },
+};
+```
+
+And that should be it! Now to spawn the mugshot, do something like this in your desired script:
+```
+...
+	createfieldmugshot MUGSHOT_CYNTHIA, 0 @ spawn the needed mugshot
+	... other stuff ...
+	destroyfieldmugshot @ once you're done showing the sprite, destroy it
+...
+```
+(poryscript should also be similar to this!)
+
+In-game result:
+
+![image](https://github.com/user-attachments/assets/53eeb39c-31a2-4352-8e8a-c20ced2c7bb1)
 
 ***
 
