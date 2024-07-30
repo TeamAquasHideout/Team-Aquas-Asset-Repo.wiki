@@ -87,7 +87,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Rogue Battle Speed Up](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rogue-battle-speed-up)
 
 - [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kaixer)
-  * [Custom InGame Codes](https://github.com/dynasticemerald/pokeemerald-expansion/tree/EXPANSION_CODES_BRANCH)
+  * [Custom InGame Codes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ingame-Codes)
 
 # Other branches to check!
 
