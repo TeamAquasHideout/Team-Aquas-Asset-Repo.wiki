@@ -792,6 +792,7 @@ Battle speed up, ported by Alex from Pokemon Emerald Rogue by Pokabbie.
 If you wanna know how to use the feature in this branch, check out include/config/codes.h.
 By default the codes feature (UTILITY_CODES) is turned to FALSE, just turn it (UTILITY_CODES) to TRUE if you would like to use the feature.
 This is my first branch for this Wiki so hope you'll enjoy it!
+This branch this also based on v1.8.5 for expansion, but will be updates once the next version comes out.
 
 ## Dynamic Palettes
 
