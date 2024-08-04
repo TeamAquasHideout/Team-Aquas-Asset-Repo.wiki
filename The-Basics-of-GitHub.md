@@ -36,7 +36,7 @@ This part is easy. If you're using WSL or Linux for your decomp project, most di
 
 >   For Debian or Ubuntu: <code>sudo apt install git-all</code><br>
 >   For MacOS: install XCode<br>
->   For Windows: Download the installer <a href='https://git-scm.com/download/win'>on the Git website here</a>.<br>
+>   For Windows (NOT WSL): Download the installer <a href='https://git-scm.com/download/win'>on the Git website here</a>.<br>
 I want to reiterate that this is very uncommon and you probably don't need to do this.
 </details>
 
