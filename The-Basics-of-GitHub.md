@@ -2,12 +2,11 @@
 _Pawkkie and RavePossum_
 
 ## Table of Contents
-- [What are Git and GitHub?](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#What-are-Git-and-GitHub?)
+- [What are Git and GitHub?](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#What-are-Git-and-GitHub)
 - [Setting up Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-up-Git)
 - [Setting Up GitHub and GitHub Desktop](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-Up-GitHub-and-GitHub-Desktop)
 - [Starting A New Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Starting-A-New-Project)
-- [Making A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-A-Fork)
-- [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo:-Commit,-Push,-and-Pull)
+- [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo-Commit-Push-and-Pull)
 - [Using An Existing Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Using-An-Existing-Project)
 - [Updating Your Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Updating-Your-Fork)
 - [Merging Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Merging-Feature-Branches)
@@ -221,7 +220,7 @@ In this case, you'd want to merge release into new-sprites every time you made c
 # Overview of Useful Git Commands
 This is not meant to be an exhaustive list of all git commands, nor is it meant to be holistic documentation of the ones presented. This is just meant to let you know that these commands exist, what they're used for, and provide an example of the command you can run. Reading further documentation if you're interested in more niche, detailed, or varied uses is strongly recommended.
 
-Please read the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo:-Commit,-Push,-and-Pull) section for details on those commands, as they're fundamental for using git at all.
+Please read the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo-Commit-Push-and-Pull) section for details on those commands, as they're fundamental for using git at all.
 
 Commit
 * `git commit -a -m "<Commit Label>"`
