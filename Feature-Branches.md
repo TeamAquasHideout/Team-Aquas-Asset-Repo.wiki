@@ -89,6 +89,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kaixer)
   * [Custom InGame Codes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ingame-Codes)
 
+- [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
+  * [Toggle follower through party menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#toggle-follower-from-party-menu)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -793,6 +796,15 @@ If you wanna know how to use the feature in this branch, check out include/confi
 By default the codes feature (UTILITY_CODES) is turned to FALSE, just turn it (UTILITY_CODES) to TRUE if you would like to use the feature.
 This is my first branch for this Wiki so hope you'll enjoy it!
 This branch this also based on v1.8.5 for expansion, but will be updates once the next version comes out.
+
+## Kasen
+
+### [Toggle follower through party menu](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/toggle_follower_from_party_menu)
+_Written for pokeemerald-expansion 1.9_
+
+Adds a party menu option to the lead Pokémon to toggle the follower. Can be temporarily disabled by setting the flag `FLAG_TEMP_HIDE_FOLLOWER` that was added in pokeemerald-expansion version 1.9. 
+
+![toggle_follower](https://github.com/user-attachments/assets/8b7c6d34-0a99-43f0-b871-b71e66c827ba)
 
 ## Dynamic Palettes
 
