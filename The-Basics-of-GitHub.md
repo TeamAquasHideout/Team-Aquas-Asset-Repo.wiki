@@ -1,5 +1,48 @@
-# Setting Up GitHub
+# The Basics of Git and GitHub
 _Pawkkie and RavePossum_
+
+## Table of Contents
+- [What are Git and GitHub?](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#What-are-Git-and-GitHub?)
+- [Setting up Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-up-Git)
+- [Setting Up GitHub and GitHub Desktop](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-Up-GitHub-and-GitHub-Desktop)
+- [Starting A New Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Starting-A-New-Project)
+- [Making A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-A-Fork)
+- [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo:-Commit,-Push,-and-Pull)
+- [Using An Existing Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Using-An-Existing-Project)
+- [Updating Your Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Updating-Your-Fork)
+- [Merging Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Merging-Feature-Branches)
+- [Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Branches)
+- [Overview of Useful Git Commands](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Overview-of-Useful-Git-Commands)
+- [Common Terms](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Common-Terms)
+- [Common Errors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Common-Errors)
+
+# What are Git and Github?
+
+- **Git** is a version control software - it tracks the state of all the files in your project at any given time. In Git terms, your project will be referred to as a repository (or repo). Git allows you to save snapshots in time of all your files, which lets you can rewind to older ones or search through them with ease. Everything is tracked through sets of changes called commits. It's like backing up your project but on steroids.
+
+    Git is notable for its branch feature, which makes it easy to flip flop around to different versions of your code and try new things without worrying about messing up. It also allows you to merge other peoples' code and collaborate easily.
+
+    By itself, Git only has a command line (text-based) interface, but you can download programs that allow you to use a graphical interface (like GitHub Desktop below).
+
+- **GitHub**, on the other hand, is simply a website for hosting Git repositories. 
+
+- **GitHub Desktop** is a visual program for working with Git offered by GitHub. This guide focuses on using GitHub Desktop, but most of it should be applicable to any method of working with Git.
+
+# Setting up Git
+
+This part is easy. If you're using WSL or Linux for your decomp project, most distros will already come with git preinstalled. 
+
+<details>
+<summary><i>What if for some reason I don't have Git or it can't find it?</i></summary>
+
+>   For Debian or Ubuntu: <code>sudo apt install git-all</code><br>
+>   For MacOS: install XCode<br>
+>   For Windows: Download the installer <a href='https://git-scm.com/download/win'>on the Git website here</a>.<br>
+I want to reiterate that this is very uncommon and you probably don't need to do this.
+</details>
+
+
+# Setting Up GitHub and GitHub Desktop
 
 Before you start, you'll need to do a few things if you haven't already:
 - [Make a GitHub account](https://github.com/signup)
@@ -178,7 +221,7 @@ In this case, you'd want to merge release into new-sprites every time you made c
 # Overview of Useful Git Commands
 This is not meant to be an exhaustive list of all git commands, nor is it meant to be holistic documentation of the ones presented. This is just meant to let you know that these commands exist, what they're used for, and provide an example of the command you can run. Reading further documentation if you're interested in more niche, detailed, or varied uses is strongly recommended.
 
-Please read the [Making Changes To Your Repo: Commit, Push, and Pull] for details on those commands, as they're fundamental for using git at all.
+Please read the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo:-Commit,-Push,-and-Pull) section for details on those commands, as they're fundamental for using git at all.
 
 Commit
 * `git commit -a -m "<Commit Label>"`
@@ -239,13 +282,11 @@ Log
 Pretty neat, huh?
 
 # Common Terms
-
-_RavePossum_
-
-- git: The software used to track all changes to your project. A modern miracle. We stan.
-- Local git repo: The project and all the code for pokeemerald you have stored on your machine.
-- Remote repo: A different git repo that yours gets connected to. Typically one stored online.
+- git: The version control software used to track all changes to your project.
+- Local git repo: The project and all the code you have stored on your machine.
+- Remote repo: A different git repo that your local one gets connected to. Typically one stored online.
 - GitHub: A website where you can store a git repository online. This allows you to backup your code and share it with other people, or to work on your project with multiple devices.
+- GitHub Desktop: a program with a graphical interface for working with git.
 
 # Common Errors
 ## Divergent Branches
