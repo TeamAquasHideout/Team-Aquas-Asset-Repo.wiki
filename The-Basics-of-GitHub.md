@@ -48,6 +48,8 @@ Before you start, you'll need to do a few things if you haven't already:
 - [Download GitHub Desktop](https://desktop.github.com) and sign in to your account
     - You don't _need_ GitHub Desktop and can use terminal commands instead, but if you're in a position where you're reading this tutorial, I cannot recommend it enough and will assume you'll be using it.
 
+Note that **GitHub Desktop is very slow if you're using WSL2**, and while the contents of this guide will still apply, the pragmatics are written for desktop. You'll likely want to use either just the command line, VSCode's source control, or another alternative tool.
+
 If you'd like to exclusively use the command line, or just want an alternative tutorial, I'd recommend [Lunos's guide](https://www.pokecommunity.com/showthread.php?t=432321).
 
 # Starting A New Project
