@@ -21,6 +21,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Dynamic Warp](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Dynamic-Warp)
 * [Put random birds on the roofs of your towns!](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Put-random-birds-on-the-roofs-of-your-towns!>)
 * [Always hook a fish, and they cant get away](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Fish-are-always-hooked,-and-cant-get-away>)
+* [Easily Toggle Different Wild Encounters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Easily-Toggle-Different-Wild-Encounters)
 
 ### Graphics
 * [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
