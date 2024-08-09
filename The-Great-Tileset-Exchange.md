@@ -66,11 +66,13 @@ Note that these tilesets are meant to be compatible with *triple layer metatiles
 
 ## Finished
 
-* [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Autumn%20Ruins) - Ekat's team, Rahtak
+* [Alternative Pokecenter](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Alternative%20Pokecenter%20Secondary) - Ekat's team, Rahtak
 
-* [Lugia movie altar](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Lugia%20Movie%20Altar) - Ekat's team, Rahtak
+* [Autumn Ruins](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Autumn%20Ruins%20Secondary) - Ekat's team, Rahtak
 
-* [Shady Forest](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Shady%20Forest) Ekat's team, Rahtak
+* [Lugia movie altar](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Lugia%20Movie%20Altar%20Secondary) - Ekat's team, Rahtak
+
+* [Shady Forest](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Shady%20Forest%20Secondary) Ekat's team, Rahtak
 
 * [Desert Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Desert%20Primary) - Various, ported by Rahtak
 
@@ -90,16 +92,16 @@ Note that these tilesets are meant to be compatible with *triple layer metatiles
 
 * [Valencia Island](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Valencia%20Island) - Various, submitted by Yak Attack
 
-* [Volcano Exterior Seconday](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Volcano) - Various, ported by Rahtak
+* [Volcano Exterior Seconday](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Volcano%20Secondary) - Various, ported by Rahtak
 
-* [Undercity Sewers](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Sewer) - Various, ported by Rahtak
+* [Undercity Sewers](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Sewer%20Secondary) - Various, ported by Rahtak
 
-* [Gen 4 Caves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Gen%204%20Cave) - Various, ported by Rahtak
+* [Gen 4 Caves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Gen%204%20Cave%20Secondary) - Various, ported by Rahtak
 
 * [ORAS Palette Emerald](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/All%20Tilesets%20for%20Emerald%20inspired%20by%20ORAS) - leob0505
 
-* [Underwater Ruins Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Primary) - Various, ported by Rahtak
+* [Underwater Ruins Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Primary) - Various, ported by Rahtak
 
-* [Underwater Ruins Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater_Secondary) - Various, ported by Rahtak
+* [Underwater Ruins Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Secondary) - Various, ported by Rahtak
 
-* [Underwater Reef](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Reef) - Various, ported by Rahtak
+* [Underwater Reef](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Reef%20Secondary) - Various, ported by Rahtak
