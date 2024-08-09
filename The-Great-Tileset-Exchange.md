@@ -98,7 +98,7 @@ Note that these tilesets are meant to be compatible with *triple layer metatiles
 
 * [Gen 4 Caves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Gen%204%20Cave%20Secondary) - Various, ported by Rahtak
 
-* [ORAS Palette Emerald](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/All%20Tilesets%20for%20Emerald%20inspired%20by%20ORAS) - leob0505
+* [ORAS Palette Emerald](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/LeoB%20ORAS) - leob0505
 
 * [Underwater Ruins Primary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Primary) - Various, ported by Rahtak
 
