@@ -67,6 +67,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
   * [BW Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bw-summary-screen)
+  * [HGSS Battle UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-battle-ui)
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
   * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
   * [pokefirered Debug Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
@@ -705,6 +706,15 @@ This is a demake of the Gen 5 summary screen with some extra configuration and f
 - [Vanilla pokeemerald version](https://github.com/ravepossum/pokeemerald/wiki#bw_summary_screen)
 - [pokeemerald-expansion version](https://github.com/ravepossum/pokeemerald-expansion/wiki#bw_summary_screen_expansion)
 
+### [HGSS Battle UI](https://github.com/ravepossum/pokeemerald-expansion/tree/hgss_battle_ui_expansion)
+
+![hgss_battle_ui](https://github.com/user-attachments/assets/c05f75c7-8b74-46f0-a56d-ae6e805ba94c)
+
+- **!! This is currently only for RHH's pokeemerald-expansion !!**
+- This is a demake of HGSS's battle UI.
+- Single, double, and safari battles are all implemented.
+- All of the battle gimmicks in pokeemerald-expansion are implemented.
+
 ### [BSBob's Map Popups](https://github.com/ravepossum/pokeemerald/tree/bsbob_map_popups)
 
 ![Map popup demonstration](https://raw.githubusercontent.com/ravepossum/pokeemerald/main/bsbob_map_popup.gif)
@@ -723,7 +733,7 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 
 ![Darkest mode screenshot](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/b022a5be-3e24-453f-bedb-229107877438)
 
-- **!! THIS IS ONLY FOR RHH's pokeemerald expansion !!**
+- **!! This is only for RHH's pokeemerald-expansion !!**
 - This adds a *darkest* mode to the HGSS Pokedex and refactors the color modes of the HGSS dex to make it a bit easier to add new color schemes.
 - Simply pull the branch and change HGSS_COLOR_MODE to select the color you want. You could make it an in-game option pretty easily too.
 
