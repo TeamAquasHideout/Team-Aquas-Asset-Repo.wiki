@@ -1,7 +1,7 @@
 _created by Bivurnum_  
 _works with pokeemerald-expansion 1.9.0+_
 
-Working with the new following Pokemon can be kind of a hassle during scripted scenes, especially when moving the player around with `applymovement`, so I created a macro that hides the follower in their Pokéball until the player's controls have been released again.
+Working with the new following Pokemon can be kind of a hassle during scripted scenes, so I created a macro that hides the follower in their Pokéball until the player's controls have been released again.
 
 > [!NOTE]
 > Currently, this macro is set to do nothing if `OW_SUBSTITUTE_PLACEHOLDER` is set to `FALSE`, as it does not play nice with gen 9 Pokémon that do not spawn in a follower.
