@@ -826,7 +826,7 @@ Simplified BP vendors adds regular Pokémon Mart style menus for both items and 
 ![mart](https://github.com/user-attachments/assets/f4deaea1-0caa-4ad8-93c6-ba346bf99102)
 
 **How to use:**
-In your script, add `bpmart(ARG1, ARG2)`, where `ARG1` is the name of your mart (similar to how you create a regular mart with a list of items) and `ARG2` is `TRUE` (move tutor) or `FALSE` (item shop).
+After pulling the branch, in your script, add `bpmart(ARG1, ARG2)`, where `ARG1` is the name of your mart (similar to how you create a regular mart with a list of items) and `ARG2` is `TRUE` (move tutor) or `FALSE` (item shop).
 Here's an example of a move tutor (Use the poryscript playground to convert to non-pory if not using poryscript):
 ```
 script BP_Mart_MoveTutor{
