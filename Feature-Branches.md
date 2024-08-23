@@ -852,7 +852,7 @@ mart BP_Mart_Moves{ // If the 2nd argument for bpmart is set to FALSE, simply li
 }
 ```
 If `P_LEARNSET_HELPER_TEACHABLE` is set to `TRUE`, you will need to add `@hasMoveTutor` (non-pory) or ``raw`@hasMoveTutor` `` (pory) in your
-scripts file for the python script to recognize the moves.
+scripts file for the python script to recognize the moves and add them automatically to the teachable moves learnsets.
 The move/item prices are handled by a new member `bpCost` in both item and move info. Simply add `.bpCost = X,` (where X is the cost of the item/move) underneath an item/move in `src/data/items.h`, or `src/data/moves_info.h` respectively.
 
 Note: The branch already includes default prices for some items/moves from vanilla games. You can always set your own prices if you want but in case you want to pick the default prices from specific generation, edit `I_PRICE_BP` in `include/config/item.h` or `B_MOVE_TUTOR_COSTS` in`include/config/battle.h`. There's also a `I_MOVE_TUTOR_INFO_BOX` in `include/config/item.h` for those who want to remove the move tutor info box.
