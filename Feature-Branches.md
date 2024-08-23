@@ -92,6 +92,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
   * [Toggle follower through party menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#toggle-follower-through-party-menu)
+  * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
 
 # Other branches to check!
 
@@ -815,6 +816,46 @@ _Written for pokeemerald-expansion 1.9_
 Adds a party menu option to the lead Pokémon to toggle the follower. Can be temporarily disabled by setting the flag `FLAG_TEMP_HIDE_FOLLOWER` that was added in pokeemerald-expansion version 1.9. 
 
 ![toggle_follower](https://github.com/user-attachments/assets/8b7c6d34-0a99-43f0-b871-b71e66c827ba)
+
+### [Simplified BP vendors](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/simplified_bp_vendors)
+_Written for pokeemerald-expansion 1.9_
+
+Ever looked at the scripts for Battle Frontier item exchange or move tutor and fell into despair? Then this branch is for you!
+Simplified BP vendors adds regular Pokémon Mart style menus for both items and moves to be sold for BP. And best of all, they're super easy to use!
+
+![mart](https://github.com/user-attachments/assets/f4deaea1-0caa-4ad8-93c6-ba346bf99102)
+
+**How to use:**
+In your script, add `bpmart(ARG1, ARG2)`, where `ARG1` is the name of your mart (similar to how you create a regular mart with a list of items) and `ARG2` is `TRUE` (move tutor) or `FALSE` (item shop).
+Here's an example of a move tutor (Use the poryscript playground to convert to non-pory if not using poryscript):
+```
+script BP_Mart_MoveTutor{
+    lock
+    faceplayer
+    message(BP_Mart_Greetings)
+    waitmessage
+    bpmart(BP_Mart_Moves, TRUE)     // TRUE for move tutor, FALSE for item shop
+    if(var(VAR_RESULT) == FALSE){   // VAR_RESULT is set to TRUE if successfully teaching a move to a mon, FALSE otherwise
+        msgbox(PleaseSaveSomeBp)
+    }
+    else{
+        msgbox(IllTakeYourBPNow)
+    }
+    release
+}
+
+mart BP_Mart_Moves{ // If the 2nd argument for bpmart is set to FALSE, simply list items here instead
+    MOVE_THUNDER_PUNCH
+    MOVE_SUPER_FANG
+    ...
+    MOVE_NONE // remember to always end the list with MOVE_NONE or ITEM_NONE to avoid glitches
+}
+```
+If `P_LEARNSET_HELPER_TEACHABLE` is set to `TRUE`, you will need to add `@hasMoveTutor` (non-pory) or ``raw`@hasMoveTutor` `` (pory) in your
+scripts file for the python script to recognize the moves.
+The move/item prices are handled by a new member `bpCost` in both item and move info. Simply add `.bpCost = X,` (where X is the cost of the item/move) underneath an item/move in `src/data/items.h`, or `src/data/moves_info.h` respectively.
+
+Note: The branch already includes default prices for some items/moves from vanilla games. You can always set your own prices if you want but in case you want to pick the default prices from specific generation, edit `I_PRICE_BP` in `include/config/item.h` or `B_MOVE_TUTOR_COSTS` in`include/config/battle.h`. There's also a `I_MOVE_TUTOR_INFO_BOX` in `include/config/item.h` for those who want to remove the move tutor info box.
 
 ## Dynamic Palettes
 
