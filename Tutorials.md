@@ -11,6 +11,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [UI and Menu Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-resources)
 * [Generating Title Screen Text Graphic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Generating-Title-Screen-Text-Graphic)
 * [Support 2x2 Cities on the Region Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Support-2x2-Cities-on-the-Region-Map)
+* [How to Change the Title Screen for pokeemerald (and expansion)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-to-Change-the-Title-Screen-for-pokeemerald-(and-expansion))
 
 ### Item
 * [Create Written Mail In PC Mailbox](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Written-Mail-In-PC-Mailbox)
