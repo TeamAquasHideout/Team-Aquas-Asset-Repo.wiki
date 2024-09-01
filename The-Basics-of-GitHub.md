@@ -331,3 +331,9 @@ You can turn it off by:
 3. Selecting "CI"
 4. Clicking the 3 dots at the top right
 5. Selecting "Disable Workflow"
+
+## Refusing to Merge Unrelated Histories
+
+![image](https://github.com/user-attachments/assets/3d927aff-cd52-4200-bd43-25298ea725cc)
+
+You cannot merge 2 git branches that do not have a shared history. If you're merging 2 branches that *should* have a shared history (e.g. merging a pokeemerald-based branch into your pokeemerald project), it's likely you've downloaded the repo as a zip file or some other method that does not copy the full history. If this is the case, and you would like to be able to pull branches, you'll need to re-clone the project using `git clone` and copy all of your existing changes over.
