@@ -250,6 +250,12 @@ Cherry Pick
 Revert
 * `git revert <Commit#>`
 * Adds a new commit undoing all of the changes in <Commit#>
+* ⚠️**Note for merging: if you revert a merge, you will be unable to pull those changes from that branch again (it will not recognize that it needs to make any changes to your code). If you're planning on re-pulling the branch, you probably want to use `git reset` below instead.**
+  <details>
+  <summary><i>What if I've already reverted the merge commit?</i></summary>
+
+  >   If you have already reverted and now you can no longer pull that branch, you can `git revert` your revert commit to restore the changes exactly as they were before, or you can `git reset` your repo to before the merge if you want to try to resolve the conflicts from the beginning again.
+  </details>
 
 Reset
 * `git reset --hard <Commit#>`
