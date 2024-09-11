@@ -811,6 +811,7 @@ This branch this also based on v1.8.5 for expansion, but will be updates once th
 ## Kasen
 
 ### [Set preferred follower](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/toggle_follower_from_party_menu)
+_Previously known as "Toggle follower from party menu"_
 _Written for pokeemerald-expansion 1.9_
 
 Adds a party menu option to change the current following Pokemon. The displayed Pokemon goes as follows:
