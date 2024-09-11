@@ -91,7 +91,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Custom InGame Codes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ingame-Codes)
 
 - [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
-  * [Toggle follower through party menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#toggle-follower-through-party-menu)
+  * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
 
 # Other branches to check!
@@ -810,12 +810,18 @@ This branch this also based on v1.8.5 for expansion, but will be updates once th
 
 ## Kasen
 
-### [Toggle follower through party menu](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/toggle_follower_from_party_menu)
+### [Set preferred follower](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/toggle_follower_from_party_menu)
 _Written for pokeemerald-expansion 1.9_
 
-Adds a party menu option to the lead Pokémon to toggle the follower. Can be temporarily disabled by setting the flag `FLAG_TEMP_HIDE_FOLLOWER` that was added in pokeemerald-expansion version 1.9. 
+Adds a party menu option to change the current following Pokemon. The displayed Pokemon goes as follows:
+1. If the follower has been recalled to ball, show no follower
+2. If no preferred follower has been set or the player is in battle facility or contest hall, use default behavior
+3. Use preferred follower
+4. If preferred follower is fainted, use default behavior
 
-![toggle_follower](https://github.com/user-attachments/assets/8b7c6d34-0a99-43f0-b871-b71e66c827ba)
+Default behavior is to show the first conscious Pokemon in the player's party.
+
+![follower](https://github.com/user-attachments/assets/a3d82776-aece-4812-8be7-6e9a3a775a0f)
 
 ### [Simplified BP vendors](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/simplified_bp_vendors)
 _Written for pokeemerald-expansion 1.9_
