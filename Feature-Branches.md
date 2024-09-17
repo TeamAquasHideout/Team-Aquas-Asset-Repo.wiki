@@ -135,7 +135,7 @@ Adds a new start menu UI with gender color difference, clock and party menu
 
 ### [Fully Custom Starters](https://github.com/pret/pokeemerald/wiki/New-Birch's-Briefcase-With-Fully-Custom-Starters-by-Archie-and-Mudskip)
 
-Adds fully customizable starter optiosn and expands the number to 9!
+Adds fully customizable starter options and expands the number to 9!
 
 ![multiplestarters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
 
