@@ -698,9 +698,9 @@ If you need support for this, want to give an opinion on this Branch for improve
 GitHub Repo: https://github.com/ravepossum/pokeemerald
 
 ### BW Summary Screen
-![bwsummaryscreendemo1](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/ae91c4a4-0caa-4ae4-9c6a-995855694fa1)
-![bwsummaryscreendemo2](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/70c74d0d-f4e0-43fc-9a2c-327b42b623fc)
-![bwsummaryscreendemo3](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/a768d4e5-0852-4b52-accb-8ac1388372dc)
+![newbwss1](https://github.com/user-attachments/assets/83d5f792-2009-436b-a264-0e79c132e874)
+![newbwss2](https://github.com/user-attachments/assets/8c662341-48a1-4a70-b490-146c57332667)
+![newbwss3](https://github.com/user-attachments/assets/a37f9297-6d59-4f72-a850-4f6590187d4a)
 
 This is a demake of the Gen 5 summary screen with some extra configuration and features. Please see the wiki links below for more information and credits.
 
