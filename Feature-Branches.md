@@ -515,6 +515,7 @@ Similar to the Outfits System, I've provided two branches here as well. This mea
 
 ![image](https://github.com/user-attachments/assets/0cf15b29-5cda-48f6-b27b-7701e51e0299)
 
+
 This branch adds a basic system for showing a mugshot in form of a sprite (instead of a window with anon's system) within a script in the overworld.
 
 Usage in .inc script:
@@ -535,7 +536,39 @@ Usage in poryscript:
 ...
 ```
 
+You can also directly use them in strings like so:
+```
+InsideOfTruck_Text_BoxPrintedWithMonLogo:
+    .string "{CREATE_MUGSHOT MUGSHOT_TEST EMOTE_NORMAL}"
+    .string "The box is printed with a POKéMON logo.\p"
+    .string "{CREATE_MUGSHOT MUGSHOT_TEST EMOTE_ALT}"
+    .string "It's a POKéMON brand moving and\n"
+    .string "delivery service."
+    .string "{DESTROY_MUGSHOT}$"
+```
+Poryscript should also works in similar way:
+```
+format(
+    "{CREATE_MUGSHOT MUGSHOT_TEST EMOTE_NORMAL}"
+    "The box is printed with a POKéMON logo.\p"
+    "{CREATE_MUGSHOT MUGSHOT_TEST EMOTE_ALT}"
+    "It's a POKéMON brand moving and delivery service."
+    "{DESTROY_MUGSHOT}"
+)
+```
+`{DESTROY_MUGSHOT}` is not necessary to add in these examples here as the mugshot will get removed once the message box is closed and/or there's another CREATE_MUGSHOT call after but it can certainly be useful on its own situation.
+
+#### TIP 1: If you are not using the emotes system (basically the `EMOTE_NORMAL` and the gang) at all, you can write the escape string as simple as `{CREATE_MUGSHOT YOUR_MUGSHOT_CONSTANT 0}`.
+
+#### TIP 2: If you have added mugshots prior to these escape strings, you need to add your custom mugshot constants in `include/constants/field_mugshots.h` to `charmap.txt` so that you can _actually_ do `{CREATE_MUGSHOT YOUR_MUGSHOT_CONSTANT 0}`. (Checkout the new step 4 of the adding new mugshot guide below for how to do so!)
+
+Result of the strings above in-game:
+
+![control-codes-showcase](https://github.com/user-attachments/assets/e0712394-ffa0-4aec-a7d3-119503d95c22)
+
 There's only one branch for this so it should work for expansion as well barring a few or so merge conflicts. If you get too much conflicts merging with git, you can also manual merge with the diff [here](https://github.com/pret/pokeemerald/compare/master...mudskipper13:pokeemerald:feature/field-mugshot).
+
+#### **IMPORTANT NOTE: `createfieldmugshot` uses `VAR_TEMP_E` and `VAR_TEMP_F` to accept the user's arguments for the mugshot id and emote id respectively, so be careful if you were also using those two variables in your script with the mugshot usage. This does not apply to the escape strings and only for scripting!**
 
 #### How to add new mugshots
 
@@ -592,12 +625,35 @@ static const u16 sFieldMugshotPal_TestAlt[] = INCBIN_U16("graphics/field_mugshot
 };
 ```
 
+4. Go to `charmap.txt` and add your new mugshot constant(s), it should have the same value as their respective `MUGSHOT_x` define constants. If you have a mugshot with an id exceeding 9 (nine), use hexadecimal number, basically following the syntax of other constants that already exists there. (This is technically entirely optional, but it is convinient instead of writing something vague like `{CREATE_MUGSHOT 1 2}`)
+```diff
+...
+@ mugshot stuff begins
+
+MUGSHOT_TEST = 01
++MUGSHOT_CYNTHIA = 02
+
+EMOTE_NORMAL = 00
+EMOTE_ALT = 01
+
+@ mugshot stuff ends
+...
+```
+
 And that should be it! Now to spawn the mugshot, do something like this in your desired script:
 ```
 ...
 	createfieldmugshot MUGSHOT_CYNTHIA @ spawn the needed mugshot
 	... other stuff ...
 	destroyfieldmugshot @ once you're done showing the sprite, destroy it
+...
+```
+Or alternatively spawn it directly to the string you want the mugshot to show, your choice:
+```
+...
+    ... other stuff ...
+    .string "{CREATE_MUGSHOT MUGSHOT_CYNTHIA EMOTE_NORMAL}"
+    ... other stuff ...
 ...
 ```
 (poryscript should also be similar to this!)
