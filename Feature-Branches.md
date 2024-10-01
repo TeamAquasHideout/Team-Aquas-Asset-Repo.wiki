@@ -35,7 +35,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
   * [Trainer Class Switch Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-class-switch-chance)
   * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
-  * [Gen 1 Crit Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-1-crit-chance)
   * [Overworld Character Shadows](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#overworld-character-shadows)
 
 - [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
@@ -187,12 +186,9 @@ Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patc
 
 https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
 
-### [Gen 1 Crit Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/gen1_crit_chance)
-_Written for pokeemerald-expansion 1.7.X_
+### Gen 1 Crit Chance
 
-Makes crit chance behave as it did in Gen 1 according to [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Critical_hit#Probability), but fixes Focus Energy to scale up by 4 instead of down by 4 as that was a bug in vanilla. This branch was requested by someone in the community who isn't familiar with programming, so it's designed to be very easy to edit the scaling values as you see fit, they're all defined right at the top of the new function.
-
-Just set `B_CRIT_CHANCE_GEN_1` to FALSE instead of TRUE if you'd like to disable the behaviour for whatever reason.
+This is no longer supported as it fell within expansion's scope and has been PR'd and merged there. It'll be out with the 1.10 release, and in the meantime you can get the updated implementation that was merged from this PR https://github.com/rh-hideout/pokeemerald-expansion/pull/5439
 
 
 
