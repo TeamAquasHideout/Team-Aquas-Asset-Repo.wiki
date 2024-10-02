@@ -83,7 +83,7 @@ And then finally in `src/data/object_events/movement_type_func_tables.h` create 
 > **Note**: Multiple movement steps were condensed into `MovementType_Wander_Step3` in `pokeemerald-expansion v1.9.2`. If you do not yet have these changes, replace it with `MovementType_WanderAround_Step3`.
 
 # Results
-And it's as easy as that. Enjoy restricting object events to only wander in grass!
+And it's as easy as that. Simply set an objects movement type to `MOVEMENT_TYPE_WANDER_IN_GRASS`, set it's maximum movement range, and enjoy restricting object events to only wandering into grass!
 
 ![wanderingrass](https://github.com/user-attachments/assets/44fef733-4139-47e6-bdba-3dfbdb934a45)
 ![wanderingrass_beside](https://github.com/user-attachments/assets/a6a8d355-a30f-415b-95de-3a483e2e3f4d)
