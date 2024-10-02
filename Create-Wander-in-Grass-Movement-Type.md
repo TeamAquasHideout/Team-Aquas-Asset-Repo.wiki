@@ -1,3 +1,5 @@
+**Tutorial was written using `pokeemerald-expansion v1.9.X`.**
+***
 This creates a movement type that will only allow object events to 'wander' on grass tiles within a given range, perfect for overworld encounters.
 
 ![wanderingrass](https://github.com/user-attachments/assets/44fef733-4139-47e6-bdba-3dfbdb934a45)
