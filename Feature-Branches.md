@@ -922,6 +922,7 @@ Note: The branch already includes default prices for some items/moves from vanil
 
 ## HashtagMarky
 ### [Ikiagi OW Encounter Tools](https://github.com/HashtagMarky/pokeemerald/tree/ikigai/ow-encounters)
+Checkout the README of this branch to find commits with various tools such as the `GetOverworldMonSpecies` function and the `startoverworldencounter` and `setobjectaswildencounter` macros, designed to help develop you own overworld encounter system.
 
 ![](https://github.com/HashtagMarky/pokeemerald/blob/ikigai/ow-encounters/ikiagi_ow_encounters.gif)
 
@@ -943,8 +944,6 @@ PetalburgCity_EventScript_OverworldMon::
     release
     end
 ```
-
-Checkout the README of this branch to find commits with various tools such as the `GetOverworldMonSpecies` function and the `startoverworldencounter` and `setobjectaswildencounter` macros, designed to help develop you own overworld encounter system.
 
 ## Dynamic Palettes
 
