@@ -925,6 +925,25 @@ Note: The branch already includes default prices for some items/moves from vanil
 
 ![](https://github.com/HashtagMarky/pokeemerald/blob/ikigai/ow-encounters/ikiagi_ow_encounters.gif)
 
+```
+.set LOCALID_OW_MON 1
+
+PetalburgCity_OnTransition:
+	… … …
+	setobjectaswildencounter LOCALID_OW_MON, ENCOUNTER_GOOD_ROD
+	end
+
+PetalburgCity_EventScript_OverworldMon::
+    lock
+    callnative GetOverworldMonSpecies
+    bufferspeciesname STR_VAR_1, VAR_0x8004
+    msgbox PetalburgCity_Text_OverworldMon, MSGBOX_DEFAULT
+    closemessage
+    startoverworldencounter 5
+    release
+    end
+```
+
 Checkout the README of this branch to find commits with various tools such as the `GetOverworldMonSpecies` function and the `startoverworldencounter` and `setobjectaswildencounter` macros, designed to help develop you own overworld encounter system.
 
 ## Dynamic Palettes
