@@ -929,9 +929,9 @@ Note: The branch already includes default prices for some items/moves from vanil
 .set LOCALID_OW_MON 1
 
 PetalburgCity_OnTransition:
-	… … …
-	setobjectaswildencounter LOCALID_OW_MON, ENCOUNTER_GOOD_ROD
-	end
+    … … …
+    setobjectaswildencounter LOCALID_OW_MON, ENCOUNTER_GOOD_ROD
+    end
 
 PetalburgCity_EventScript_OverworldMon::
     lock
