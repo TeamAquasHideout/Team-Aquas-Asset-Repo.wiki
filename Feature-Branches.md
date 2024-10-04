@@ -93,6 +93,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
 
+- [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
+  * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -916,6 +919,13 @@ scripts file for the python script to recognize the moves and add them automatic
 The move/item prices are handled by a new member `bpCost` in both item and move info. Simply add `.bpCost = X,` (where X is the cost of the item/move) underneath an item/move in `src/data/items.h`, or `src/data/moves_info.h` respectively.
 
 Note: The branch already includes default prices for some items/moves from vanilla games. You can always set your own prices if you want but in case you want to pick the default prices from specific generation, edit `I_PRICE_BP` in `include/config/item.h` or `B_MOVE_TUTOR_COSTS` in`include/config/battle.h`. There's also a `I_MOVE_TUTOR_INFO_BOX` in `include/config/item.h` for those who want to remove the move tutor info box.
+
+## HashtagMarky
+### [Ikiagi OW Encounter Tools](https://github.com/HashtagMarky/pokeemerald/tree/ikigai/ow-encounters)
+
+![](https://github.com/HashtagMarky/pokeemerald/blob/ikigai/ow-encounters/ikiagi_ow_encounters.gif)
+
+Checkout the README of this branch to find commits with various tools such as the `GetOverworldMonSpecies` function and the `startoverworldencounter` and `setobjectaswildencounter` macros, designed to help develop you own overworld encounter system.
 
 ## Dynamic Palettes
 
