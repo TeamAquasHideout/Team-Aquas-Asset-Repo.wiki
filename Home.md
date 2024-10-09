@@ -8,9 +8,6 @@ Instructions for how to set up a local copy of the asset repository, how to keep
 ### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
 Tutorial aimed at brand new GitHub users who want to incorporate GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
 
-### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
-Pages that tell you important things that you need to keep in mind, before creating something.
-
 ## Assets & Community Contributions
 
 ### [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
