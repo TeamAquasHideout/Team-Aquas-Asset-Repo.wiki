@@ -52,7 +52,8 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 ## Archie's Video Tutorials
 * [Team Aqua's Hideout - ROM Hacking Tutorials (YouTube)](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU)
 
-### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
+## What you need to know before creating X
+* [Start Menu Notes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
 Pages that tell you important things that you need to keep in mind, before creating something.
 
 ## [WIP] Tutorials
