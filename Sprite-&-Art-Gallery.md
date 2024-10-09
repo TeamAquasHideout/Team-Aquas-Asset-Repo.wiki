@@ -42,7 +42,7 @@ _To Do:_ <ins>In-Game Credit Display</ins> (If you want to create this, please D
 <!--Need splash art-->
 NPCs, non-Pkmn Overworld Sprites, Cutscenes, and more!
 ***
-## [Custom Trainers](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-%26-Art-Gallery/_edit#custom-trainers-1)
+## [Custom Trainers](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#custom-trainers-1)
 <details>
 <summary>Find Your Sprite!</summary>
 
