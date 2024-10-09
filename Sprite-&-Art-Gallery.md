@@ -1,7 +1,9 @@
 <!-- TEMPLATE. PLEASE USE THIS FOR NEW ENTRIES. Also create a link in the Directory!
 
+### Pokemon name here / NPC
+_Created by YourNameHere_
 
-BIG PICTURE
+[BIG PICTURE. x3 normal sprite size, so 192x192 px]
 
 <details>
 <summary>Game Data</summary>
