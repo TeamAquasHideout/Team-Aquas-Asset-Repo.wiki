@@ -1,9 +1,17 @@
-Welcome to the Team-Aquas-Asset-Repo wiki!
+# Welcome to the Team-Aquas-Asset-Repo wiki!
 
-## Wiki Pages
+## Getting Started
 
 ### [Setting Up, Updating, and Contributing to the Repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Setting-Up,-Updating,-and-Contributing-to-the-Repository)
 Instructions for how to set up a local copy of the asset repository, how to keep it up to date, and how to contribute. No prior knowledge of anything is required, and this page can be referenced on its own.
+
+### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
+Tutorial aimed at brand new GitHub users who want to incorporate GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
+
+### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
+Pages that tell you important things that you need to keep in mind, before creating something.
+
+## Assets & Community Contributions
 
 ### [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
 Wouldn't it be nice if you could have cool tilesets without having to make all of them yourself? What if you could make one cool tileset to share, and enjoy all of the other tilesets other collaborators have made for the same purpose? If this sounds good, The Great Tileset Exchange is for you!
@@ -11,20 +19,13 @@ Wouldn't it be nice if you could have cool tilesets without having to make all o
 ### [Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
 List of feature branches by author, as well as descriptions / pictures / video of what they do and how to use them, as applicable. If you'd like to contribute your branches to the wiki, send a message in our [Discord server](https://discord.gg/hX3a63RYzZ) or PM @pawkkie on Discord directly.
 
-### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
-Tutorial aimed at brand new GitHub users who want to incorporate GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
-
 ### [Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Tutorials)
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
 ### [Silly Mon Names & Drawings Project](Silly-Mon-Names-&-Drawings-Project)
 What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? What would those pokemon look like if they were drawn by 4 year olds? Please contribute to list of not-mon-name mon names & drawings!
 
-### [What you need to know before creating X](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/What-you-need-to-know-before-making-X)
-Pages that tell you important things that you need to keep in mind, before creating something.
-***
-
-## Other Useful Links
+## Tools, Research Material, and Other Helpful Links
 ### Design Aids
 * [Pawkkie's Mons-At-A-Glance Pokedex Building Sheet](https://docs.google.com/spreadsheets/d/1Eur48OvtlAq2-jzrpNTuc6im3BAvbDLmPuJcm2d3teY/edit?usp=sharing)
 * [Pokémon Offensive / Defensive Type Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
