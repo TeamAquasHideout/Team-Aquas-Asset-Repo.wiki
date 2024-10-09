@@ -22,6 +22,7 @@ Charmander
 - Spicy Lizard
 
 Charmeleon
+- Red Teen Lizard
 
 Charizard
 - Fire Dragon
@@ -44,7 +45,7 @@ Metapod
 - Green Cocoon
 
 Butterfree
-
+- Purple Bug Queen
 ![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/144187397/758e2125-f2db-4f61-89f5-4083f6d2a826)
 
 
@@ -91,8 +92,10 @@ Pikachu
 - Zappy Rodent
 - Zappy Mouse
 - e-rat
+- Yellow Rabbit
 
 Raichu
+- Cool Hair Mouse
 
 Sandshrew
 - Earthy Mouse
