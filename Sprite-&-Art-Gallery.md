@@ -2,8 +2,8 @@
 TEMPLATE. PLEASE USE THIS FOR NEW ENTRIES. Also create a link in the Directory!
 
 Copy everything between the equals signs (====) starting at the name ### 
-and paste it down into the appropriate location in the GALLERY
-and fill in as much info as is important in the <details>.
+and paste it down into the appropriate location in the GALLERY (ctrl+F is your friend!)
+Fill in as much info as is important in the <details>.
 You can fill in all of it or none of it (aside from the name)
 For pictures, just drag the files to the right spots!
 Lastly, delete the [placeholders] in brackets as you go :)
@@ -80,6 +80,9 @@ _Created by redsquidz_
 
 # How To Use
 Navigate to your favorite sprites using the Directory below! If you'd like to add, click edit in the top right, copy the template, and paste in your art!
+
+We’ll start with [non-Pokemon sprites](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#directory), then jump to [Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#other) for the rest of the show.
+
 ## Helpful Links
 [How to add a new Pokemon Species](https://github.com/pret/pokeemerald/wiki/How-to-add-a-new-Pok%C3%A9mon-species)
 
@@ -96,6 +99,10 @@ Navigate to your favorite sprites using the Directory below! If you'd like to ad
 [Editing Trainer Backsprites](https://github.com/pret/pokeemerald/wiki/Trainer-Backsprite-Editing)
 
 * Thinking of trying on a new fit for pokeball-throwing?
+
+[Adding Overworld Sprites](https://github.com/pret/pokeemerald/wiki/Adding-new-event-object-or-overworld-sprites)
+
+* Let the people walk in the world! Everyone needs to get their steps in 
 
 [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
 
