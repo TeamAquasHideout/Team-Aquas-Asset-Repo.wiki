@@ -77,6 +77,7 @@ or
 
 
 _Created by redsquidz_
+![Banner](https://github.com/user-attachments/assets/f66a2d18-64a3-49b4-854b-bd7eb2bee4c7)
 
 # How To Use
 Navigate to your favorite sprites using the Directory below! If you'd like to add, click edit in the top right, copy the template, and paste in your art!
