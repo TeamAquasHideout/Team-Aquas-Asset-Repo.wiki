@@ -1,4 +1,13 @@
-<!-- TEMPLATE. PLEASE USE THIS FOR NEW ENTRIES. Also create a link in the Directory!
+<!--
+TEMPLATE. PLEASE USE THIS FOR NEW ENTRIES. Also create a link in the Directory!
+
+Copy everything between the equals signs (====) starting at the name ### 
+and paste it down into the appropriate location in the GALLERY
+and fill in as much info as is important in the <details>.
+You can fill in all of it or none of it (aside from the name)
+For pictures, just drag the files to the right spots!
+Lastly, delete the [placeholders] in brackets as you go :)
+============================
 
 ### Sprite name here (Pokemon / Trainer / Etc)
 _Created by YourNameHere_
@@ -9,15 +18,62 @@ _Created by YourNameHere_
 <summary>Game Data</summary>
 
 * Sprites
-In-game size pictures
+[trainer_front_pic.4bpp.lz]  [trainer_palette.gbapal.lz]
+or
+[trainer_back.png]  [trainer_back.pal]
+or
+[front.png]  [anim_front.png]  [back.png]  [footprint.png]  [icon.png]
+[normal.pal]  [shiny.pal]
+or
+[whatever else!.png]
 
-* 
+* Trainers.inc Battle Dialogue
+
+* Trainers.h Data
+
+* Trainer Party Moves
+
+* Pokemon Front & Back Animation
+> [ANIM_GROW_VIBRATE], [BACK_ANIM_DIP_RIGHT_SIDE]
+
+* Front & Back Coordinates
+> [{ .size = 0x78, .y_offset =  0 }]
+
+* Name
+> [“NAMEMON”]
+
+* Pokedex
+> const u8 gNamemonPokedexText[] = _(
+    “Add some text here, up to 4\n”
+    “lines.”);
+
+> Data Entry
+
+* Species Info
+[paste here]
+
+* Levelup Learnest
+[paste here]
+
+* TMHM Learnset
+[paste here]
+
+* Tutor Learnset
+[paste here]
+
+* Egg Moves
+[paste here]
+
+* Cry
+[link to your asset file in the repo]
+
+* Evolution
+[paste here]
 
 </details>
 
-
+============================
 -->
-
 
 
 _Created by redsquidz_
@@ -28,6 +84,18 @@ Navigate to your favorite sprites using the Directory below! If you'd like to ad
 [How to add a new Pokemon Species](https://github.com/pret/pokeemerald/wiki/How-to-add-a-new-Pok%C3%A9mon-species)
 
 * If you see a Pokemon you'd like to use, you're going to want this!
+
+[Adding a new Trainer Front Picture](https://github.com/pret/pokeemerald/wiki/Adding-a-New-Trainer-Front-Picture)
+
+* How to get some more people in your region
+
+[Creating Battle Info for a new regular Trainer](https://github.com/pret/pokeemerald/wiki/How-to-create-a-new-regular-trainer-battle)
+
+* Oh no those people think they can beat you in a pokemon battle!
+
+[Editing Trainer Backsprites](https://github.com/pret/pokeemerald/wiki/Trainer-Backsprite-Editing)
+
+* Thinking of trying on a new fit for pokeball-throwing?
 
 [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
 
@@ -108,6 +176,9 @@ Every region has its own environmental pressures. What's your flavor?
 <details>
 <summary>Find Your Mon!</summary>
 
+* A
+* B
+* Chimeco
 * Slugma
 
 </details>
@@ -171,6 +242,11 @@ Giving fan favorites a fresh look
 ## Megas
 
 ## Regionals & Convergents
+
+### Chimecho (Tundra Variant)
+_Created by redsquidz_
+
+![Tundra Chimecho](https://github.com/user-attachments/assets/de682864-7e26-4641-a932-c01090c494ec) Type: Rock/Ghost
 
 ### Slugma (Samiya Variant)
 
