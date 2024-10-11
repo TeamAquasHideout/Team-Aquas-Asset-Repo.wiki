@@ -10,8 +10,6 @@ For pictures, just drag the files to the right spots or copy/paste!
 ============================
 
 
-
-
 ### Sprite name here (Pokemon / Trainer / Etc)
 _Created by [YourNameHere]_
 
@@ -275,8 +273,15 @@ _Created by redsquidz_
 ![image](https://github.com/user-attachments/assets/582c7b01-c761-4408-8fd8-2b45a584d362)
 ![image](https://github.com/user-attachments/assets/d40b2b5c-6174-4a1b-b058-76c65d40d709)
 
-
 * Type: Rock/Ghost
+
+* Pokedex
+> const u8 gNamemonPokedexText[] = _(
+    "Wind tears through its\n"
+    "mouth at over 100 km/h.\n"
+    "Its rattling howl can chill\n"
+    “you straight to the bone.");
+
 </details>
 
 ### Slugma (Samiya Variant)
