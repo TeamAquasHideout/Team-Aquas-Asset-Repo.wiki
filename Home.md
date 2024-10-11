@@ -22,6 +22,9 @@ Assorted tutorial pages that aren't necessarily accompanied by specific feature 
 ### [Silly Mon Names & Drawings Project](Silly-Mon-Names-&-Drawings-Project)
 What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? What would those pokemon look like if they were drawn by 4 year olds? Please contribute to list of not-mon-name mon names & drawings!
 
+### [Sprite & Art Gallery](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery)
+Whether you're looking for some new objects, npcs, or have Pokemon you want to share and see proliferate throughout the hack-a-verse, come to the Gallery! Add your own creations and become part of a wonderful project for all to check out and see.
+
 ## Tools, Research Material, and Other Helpful Links
 ### Design Aids
 * [Pawkkie's Mons-At-A-Glance Pokedex Building Sheet](https://docs.google.com/spreadsheets/d/1Eur48OvtlAq2-jzrpNTuc6im3BAvbDLmPuJcm2d3teY/edit?usp=sharing)
