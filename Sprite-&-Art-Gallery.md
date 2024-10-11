@@ -1,29 +1,22 @@
 <!--
 TEMPLATE. PLEASE USE THIS FOR NEW ENTRIES. Also create a link in the Directory!
 
-Copy everything between the equals signs (====) starting at the name ### and
-ending at </details>
-Then, paste it down into the appropriate location in the GALLERY (ctrl+F is your friend!)
-
-You can fill in the description with whatever you like :)
-For pictures, just drag the files to the right spots or copy/paste!
-============================
-
 
 ### Sprite name here (Pokemon / Trainer / Etc)
 _Created by [YourNameHere]_
 
-[BIG PICTURE. x3 normal sprite size, so 192x192 px. Gif if you have it]
+[BIG PICTURE. x3 normal sprite size,
+so about 192x192 px. Gif if you have it!
+Then delete this placeholder box]
 
-<details>
-<summary>Description</summary>
+<details><summary>Description</summary>
+
+[Put your description here!]
 
 </details>
 
 
-
-============================
-From here on is the page code, watch your step ;)
+END OF TEMPLATE. Please paste in the appropriate spot at the bottom.
 -->
 
 _Created by redsquidz_
