@@ -83,7 +83,7 @@ _Created by redsquidz_
 ![image](https://github.com/user-attachments/assets/ed80d167-4691-42b2-8837-8389c928c787)
 
 # How To Use
-Navigate to your favorite sprites using the Directory below! If you'd like to add, click edit in the top right, copy the template, and paste in your art!
+Navigate to your favorite sprites using the Directory below. If you'd like to add, click edit in the top right, copy the template, and paste in your art!
 
 We’ll start with [non-Pokemon sprites](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#directory), then jump to [Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#other) for the rest of the show.
 
@@ -98,7 +98,7 @@ We’ll start with [non-Pokemon sprites](https://github.com/Pawkkie/Team-Aquas-A
 
 [Creating Battle Info for a new regular Trainer](https://github.com/pret/pokeemerald/wiki/How-to-create-a-new-regular-trainer-battle)
 
-* Oh no, those people think they can beat you in a pokemon battle!
+* Oh no, those people think they can beat you in a pokemon battle!?
 
 [Editing Trainer Backsprites](https://github.com/pret/pokeemerald/wiki/Trainer-Backsprite-Editing)
 
@@ -110,7 +110,7 @@ We’ll start with [non-Pokemon sprites](https://github.com/Pawkkie/Team-Aquas-A
 
 [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
 
-* For making your world beautiful! (Go here for overworld graphics)
+* For making your world beautiful! (**Go here for overworld graphics**)
 
 _To Do:_ <ins>In-Game Credit Display</ins> (If you want to create this, please DM!)
 
@@ -155,7 +155,7 @@ NPCs, non-Pkmn Overworld Sprites, Cutscenes, and more!
 </details>
 
 ## [Map Previews & Battle Backgrounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#map-previews-and-battle-backgrounds-1)
-Start the new area with a bang!
+Start the battle or route with a bang!
 <details>
 <summary>Find Your Sprite!</summary>
 
