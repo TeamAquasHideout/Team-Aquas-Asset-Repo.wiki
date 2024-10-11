@@ -5,7 +5,7 @@ Copy everything between the equals signs (====) starting at the name ### and
 ending at </details>
 Then, paste it down into the appropriate location in the GALLERY (ctrl+F is your friend!)
 
-You can fill in all of the game data or none of it :)
+You can fill in the description with whatever you like :)
 For pictures, just drag the files to the right spots or copy/paste!
 ============================
 
@@ -16,61 +16,9 @@ _Created by [YourNameHere]_
 [BIG PICTURE. x3 normal sprite size, so 192x192 px. Gif if you have it]
 
 <details>
-<summary>Game Data</summary>
-
-* In-Game Sprites
-
-* Trainers.inc Battle Dialogue
-
-* Trainers.h Data
-
-* Trainer Party Moves
-
-* Pokemon Front & Back Animation
-> [ANIM_GROW_VIBRATE], [BACK_ANIM_DIP_RIGHT_SIDE]
-
-* Front & Back Coordinates
-> [{ .size = 0x78, .y_offset =  0 }]
-
-* Name
-> [“NAMEMON”]
-
-* Pokedex
-> const u8 gNamemonPokedexText[] = _(
-    “Add some text here, up to 4\n”
-    “lines.”);
-
-> Data Entry
-
-* Species Info
-[paste here]
-
-* Levelup Learnest
-[paste here]
-
-* TMHM Learnset
-[paste here]
-
-* Tutor Learnset
-[paste here]
-
-* Egg Moves
-[paste here]
-
-* Cry
-[link to your asset file in the repo]
-
-* Evolution
-[paste here]
+<summary>Description</summary>
 
 </details>
-
-
-
-
-
-
-
 
 
 
@@ -88,6 +36,11 @@ Navigate to your favorite sprites using the Directory below. If you'd like to ad
 We’ll start with [non-Pokemon sprites](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#directory), then jump to [Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#other) for the rest of the show.
 
 ## Helpful Links
+
+First and foremost, don't forget to check the repo! If you see something you like, look for that artist/user when you get there.
+
+<details><summary>Adding art to your hack</summary>
+
 [How to add a new Pokemon Species](https://github.com/pret/pokeemerald/wiki/How-to-add-a-new-Pok%C3%A9mon-species)
 
 * If you see a Pokemon you'd like to use, you're going to want this!
@@ -107,6 +60,8 @@ We’ll start with [non-Pokemon sprites](https://github.com/Pawkkie/Team-Aquas-A
 [Adding Overworld Sprites](https://github.com/pret/pokeemerald/wiki/Adding-new-event-object-or-overworld-sprites)
 
 * Let your characters get their steps in 
+
+</details>
 
 [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
 
@@ -267,7 +222,7 @@ _Created by redsquidz_
 ![Tundra Chimecho](https://github.com/user-attachments/assets/de682864-7e26-4641-a932-c01090c494ec)
 
 <details>
-<summary>Game Data</summary>
+<summary>Description</summary>
 
 * In-Game Sprites
 ![image](https://github.com/user-attachments/assets/582c7b01-c761-4408-8fd8-2b45a584d362)
