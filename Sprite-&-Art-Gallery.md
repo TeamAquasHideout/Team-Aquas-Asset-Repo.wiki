@@ -3,11 +3,12 @@ TEMPLATE. PLEASE USE THIS FOR NEW ENTRIES. Also create a link in the Directory!
 
 
 ### Sprite name here (Pokemon / Trainer / Etc)
-_Created by [YourNameHere]_
 
 [BIG PICTURE. x3 normal sprite size,
 so about 192x192 px. Gif if you have it!
 Then delete this placeholder box]
+
+_Created by [YourNameHere]_
 
 <details><summary>Description</summary>
 
@@ -181,7 +182,10 @@ Giving fan favorites a fresh look
 * A
 * B
 * C
-* Onix
+* [Onix](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#onix)
+* P
+* Q
+* [Steelix](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery#steelix)
 * Z
 
 </details>
@@ -210,9 +214,10 @@ Giving fan favorites a fresh look
 ### B
 
 ### Chimecho (Tundra Variant)
-_Created by redsquidz_
 
 ![Tundra Chimecho](https://github.com/user-attachments/assets/de682864-7e26-4641-a932-c01090c494ec)
+
+_Created by redsquidz_
 
 <details>
 <summary>Description</summary>
@@ -261,9 +266,10 @@ _Created by redsquidz_
 ## Custom Sprites
 
 ### Onix
-_Created by redsquidz_
 
 ![image](https://github.com/user-attachments/assets/a59f89ac-f6ae-4ead-a879-846820514ea5)
+
+_Created by redsquidz_
 
 <details><summary>Description</summary>
 
@@ -272,9 +278,10 @@ The face reminds me of the anime when he was going after Pikachu!
 </details>
 
 ### Steelix
-_Created by redsquidz_
 
 ![image](https://github.com/user-attachments/assets/b9f9d7b3-a54c-404f-9657-bd5b8c56e502)
+
+_Created by redsquidz_
 
 <details><summary>Description</summary>
 
