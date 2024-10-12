@@ -21,7 +21,7 @@ END OF TEMPLATE. Please paste in the appropriate spot at the bottom.
 
 _Created by redsquidz_
 
-![image](https://github.com/user-attachments/assets/ed80d167-4691-42b2-8837-8389c928c787)
+![image](https://github.com/user-attachments/assets/8ad6f74c-09dd-42a5-a260-8d00aada93e7)
 
 # How To Use
 Navigate to your favorite sprites using the Directory below. If you'd like to add, click edit in the top right, copy the template, and paste in your art!
@@ -66,7 +66,7 @@ _To Do:_ <ins>In-Game Credit Display</ins> (If you want to create this, please D
 
 # Directory
 
-![image](https://github.com/user-attachments/assets/119e99b5-173d-4a85-9589-65756dbda00a)
+![image](https://github.com/user-attachments/assets/4b99f911-d8b6-4302-9adf-40dbd801cf66)
 
 NPCs, non-Pkmn Overworld Sprites, Cutscenes, and more!
 ***
@@ -119,7 +119,7 @@ Start the battle or route with a bang!
 
 </details>
 
-![image](https://github.com/user-attachments/assets/e66c7148-6274-4704-bf89-b297e6e9e98a)
+![image](https://github.com/user-attachments/assets/a8222fd2-ffb7-4e75-85fb-000335af2dab)
 
 Front pics, party icons, anims, you name it!
 ***
@@ -259,4 +259,26 @@ _Created by redsquidz_
 
 
 ## Custom Sprites
+
+### Onix
+_Created by redsquidz_
+
+![image](https://github.com/user-attachments/assets/a59f89ac-f6ae-4ead-a879-846820514ea5)
+
+<details><summary>Description</summary>
+
+The face reminds me of the anime when he was going after Pikachu!
+
+</details>
+
+### Steelix
+_Created by redsquidz_
+
+![image](https://github.com/user-attachments/assets/b9f9d7b3-a54c-404f-9657-bd5b8c56e502)
+
+<details><summary>Description</summary>
+
+Gen 5 -> Gen 3 retrograde
+
+</details>
 
