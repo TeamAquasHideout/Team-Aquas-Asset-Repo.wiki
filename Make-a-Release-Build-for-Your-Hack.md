@@ -10,38 +10,43 @@ Here's a straightforward way to create a release build for your hack with a few 
 First, you'll want to edit your `Makefile` like so:
 
 ```diff
-+ RELEASE_BUILD ?= 0
++ RELEASE ?= 0
 
 ifeq (compare,$(MAKECMDGOALS))
   COMPARE := 1
 endif
 + ifeq (release,$(MAKECMDGOALS))
-+   RELEASE_BUILD := 1
++   RELEASE := 1
 + endif
 ```
 ...
 
 ```diff
 - CPPFLAGS := $(INCLUDE_CPP_ARGS) -Wno-trigraphs -DMODERN=$(MODERN)
-+ CPPFLAGS := $(INCLUDE_CPP_ARGS) -Wno-trigraphs -DMODERN=$(MODERN) -DRELEASE_BUILD=$(RELEASE_BUILD)
++ CPPFLAGS := $(INCLUDE_CPP_ARGS) -Wno-trigraphs -DMODERN=$(MODERN) -DRELEASE=$(RELEASE)
 ```
 
 ...
+
+```diff
+- .PHONY: all rom modern compare
++ .PHONY: all rom modern compare release
+```
+
+...
+
+```diff
+modern: all
++ release: all
+```
+
+...
+
 
 Older Makefiles only:
 ```diff
 - ifeq (,$(filter-out all rom compare agbcc modern check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
 + ifeq (,$(filter-out all rom compare agbcc modern release check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
-```
-Newer Makefiles only:
-```diff
-- .PHONY: all rom modern compare
-+ .PHONY: all rom modern release compare
-```
-...
-```diff
-modern: all
-+ release: all
 ```
 _(Your Makefile may vary slightly. If so, try looking for a smaller subset of the information like just `COMPARE := 1` or `CPPFLAGS :=`)_
 
@@ -51,7 +56,7 @@ Next, all you need to do is wrap anything you want to disable for a release buil
 
 Example in pokeemerald's `include/config.h`:
 ```diff
-+ #if RELEASE_BUILD
++ #if RELEASE
 #define NDEBUG
 + #endif
 ```
@@ -60,7 +65,7 @@ You can also do more complicated checks using `#else` statements, like so:
 
 Example in pokeemerald-expansion's `include/config/debug.h`:
 ```diff
-+ #if RELEASE_BUILD
++ #if RELEASE
 + #define DEBUG_ACTIVE FALSE
 + #else
 + #define DEBUG_ACTIVE TRUE
@@ -73,4 +78,8 @@ Example in pokeemerald-expansion's `include/config/debug.h`:
 
 # Building a Release Build
 
-Now that you've added these changes, in order to actually create your release build, you'll just need to build slightly differently. Instead of running `make`, you'll need to run `make release`. You can combine with this `-j` like any build for increased speed.
+Now that you've added these changes, in order to actually create your release build, you'll just need to build slightly differently. 
+
+1. First you'll want to run a `make clean`. This will ensure every file that utilizes the release preprocessing will be rebuilt.
+2. Next, instead of running `make`, you'll need to run `make release`. You can combine with this `-j` like any other build for increased speed.
+3. When you're ready to go back to development, run another `make clean` before rebuilding with `make`.
