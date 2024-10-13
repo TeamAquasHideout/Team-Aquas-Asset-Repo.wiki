@@ -35,19 +35,21 @@ Add the following.
 ```c
 bool8 ScrCmd_debugprint(struct ScriptContext *ctx)
 {
+    u16 num;
     const u8 *str = (const u8*)ScriptReadWord(ctx);
     u16 numOrVar = ScriptReadHalfword(ctx);
-    u16 num;
-
-    if (numOrVar != 65535)
-        num = VarGet(numOrVar);
 
     if (str != NULL)
     {
         if (numOrVar != 65535)
-            DebugPrintfLevel(MGBA_LOG_INFO,"%S, %u", str, num);
+        {
+            num = VarGet(numOrVar);
+            DebugPrintfLevel(MGBA_LOG_INFO, "%S, %u", str, num);
+        }
         else
-            DebugPrintfLevel(MGBA_LOG_INFO,"%S", str);
+        {
+            DebugPrintfLevel(MGBA_LOG_INFO, "%S", str);
+        }
     }
     return FALSE;
 }
