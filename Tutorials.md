@@ -38,7 +38,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 
 ### Miscellaneous
 * [Adding "POKé" as a Stylized Text Option](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-%22POK%C3%A9%22-as-a-Stylized-Text-Option)
-
+* [Make a Release Build for Your Hack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Make-a-Release-Build-for-Your-Hack)
 
 ## Pokecommunity Tutorials
 * [How to build the Pokémon GBA decomps using WSL (Win10/11)](https://www.pokecommunity.com/threads/tutorial-how-to-build-the-pok%C3%A9mon-gba-decomps-using-wsl-win10.432351/)
