@@ -38,7 +38,7 @@ endif
 ```diff
 modern: all
 + releaseinternal: all
-+ release: all
++ release:
 + 	$(MAKE) clean
 + 	$(MAKE) releaseinternal
 ```
