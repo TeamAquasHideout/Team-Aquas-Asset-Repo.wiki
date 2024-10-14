@@ -15,7 +15,7 @@ First, you'll want to edit your `Makefile` like so:
 ifeq (compare,$(MAKECMDGOALS))
   COMPARE := 1
 endif
-+ ifeq (release,$(MAKECMDGOALS))
++ ifeq (releaseinternal,$(MAKECMDGOALS))
 +   RELEASE := 1
 + endif
 ```
@@ -30,14 +30,17 @@ endif
 
 ```diff
 - .PHONY: all rom modern compare
-+ .PHONY: all rom modern compare release
++ .PHONY: all rom modern compare release releaseinternal
 ```
 
 ...
 
 ```diff
 modern: all
++ releaseinternal: all
 + release: all
++ 	$(MAKE) clean
++ 	$(MAKE) releaseinternal
 ```
 
 ...
@@ -46,9 +49,9 @@ modern: all
 Older Makefiles only:
 ```diff
 - ifeq (,$(filter-out all rom compare agbcc modern check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
-+ ifeq (,$(filter-out all rom compare agbcc modern release check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
++ ifeq (,$(filter-out all rom compare agbcc modern release releaseinternal check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
 ```
-_(Your Makefile may vary slightly. If so, try looking for a smaller subset of the information like just `COMPARE := 1` or `CPPFLAGS :=`)_
+_(Your Makefile may vary slightly. If so, try looking for a smaller subset of the information like just `.PHONY` or `CPPFLAGS :=`)_
 
 # Disabling Parts of Code
 
@@ -78,8 +81,4 @@ Example in pokeemerald-expansion's `include/config/debug.h`:
 
 # Building a Release Build
 
-Now that you've added these changes, in order to actually create your release build, you'll just need to build slightly differently. 
-
-1. First you'll want to run a `make clean`. This will ensure every file that utilizes the release preprocessing will be rebuilt.
-2. Next, instead of running `make`, you'll need to run `make release`. You can combine with this `-j` like any other build for increased speed.
-3. When you're ready to go back to development, run another `make clean` before rebuilding with `make`.
+Now that you've added these changes, in order to actually create your release build, you'll just need to build slightly differently. Instead of running `make`, you'll need to run `make release`. You can combine with this `-j` like any other build for increased speed. Note that when you're ready to go back to development, you'll want to run a `make clean` to ensure your all files your that utilize the release preprocessing get rebuilt and your debug options are available again.
