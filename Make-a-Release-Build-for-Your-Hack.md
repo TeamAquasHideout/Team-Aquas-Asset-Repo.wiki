@@ -10,7 +10,10 @@ Here's a straightforward way to create a release build for your hack with a few 
 First, you'll want to edit your `Makefile` like so:
 
 ```diff
-+ RELEASE ?= 0
++ # Build with the release flag defined
++ RELEASE     ?= 0
++ # Build a release without cleaning first
++ NOCLEAN     ?= 0
 
 ifeq (compare,$(MAKECMDGOALS))
   COMPARE := 1
@@ -39,7 +42,9 @@ endif
 modern: all
 + releaseinternal: all
 + release:
++ ifneq ($(NOCLEAN),1)
 + 	$(MAKE) clean
++ endif
 + 	$(MAKE) releaseinternal
 ```
 
@@ -82,3 +87,7 @@ Example in pokeemerald-expansion's `include/config/debug.h`:
 # Building a Release Build
 
 Now that you've added these changes, in order to actually create your release build, you'll just need to build slightly differently. Instead of running `make`, you'll need to run `make release`. You can combine with this `-j` like any other build for increased speed. Note that when you're ready to go back to development, you'll want to run a `make clean` to ensure your all files your that utilize the release preprocessing get rebuilt and your debug options are available again.
+
+# Additional Info
+
+The `release` target will run a `make clean` before building the ROM to ensure all files are rebuilt with the release flag defined. However, if you're iterating on the release build (e.g. testing with different changes to make sure the debug functions are actually off), you may find that slows the process down a lot. If you're certain you don't need to do a full rebuild, you can instead run `make release NOCLEAN=1` to skip the `make clean`.
