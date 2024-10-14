@@ -18,8 +18,8 @@ First, you'll want to edit your `Makefile` like so:
 ifeq (compare,$(MAKECMDGOALS))
   COMPARE := 1
 endif
-+ ifeq (releaseinternal,$(MAKECMDGOALS))
-+   RELEASE := 1
++ ifeq (release,$(MAKECMDGOALS))
++   export RELEASE := 1
 + endif
 ```
 ...
@@ -33,19 +33,18 @@ endif
 
 ```diff
 - .PHONY: all rom modern compare
-+ .PHONY: all rom modern compare release releaseinternal
++ .PHONY: all rom modern compare release
 ```
 
 ...
 
 ```diff
 modern: all
-+ releaseinternal: all
 + release:
 + ifneq ($(NOCLEAN),1)
 + 	$(MAKE) clean
 + endif
-+ 	$(MAKE) releaseinternal
++ 	$(MAKE) all
 ```
 
 ...
@@ -54,7 +53,7 @@ modern: all
 Older Makefiles only:
 ```diff
 - ifeq (,$(filter-out all rom compare agbcc modern check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
-+ ifeq (,$(filter-out all rom compare agbcc modern release releaseinternal check libagbsyscall syms $(TESTELF) debug,$(MAKECMDGOALS)))
++ ifeq (,$(filter-out all rom compare agbcc modern check libagbsyscall syms $(TESTELF) debug release,$(MAKECMDGOALS)))
 ```
 _(Your Makefile may vary slightly. If so, try looking for a smaller subset of the information like just `.PHONY` or `CPPFLAGS :=`)_
 
