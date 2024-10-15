@@ -73,4 +73,6 @@ Like with all new script commands, add the table entry at the end of the list, a
 
 # More
 
-You can find more on the pret wiki: https://github.com/pret/pokeemerald/wiki/Useful-Scripting-Specials
+You can find more on the pret wiki: 
+- Specials: https://github.com/pret/pokeemerald/wiki/Useful-Scripting-Specials
+- Macros: https://github.com/pret/pokeemerald/wiki/Supplementary-Scripting-Macros
