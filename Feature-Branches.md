@@ -194,7 +194,6 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4
 This is no longer supported as it fell within expansion's scope and has been PR'd and merged there. It'll be out with the 1.10 release, and in the meantime you can get the updated implementation that was merged from this PR https://github.com/rh-hideout/pokeemerald-expansion/pull/5439
 
 
-
 ### [Overworld Character Shadows](https://github.com/Pawkkie/pokeemerald-expansion/tree/overworld-character-shadows)
 _Written for pokeemerald-expansion 1.7.X_
 
@@ -441,8 +440,8 @@ Adds the Fog weather from the Gen 4 games and adds fog removing functionality to
 
 Will be outdated when RHH 1.9.0 releases.
 
-### [Mystery Gift Codes](https://github.com/PCG06/pokeemerald/tree/MysteryGiftCodes)
-Adds a new Mystery Gift feature which uses gift codes, rather than E-Car shenanigans, like in CFRU, although no code was used from there. Credits to Pawkkie for the base implementation, which I modified and made a script for.
+### [Mystery Gift Codes](https://github.com/PCG06/pokeemerald/tree/mystery_gift_codes)
+Adds a new Mystery Gift feature which uses gift codes, rather than E-Card shenanigans, like in CFRU, although no code was used from there. Credits to Pawkkie for the base implementation, which I modified and made a script for.
 
 https://github.com/user-attachments/assets/f6093662-a7dc-490f-8c9e-33ccbeeb7c9f
 
