@@ -26,13 +26,13 @@ Common_EventScript_PkmnCenterNurse::
 +	waitmovement 0
 	end
 ```
-This will remove all the long text interactions. It also skips Pokérus, Gold Trainer Card and Union Room check.
+This will remove all the long text interactions. It also skips Gold Trainer Card, Union Room and Pokérus check.
 
 ## Editing the code
 
 In `src/field_effect.c`
 
-Here, all we need to do is reduce the timer of placing the Poké Balls and healing account for.
+Here, all we need to do is reduce the timer of placing the Poké Balls and healing, and account for the healing sound effect.
 
 Search for `PokeballGlowEffect_PlaceBalls(struct Sprite *sprite)`.
 
