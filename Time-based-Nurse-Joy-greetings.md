@@ -133,7 +133,7 @@ Common_EventScript_PkmnCenterNurse::
 -	msgbox gText_WouldYouLikeToRestYourPkmn, MSGBOX_YESNO
 -	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_HealPkmn
 -	goto_if_eq VAR_RESULT, NO, EventScript_PkmnCenterNurse_Goodbye
-+	switch VAR_0x8000
++	switch VAR_0x8003
 +	case 0, EventScript_PkmnCenterNurse_NurseIntro_Morning
 +	case 1, EventScript_PkmnCenterNurse_NurseIntro_Day
 +	case 2, EventScript_PkmnCenterNurse_NurseIntro_Evening
@@ -169,7 +169,7 @@ Common_EventScript_PkmnCenterNurse::
 -	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_GoldCardHealPkmn
 -	message gText_WeHopeToSeeYouAgain2
 -	return
-+	switch VAR_0x8000
++	switch VAR_0x8003
 +	case 0, EventScript_PkmnCenterNurse_AskForUsual_Morning
 +	case 1, EventScript_PkmnCenterNurse_AskForUsual_Day
 +	case 2, EventScript_PkmnCenterNurse_AskForUsual_Evening
