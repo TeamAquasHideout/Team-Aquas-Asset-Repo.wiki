@@ -39,6 +39,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 ### Scripting
 * [Useful Script Commands, Specials, and Macros](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros)
 * [Time based Nurse Joy greetings](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Time-based-Nurse-Joy-greetings)
+* [Fast healing Nurse Joy](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Fast-healing-Nurse-Joy)
 
 ### Miscellaneous
 * [Adding "POKé" as a Stylized Text Option](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-%22POK%C3%A9%22-as-a-Stylized-Text-Option)
