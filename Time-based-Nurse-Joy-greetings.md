@@ -163,7 +163,9 @@ Common_EventScript_PkmnCenterNurse::
 +	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_HealPkmn
 +	message gText_TakeCareStaySafeOutThere
 +	return
-
+```
+Below is for Gold Trainer Card.
+```diff
 + EventScript_PkmnCenterNurse_AskForUsual::
 -	msgbox gText_YouWantTheUsual, MSGBOX_YESNO
 -	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_GoldCardHealPkmn
