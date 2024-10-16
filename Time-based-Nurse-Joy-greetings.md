@@ -33,7 +33,7 @@ bool8 ScrCmd_gettime(struct ScriptContext *ctx)
 
 Now using the macro `gettime` returns `TIME_MORNING`, `TIME_DAY`, `TIME_EVENING` or `TIME_NIGHT`.
 
-Note: since `include/rtc.h` is not included in `data/event_scripts.s`, you can't use these constants. Instead, you should use their constant value 0, 1, 2 and 4 respectively, or move the constants to another file such as `include/constants/global.h`
+Note: since `include/rtc.h` is not included in `data/event_scripts.s`, you can't use these constants. Instead, you should use their constant value 0, 1, 2 and 3 respectively, or move the constants to another file such as `include/constants/global.h`
 
 ## Editing the texts
 
