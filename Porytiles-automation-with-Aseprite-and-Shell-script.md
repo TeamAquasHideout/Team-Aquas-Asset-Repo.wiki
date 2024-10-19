@@ -7,7 +7,7 @@ Note: This is intended to be used for people using WSL to compile their projects
 
 # Installation
 
-Download both the `helpfulporytiles.sh` and `normalize.py` files [HERE](https://gist.github.com/makosear/e3b6a7544ced82bbfa3614e96a85c3c9) (there are two files in the gist, either both manually or download as zip). 
+Download both the `helpfulporytiles.sh` and `normalize.py` files [HERE](https://gist.github.com/makosear/e3b6a7544ced82bbfa3614e96a85c3c9) (there are two files in the gist, either download the two files manually or download as zip). 
 
 Place the unzipped files in a place where it makes sense. 
 
