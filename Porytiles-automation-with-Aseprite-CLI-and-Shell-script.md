@@ -1,3 +1,8 @@
+_Made using pokeemerald_expansion 1.9.2 (base decomp untested)_
+
+_porytiles default_build_version 1970.01.01T00:00:00+00:00_
+
+_Aseprite 1.3.8.1-x64_
 # Working with Porytiles and Aseprite 
 _redtruth (mako)_ 
 
