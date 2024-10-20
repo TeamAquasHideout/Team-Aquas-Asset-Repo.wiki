@@ -1,4 +1,4 @@
-_Made using pokeemerald_expansion 1.9.2 (base decomp untested)_
+_Made using pokeemerald_expansion 1.9.2 (not tested with pokeemerald but should work regardless)_
 
 _porytiles default_build_version 1970.01.01T00:00:00+00:00_
 
