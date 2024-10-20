@@ -1,7 +1,11 @@
 # Working with Porytiles and Aseprite 
 _redtruth (mako)_ 
 
-As I recently started making use of Porytiles, I saw how powerful the tool was. However, the process detailed by the tutorial gets repetitive when doing it manually; from having to make the BG of each layer transparent and making your desired edits, filling the BG with #ff00ff as recommended by the tutorial, and then cross-referencing the commands from the tutorial page or typing them out from memory. Of course, it's not a complicated tool to use by any means, but there are steps to speed up and streamline the task. For that, with the help of a background-coloring Python script*, I made a simple Shell script. Make sure to read the whole page before using it!
+As I recently started making use of Porytiles, I saw how powerful the tool was. However, the process detailed by the tutorial gets repetitive when doing it manually; from having to make the BG of each layer transparent and making your desired edits, filling the BG with #ff00ff as recommended by the tutorial, and then cross-referencing the commands from the tutorial page or typing them out from memory. Of course, it's not a complicated tool to use by any means, but there are steps to speed up and streamline the task. For that, with the help of a background-coloring Python script*, I made a simple Shell script. 
+
+As an example of what the script can do, while compiling a tileset, the script will take an .aseprite file and split it into three layers called bottom.png, middle.png and top.png. Then, it will paint the transparent pixels #ff00ff, and finally run the porytiles compilation. There are also options for decompiling tilesets, and bulk compiling secondary tilesets after editing a primary tileset.
+
+Make sure to read the whole page before using it!
 
 Note: This is intended to be used for people using WSL to compile their projects. It's possible to adjust the script to work regardless, though.
 
