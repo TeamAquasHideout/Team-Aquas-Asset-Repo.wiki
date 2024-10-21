@@ -56,9 +56,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Custom Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
-- [**Yak Attack**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#yak-attack)
-  * [CalculateMoveDamage in vanilla](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#calculatemovedamage-in-vanilla)
-
 - [**Leonix**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
   * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
 
@@ -94,6 +91,8 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
 
+- [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
+  * [Technique Manual](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -105,10 +104,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
   * merrp has branches that include several features all at once. Check their README for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
-
-- [**Dynamic Palettes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Dynamic-Palettes)
-  * [Exposeed's Original Dynamic Palettes (outdated)](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals)
-  * [AsparagusEduardo's Updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals)
 
 # Feature Branch Details
 
@@ -668,14 +663,6 @@ Adds the town map item functionality to the pokeemerald-expansion. Instead of br
 
 ***
 
-## Yak Attack
-GitHub Repo: https://github.com/Petuuuhhh/pokeemerald
-
-### [CalculateMoveDamage in vanilla](https://github.com/Petuuuhhh/pokeemerald/tree/CalculateMoveDamage)
-Ports pokeemerald-expansion's CalculateMoveDamage function to vanilla pokeemerald!
-
-***
-
 ## Leonix
 GitHub Repo: https://github.com/TheLeonix/Pokeemerald-Expansion-TalkAndThink
 
@@ -783,6 +770,8 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 - These are a port **for pokefirered** of the overworld debug, Pokemon debug, and battle debug menus from RHH's pokeemerald-expansion.
 - You can pull each menu individually or all 3 at once with the `debug_suite` branch.
 
+***
+
 ## Nico
 GitHub Repo: https://github.com/NicoSwag/pokeemerald-expansion
 
@@ -808,7 +797,10 @@ Here is what's included:
 - ability pop-up only comes up once per turn - either due to self inflicted weather change or due to regular forecast handling (like in the video the overworld weather is set to RAIN at the start of the fight
 - updated stats and movesets for Castform to suit his new concept.
 
+***
+
 ## redsquidz
+GitHub repo: https://github.com/redsquidz/pokeemerald
 
 ### Craft Menu
 
@@ -818,7 +810,10 @@ Choose up to four items and craft them together à la Minecraft. Discover recipe
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/fd2c8518-6855-4f2a-9c4d-b1ce529b9de0" width="250"/>
 <img src="https://github.com/redsquidz/pokeemerald/assets/117706036/8e813c4b-b175-4407-8cdf-abcabb56e68d" width="250"/>
 
+***
+
 ## Graion Dilach
+GitHub repo: https://github.com/GraionDilach/spinarakgreen
 
 ### [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) 
 
@@ -828,7 +823,10 @@ A branch based on pokeeemerald-expansion 1.8.2 and ghoulslash's expanded-overwor
 
 ![apricot_tree](https://github.com/GraionDilach/spinarakgreen/assets/1136302/0f0c3f8c-1130-42f2-9f3c-8a31d6bcf98a)
 
+***
+
 ## AlexOn1ine
+GitHub repo: https://github.com/AlexOn1ine/pokeemerald-expansion-1
 
 ### [Rogue Battle Speed Up](https://github.com/AlexOn1ine/pokeemerald-expansion-1/tree/Rogue_BattleSpeedUp)
 
@@ -836,7 +834,10 @@ Battle speed up, ported by Alex from Pokemon Emerald Rogue by Pokabbie.
 
 ![battlespeed](https://github.com/user-attachments/assets/fa8512c0-1434-46a6-bef7-e761709ea0c2)
 
+***
+
 ## Kaixer
+GitHub repo: https://github.com/dynasticemerald/pokeemerald-expansion
 
 ### [Custom InGame Codes](https://github.com/dynasticemerald/pokeemerald-expansion/tree/EXPANSION_CODES_BRANCH)
 
@@ -846,7 +847,10 @@ By default the codes feature (UTILITY_CODES) is turned to FALSE, just turn it (U
 This is my first branch for this Wiki so hope you'll enjoy it!
 This branch this also based on v1.8.5 for expansion, but will be updates once the next version comes out.
 
+***
+
 ## Kasen
+GitHub repo: https://github.com/Kasenn/pokeemerald-expansion-kasen
 
 ### [Set preferred follower](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/toggle_follower_from_party_menu)
 _Previously known as "Toggle follower from party menu"_
@@ -903,7 +907,11 @@ The move/item prices are handled by a new member `bpCost` in both item and move 
 
 Note: The branch already includes default prices for some items/moves from vanilla games. You can always set your own prices if you want but in case you want to pick the default prices from specific generation, edit `I_PRICE_BP` in `include/config/item.h` or `B_MOVE_TUTOR_COSTS` in`include/config/battle.h`. There's also a `I_MOVE_TUTOR_INFO_BOX` in `include/config/item.h` for those who want to remove the move tutor info box.
 
+***
+
 ## HashtagMarky
+GitHub repo: https://github.com/HashtagMarky/pokeemerald
+
 ### [Ikiagi OW Encounter Tools](https://github.com/HashtagMarky/pokeemerald/tree/ikigai/ow-encounters)
 Checkout the README of [this branch](https://github.com/HashtagMarky/pokeemerald/tree/ikigai/ow-encounters) to find commits with various tools such as the `GetOverworldMonSpecies` function and the `startoverworldencounter` and `setobjectaswildencounter` macros, designed to help develop you own overworld encounter system.
 
@@ -927,13 +935,14 @@ PetalburgCity_EventScript_OverworldMon::
     release
     end
 ```
+***
 
-## Dynamic Palettes
+## Yoshord
+GitHub repo: https://github.com/rayrobdod/pokeemerald
 
-From the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki/Feature-Branches#dynamic-ow-pals), "Adds a system to load and unload overworld palettes based on what is on screen, instead of keeping all overworld palettes loaded at once. This enables you to be much more flexible about overworld palettes.
+### [Technique Manual](https://github.com/rayrobdod/pokeemerald/tree/technique_manual)
 
-Credits: Slawter666, Xhyzi, ShantyTown, ExpoSeed, UltimaSoul, ShinyDragonHunter"
+The idea with this is to replace TMs with a system in which you complete research tasks to master moves, and upon mastery you can teach that move to your Pokémon.
 
-There's been a lot of iteration on the publicly available dynamic palette system over the years. Here I'm going to link what I understand to be the [original](https://github.com/ExpoSeed/pokeemerald/tree/dynamic-ow-pals) by Exposeed, as they deserve credit, though it's quite outdated and I don't recommend its use. Instead I'd recommend using AsparagusEduardo's [updated Dynamic Palettes](https://github.com/AsparagusEduardo/pokeemerald/tree/RHH/concept/DynamicOWPals), which is much more up to date. If you're having a hard time merging, here's [my commit](https://github.com/Pawkkie/pokeemerald-expansion/commit/e575037f7ff6cdc554f1ea35e43b5b995edeadce) of merging it into my own project.
+https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
 
-Also, if you're using ShinyDragonHunter's update of Sierra's day / night system, you'll need to make some adjustments for compatibility. See [the Day/Night section](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierras-daynight) for details.
