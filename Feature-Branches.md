@@ -938,6 +938,9 @@ PetalburgCity_EventScript_OverworldMon::
 ```
 
 ### [Upgradable Fishing Rod](https://github.com/HashtagMarky/pokeemerald/commit/d98aa33b603d26ecf536d75e2d301771198f666c#diff-33c01c69d6b93466595612be59c38fa1d6ba7143360c1d843f712f0e3707ed29R114)
+[The diff can be found here.](https://github.com/HashtagMarky/pokeemerald/commit/d98aa33b603d26ecf536d75e2d301771198f666c#diff-33c01c69d6b93466595612be59c38fa1d6ba7143360c1d843f712f0e3707ed29R114)
+![variable_rod](https://github.com/user-attachments/assets/e84e24b5-2406-464c-a0bb-81c00c44f5cb)
+
 
 Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a registered item.
 
