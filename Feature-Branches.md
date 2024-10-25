@@ -90,7 +90,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
-* [Variable/Upgradable Fishing Rod](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#variable/upgradable-fishing-rod)
+  * [Upgradable Fishing Rod](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#upgradable-fishing-rod)
 
 - [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
   * [Technique Manual](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
@@ -937,7 +937,7 @@ PetalburgCity_EventScript_OverworldMon::
     end
 ```
 
-### [Variable/Upgradable Fishing Rod](https://github.com/HashtagMarky/pokeemerald/commit/d98aa33b603d26ecf536d75e2d301771198f666c#diff-33c01c69d6b93466595612be59c38fa1d6ba7143360c1d843f712f0e3707ed29R114)
+### [Upgradable Fishing Rod](https://github.com/HashtagMarky/pokeemerald/commit/d98aa33b603d26ecf536d75e2d301771198f666c#diff-33c01c69d6b93466595612be59c38fa1d6ba7143360c1d843f712f0e3707ed29R114)
 
 Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a registered item.
 
