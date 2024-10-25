@@ -935,6 +935,12 @@ PetalburgCity_EventScript_OverworldMon::
     release
     end
 ```
+
+### [Variable/Upgradable Fishing Rod](https://github.com/HashtagMarky/pokeemerald/commit/d98aa33b603d26ecf536d75e2d301771198f666c#diff-33c01c69d6b93466595612be59c38fa1d6ba7143360c1d843f712f0e3707ed29R114)
+
+Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a key item.
+
+This currently looks for `ITEM_VARIABLE_ROD` as an item, but if you wish to use this with an existing fishing rod, change this to the item id of the existing fishing rod you want to use and remember to give it the field use function `ItemUseOutOfBattle_VariableRod`.
 ***
 
 ## Yoshord
