@@ -942,7 +942,7 @@ PetalburgCity_EventScript_OverworldMon::
 ![variable_rod](https://github.com/user-attachments/assets/e84e24b5-2406-464c-a0bb-81c00c44f5cb)
 
 
-Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a registered item.
+Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. I'd recommend repurposing `FLAG_RECEIVED_OLD_ROD`, `FLAG_RECEIVED_GOOD_ROD` and `FLAG_RECEIVED_SUPER_ROD` for these. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a registered item.
 
 This currently looks for `ITEM_VARIABLE_ROD` as an item, but if you wish to use this with an existing fishing rod, change this to the item id of the existing fishing rod key item that you want to use and remember to give it the field use function `ItemUseOutOfBattle_VariableRod`.
 ***
