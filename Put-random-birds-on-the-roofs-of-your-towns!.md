@@ -153,7 +153,7 @@ void SetRoofBirds(void)
     }
 }
 ```
-This function identifies object events on the current map by searching for the `trainerType`: `TRAINER_TYPE_BIRD`. It then makes a number of those object events visible according to the behaviour defined in `randomBirdArray`, where the array key is the number of bird spots and the numbers are the amount of birds to make visible (chooses one of the numbers at random).
+This function identifies object events on the current map by searching for the `trainerType`: `TRAINER_TYPE_BIRD`. It then makes a number of those object events visible according to the behaviour defined in `randomBirdArray`, where the array key is the number of bird spots on the map and the numbers are the amount of birds to make visible (chooses one of the numbers at random).
 
 To make the function run, you have two options:
 - Turn it into a special by adding `def_special SetRoofBirds` to your `data/specials.inc` file and calling it within the map script as part of `MAP_SCRIPT_ON_LOAD` (similar to the poryscript above).
