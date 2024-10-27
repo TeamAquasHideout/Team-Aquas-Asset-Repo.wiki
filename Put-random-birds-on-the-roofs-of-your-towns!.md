@@ -34,9 +34,9 @@ Since they're drawn on the middle layer and not on the top layer, the birds will
 
 To add the behaviour for the birds you have two options:
 
-- [In your town's scripts file](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Put-random-birds-on-the-roofs-of-your-towns%21/_edit#in-your-towns-scripts-file) - This method allows you to configure the behaviour more precicely per map, creating different behaviours in different areas.
+- [In your town's scripts file](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Put-random-birds-on-the-roofs-of-your-towns!#in-your-towns-scripts-file) - This method allows you to configure the behaviour more precicely per map, creating different behaviours in different areas.
 
-- [In your src folder (C)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Put-random-birds-on-the-roofs-of-your-towns%21/_edit#in-your-src-folder-c) - This method allows you to configure the same behaviour and trigger it more easily from a special/directly from C in `RunOnLoadMapScript`.
+- [In your src folder (C)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Put-random-birds-on-the-roofs-of-your-towns!#in-your-src-folder-c) - This method allows you to configure the same behaviour and trigger it more easily from a special/directly from C in `RunOnLoadMapScript`.
 
 ### In your town's scripts file
 
