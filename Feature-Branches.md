@@ -52,7 +52,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [New Shop Menu UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
   * [Field Mugshot System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#field-mugshot-system)
 
-- [**Voluptua**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Voluptua)
+- [**Vol**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Vol)
   * [Custom Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
   * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
@@ -642,10 +642,10 @@ In-game result:
 
 ***
 
-## Voluptua
-GitHub Repo: https://github.com/Voluptua/pokeemerald
+## Vol
+GitHub Repo: https://github.com/vol8/pokeemerald
 
-### [Custom Start Menu](https://github.com/Voluptua/pokeemerald/tree/start_menu_1)
+### [Custom Start Menu](https://github.com/vol8/pokeemerald/tree/start_menu_1)
 _Written for base pokeemerald_
 
 Adds a custom start menu to the game. 
@@ -655,7 +655,7 @@ It is compatible with DNS and Dynamic OW Palettes, but is missing a branch for e
 ![debug](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/d376c96a-2d67-49fd-b025-244409c7f7af)
 
 
-### [Town Map port](https://github.com/Voluptua/pokeemerald/tree/expansion-town-map)
+### [Town Map port](https://github.com/vol8/pokeemerald/tree/expansion-town-map)
 _Written for base pokeemerald_
 
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
