@@ -47,6 +47,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
   * [Poryscript Playground](https://www.huderlem.com/poryscript-playground/)
 * [PoryMoves](https://github.com/AsparagusEduardo/PoryMoves)
 * [Porytiles](https://github.com/grunt-lucas/porytiles)
+  * [Porytiles Automation with Aseprite and Shell Script](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Porytiles-automation-with-Aseprite-CLI-and-Shell-script)
 * [Porydelete](https://github.com/Voluptua/porydelete)
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
 * [PorySuite](https://github.com/jschoeny/PorySuite)
