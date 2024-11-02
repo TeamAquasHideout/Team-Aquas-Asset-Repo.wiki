@@ -94,6 +94,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
   * [Technique Manual](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
+
+- [**Kyphii**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kyphii)
+  * [Dynamic Palettes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-palettes)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -954,5 +958,19 @@ GitHub repo: https://github.com/rayrobdod/pokeemerald
 
 The idea with this is to replace TMs with a system in which you complete research tasks to master moves, and upon mastery you can teach that move to your Pokémon.
 
-https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
+## Kyphii
+GitHub repo: https://github.com/kyphii/pokeemerald
+
+### [Dynamic Palettes](https://github.com/kyphii/pokeemerald/tree/feature/dynpal)
+
+![kyphii-dynpals](https://github.com/user-attachments/assets/ba7dbad1-ce80-4d70-9ec5-57dd1ac29516)
+
+This modification adds a framework for assembling palettes from a collection of predefined parts, allowing for features such as custom player character colors. This branch includes:
+
+- Dynamic palette framework code
+- Sample palette part files and definitions
+- Modifications to override base game player palettes with dynamic palettes (overworld, battle back and front, trainer card)
+- Several options for a menu interface for custom player colors. A menu in the intro sequence is added. There are also options for individual part menus, both directly through code and callable via script special.
+- This modification is not a plug-and-play feature - it will be necessary to make some code changes to use it effectively, as the implementation will be specific to your particular sprite and palette setup.
+- See the README.MD in the branch for more info.
 
