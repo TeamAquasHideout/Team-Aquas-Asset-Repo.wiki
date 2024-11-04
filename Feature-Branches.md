@@ -960,6 +960,8 @@ GitHub repo: https://github.com/rayrobdod/pokeemerald
 ### [Technique Manual](https://github.com/rayrobdod/pokeemerald/tree/technique_manual)
 
 The idea with this is to replace TMs with a system in which you complete research tasks to master moves, and upon mastery you can teach that move to your Pokémon.
+https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
+***
 
 ## Kyphii
 GitHub repo: https://github.com/kyphii/pokeemerald
@@ -976,6 +978,7 @@ This modification adds a framework for assembling palettes from a collection of 
 - Several options for a menu interface for custom player colors. A menu in the intro sequence is added. There are also options for individual part menus, both directly through code and callable via script special.
 - This modification is not a plug-and-play feature - it will be necessary to make some code changes to use it effectively, as the implementation will be specific to your particular sprite and palette setup.
 - See the README.MD in the branch for more info.
+***
 
 ## Rioluwott
 GitHub repo: https://github.com/BelialClover/pokeemerald
