@@ -98,6 +98,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Kyphii**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kyphii)
   * [Dynamic Palettes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-palettes)
 
+- [**Rioluwott**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rioluwott)
+  * [Seasons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#seasons)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -974,3 +977,13 @@ This modification adds a framework for assembling palettes from a collection of 
 - This modification is not a plug-and-play feature - it will be necessary to make some code changes to use it effectively, as the implementation will be specific to your particular sprite and palette setup.
 - See the README.MD in the branch for more info.
 
+## Rioluwott
+GitHub repo: https://github.com/BelialClover/pokeemerald
+
+### [Seasons](https://github.com/BelialClover/pokeemerald/tree/seasons)
+
+Adds the GenV seasons feature to pokeemerald.
+
+![summer](https://github.com/user-attachments/assets/65902525-c6fe-4c32-92c8-b7694b26bd5a)
+![fall](https://github.com/user-attachments/assets/cc936313-43bc-497b-887b-5cbe1551839d)
+![winter](https://github.com/user-attachments/assets/32757f44-ecbb-41c1-9d10-dff4103617c3)
