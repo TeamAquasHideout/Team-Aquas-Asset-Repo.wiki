@@ -999,7 +999,7 @@ GitHub repo: https://github.com/RubyRaven6/pokeemerald-expansion
 
 ### [In-Game Time Suite](https://github.com/RubyRaven6/pokeemerald-expansion/tree/fake-rtc-suite)
 
-Allows for complete in-game time manipulation through macros, as well as simulating a fully customizable in-game year.
+Allows for complete in-game time manipulation through macros, as well as simulating a fully customizable in-game year. Read the repo's [Readme](https://github.com/RubyRaven6/pokeemerald-expansion/blob/fake-rtc-suite/README.md) for more details.
 
 Adding time<br>
 ![add1all](https://github.com/user-attachments/assets/43a1c85d-e2c6-4842-8aa1-aa32be0bef06)
