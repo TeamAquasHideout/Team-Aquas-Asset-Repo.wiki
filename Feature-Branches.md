@@ -1001,3 +1001,19 @@ GitHub repo: https://github.com/RubyRaven6/pokeemerald-expansion
 
 Allows for complete in-game time manipulation through macros, as well as simulating a fully customizable in-game year.
 
+Adding time
+![add1all](https://github.com/user-attachments/assets/43a1c85d-e2c6-4842-8aa1-aa32be0bef06)
+![addday](https://github.com/user-attachments/assets/3546982a-e4b2-4b76-b9b3-7d792d340793)
+![addhour](https://github.com/user-attachments/assets/e6fa7977-5728-4243-ab3f-2591e3f3fa15)
+![addminute](https://github.com/user-attachments/assets/231efae8-7910-4b38-8d2f-a29208c9a4ef)
+![addmonth](https://github.com/user-attachments/assets/025ee87b-2887-435c-884c-89273ea70d84)
+![addyear](https://github.com/user-attachments/assets/5df614bd-8344-4d27-8cfa-58d87307f9b9)
+
+Setting time
+![settime](https://github.com/user-attachments/assets/fbce28b5-6711-46db-bebe-a966746acea2)
+![setyear](https://github.com/user-attachments/assets/8289eb83-946f-4c9e-a5de-eec10844474a)
+![setmonth](https://github.com/user-attachments/assets/372b5532-5046-4b56-b23a-8b3fddc9d8fc)
+![setday](https://github.com/user-attachments/assets/cac13646-cf8b-470b-b33c-def84f61f72f)
+![sethour](https://github.com/user-attachments/assets/0720e316-cb6d-4c98-b986-5a6b23f1d17e)
+![setminute](https://github.com/user-attachments/assets/0a34656a-4086-4be1-b583-46aac6d60fa3)
+
