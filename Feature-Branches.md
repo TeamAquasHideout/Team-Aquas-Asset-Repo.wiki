@@ -101,6 +101,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Rioluwott**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rioluwott)
   * [Seasons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#seasons)
 
+- [**RubyRaven6**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rubyraven6)
+  * [In-Game Time Suite](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#in-game-time-suite)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -990,3 +993,11 @@ Adds the GenV seasons feature to pokeemerald.
 ![summer](https://github.com/user-attachments/assets/65902525-c6fe-4c32-92c8-b7694b26bd5a)
 ![fall](https://github.com/user-attachments/assets/cc936313-43bc-497b-887b-5cbe1551839d)
 ![winter](https://github.com/user-attachments/assets/32757f44-ecbb-41c1-9d10-dff4103617c3)
+
+## RubyRaven6
+GitHub repo: https://github.com/RubyRaven6/pokeemerald-expansion
+
+### [In-Game Time Suite](https://github.com/RubyRaven6/pokeemerald-expansion/tree/fake-rtc-suite)
+
+Allows for complete in-game time manipulation through macros, as well as simulating a fully customizable in-game year.
+
