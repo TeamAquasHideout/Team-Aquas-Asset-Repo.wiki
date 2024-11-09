@@ -43,6 +43,9 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Time based Nurse Joy greetings](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Time-based-Nurse-Joy-greetings)
 * [Fast healing Nurse Joy](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Fast-healing-Nurse-Joy)
 
+### Audio
+* [Battle BGM changes upon last switch in](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Battle-BGM-changes-upon-last-switch-in)
+
 ### Miscellaneous
 * [Adding "POKé" as a Stylized Text Option](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-%22POK%C3%A9%22-as-a-Stylized-Text-Option)
 * [Make a Release Build for Your Hack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Make-a-Release-Build-for-Your-Hack)
