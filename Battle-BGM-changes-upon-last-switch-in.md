@@ -9,7 +9,7 @@ These edits reuse the call for the TRAINER_SLIDE_LAST_SWITCHIN message to also d
 
 # Implementing the function
 
-The project uses the `src/battle_gfx_sfx_util.c` file to handle BGM and SEs for the battles, so I thought it'd be appropriate to put this function here. Replace `MUS_LAST_POKEMON` accordingly. 
+The project uses the `src/battle_controllers.c` file to handle BGM and SEs for the battles, so I thought it'd be appropriate to put this function here. Replace `MUS_LAST_POKEMON` accordingly. 
 
 ```diff
 + void TryLastMonBGM(void)
