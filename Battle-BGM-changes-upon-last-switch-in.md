@@ -9,7 +9,7 @@ These edits reuse the call for the TRAINER_SLIDE_LAST_SWITCHIN message to also d
 
 # Implementing the function
 
-The project uses the `src/battle_controllers.c` file to handle BGM and SEs for the battles, so I thought it'd be appropriate to put this function here. Replace `MUS_LAST_POKEMON` accordingly. 
+The project uses the `src/battle_gfx_sfx_util.c` file to handle BGM and SEs for the battles, so I thought it'd be appropriate to put this function here. Replace `MUS_LAST_POKEMON` accordingly. 
 
 ```diff
 + void TryLastMonBGM(void)
@@ -20,7 +20,7 @@ The project uses the `src/battle_controllers.c` file to handle BGM and SEs for t
 + }
 ```
 
-Also include the prototype of this function in the header file `include/battle_controllers.h`
+Also include the prototype of this function in the header file `include/battle_gfx_sfx_util.h`
 
 ```diff
 + void TryLastMonBGM(void)
@@ -40,7 +40,7 @@ In `src/battle_controllers.c`, edit in:
 and insert its prototype in `include/battle_controllers.h`
 
 ```diff
-+ void TryLastMonBGM(void);
++ void SetLastPokemonMusic (void);
 ```
 
 Finally, go to `src/battle_script_commands.c` and add this in:
