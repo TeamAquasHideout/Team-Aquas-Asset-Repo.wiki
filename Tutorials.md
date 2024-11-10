@@ -11,6 +11,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [UI and Menu Resources](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/UI-and-menu-resources)
 * [Generating Title Screen Text Graphic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Generating-Title-Screen-Text-Graphic)
 * [Support 2x2 Cities on the Region Map](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Support-2x2-Cities-on-the-Region-Map)
+* [How to add a new region map](https://github.com/pret/pokeemerald/wiki/How-to-add-a-new-region-map) (note from Kasen, there's some inconsistency here where it seems to only work about 8/10 times for some reason)
 * [How to Change the Title Screen for pokeemerald (and expansion)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-to-Change-the-Title-Screen-for-pokeemerald-(and-expansion))
 
 ### Item
