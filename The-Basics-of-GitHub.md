@@ -343,3 +343,27 @@ You can turn it off by:
 ![image](https://github.com/user-attachments/assets/3d927aff-cd52-4200-bd43-25298ea725cc)
 
 You cannot merge 2 git branches that do not have a shared history. If you're merging 2 branches that *should* have a shared history (e.g. merging a pokeemerald-based branch into your pokeemerald project), it's likely you've downloaded the repo as a zip file or some other method that does not copy the full history. If this is the case, and you would like to be able to pull branches, you'll need to re-clone the project using `git clone` and copy all of your existing changes over.
+
+## Can't Fork / No Available Destinations to Fork
+
+![image](https://github.com/user-attachments/assets/cdaf3870-dfe5-4a1f-86d4-ee996307fd1b)
+
+You can only have one fork per "fork network" of related GitHub repositories. For example, since pokeemerald-expansion is (indirectly) forked from pokeemerald, you cannot have a fork of both. If you would like to have a copy of two repos in the same network on GitHub, you'll just need to clone and push the second repo to a blank GitHub repo. **The only difference between a fork and a cloned repo pushed to GitHub is that you can only create pull requests from forks**. Pull requests are for contributing to other projects so this may make no difference at all for you.
+
+To clone and push to a blank GitHub repo, start by creating a new blank repo on the GitHub site, which you can do from the home page:
+
+Make the Repo            |  Get the URL
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/dd0f9ad0-8e27-48a9-a1b0-4fca30983975)  |  ![image](https://github.com/user-attachments/assets/0e001e90-1d07-4664-8a2e-1685fb64ddd8)
+
+Make sure to grab the URL it gives you for the new repo. I will refer to this below as `<blank repo URL>`, and I will use pokeemerald as an example. Then you would just need to run the following commands:
+
+```bash
+git clone https://github.com/pret/pokeemerald.git
+cd pokeemerald
+git remote rename origin upstream
+git remote add origin <blank repo URL>
+git push -u origin
+```
+
+Once it's done pushing, your clone should be all set up on GitHub.
