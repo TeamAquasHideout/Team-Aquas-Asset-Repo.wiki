@@ -91,6 +91,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
   * [Upgradable Fishing Rod](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#upgradable-fishing-rod)
+  * Generic Pokémon Cries
 
 - [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
   * [Technique Manual](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
@@ -955,6 +956,12 @@ PetalburgCity_EventScript_OverworldMon::
 Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. I'd recommend repurposing `FLAG_RECEIVED_OLD_ROD`, `FLAG_RECEIVED_GOOD_ROD` and `FLAG_RECEIVED_SUPER_ROD` for these. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a registered item.
 
 This currently looks for `ITEM_VARIABLE_ROD` as an item, but if you wish to use this with an existing fishing rod, change this to the item id of the existing fishing rod key item that you want to use and remember to give it the field use function `ItemUseOutOfBattle_VariableRod`.
+
+### [Generic Pokémon Cries](https://github.com/HashtagMarky/pokeemerald/commit/5787e9a17223040f7b7c8f3dc39a3863ffb42854)
+
+[Here is the diff](https://github.com/HashtagMarky/pokeemerald/commit/5787e9a17223040f7b7c8f3dc39a3863ffb42854).
+
+Allows for generic cries to be used for all Pokémon when removing cries in `pokeemerald-expansion`. Out of the box it used the [Machop](https://youtu.be/k5b0TLW9ZSw?si=VRr0yJuOdMJxflKh), [Machoke](https://youtu.be/Wu4OdaAfH7k?si=lnF552UK-kcKN8AI), [Machamp](https://youtu.be/_kvnBwbHUe0?si=hbRdORLfpXvgPhz2) and [Tyranitar](https://youtu.be/_hHTk2vAdbw?si=tfZpMIIe-xjwyzgU) cries based on a species base stat total. It also includes a few modifications to allow for Porygon to keep it's cry in the RHH intro as well. If you would like to change the cries, this can be done by finding `Cry_Generic_Small`, `Cry_Generic_Medium`, `Cry_Generic_Large`, `Cry_Generic_Largest` and `Cry_RHH_Intro` in `direct_sound_data.inc`.
 ***
 
 ## Yoshord
