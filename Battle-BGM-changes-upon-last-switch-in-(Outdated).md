@@ -1,3 +1,11 @@
+# Amend 
+
+There is an easier version to do what's explained below!
+
+Kasen pointed out that you can change the music by doing {PLAY_BGM MUS_NAME_OF_SONG} in the actual string of the last switch in slide in message.
+
+---
+
 _Made using pokeemerald_expansion 1.9.2_
 
 https://github.com/user-attachments/assets/dcad0b5a-ae1d-44fa-9332-8334112d9b64
