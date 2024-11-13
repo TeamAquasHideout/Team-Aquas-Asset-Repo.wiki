@@ -957,11 +957,11 @@ Adds functionality to allow for an upgradable fishing rod through the flags `OW_
 
 This currently looks for `ITEM_VARIABLE_ROD` as an item, but if you wish to use this with an existing fishing rod, change this to the item id of the existing fishing rod key item that you want to use and remember to give it the field use function `ItemUseOutOfBattle_VariableRod`.
 
-### [Generic Pokémon Cries](https://github.com/HashtagMarky/pokeemerald/commit/5787e9a17223040f7b7c8f3dc39a3863ffb42854)
+### [Generic Pokémon Cries](https://github.com/HashtagMarky/pokeemerald/commit/9707bda305f978e59da58aef9e8f9aa14c619696)
 
-[Here is the diff.](https://github.com/HashtagMarky/pokeemerald/commit/5787e9a17223040f7b7c8f3dc39a3863ffb42854)
+[Here is the diff.](https://github.com/HashtagMarky/pokeemerald/commit/9707bda305f978e59da58aef9e8f9aa14c619696)
 
-Allows for generic cries to be used for all Pokémon when removing cries in `pokeemerald-expansion`. Out of the box it used the [Machop](https://youtu.be/k5b0TLW9ZSw?si=VRr0yJuOdMJxflKh), [Machoke](https://youtu.be/Wu4OdaAfH7k?si=lnF552UK-kcKN8AI), [Machamp](https://youtu.be/_kvnBwbHUe0?si=hbRdORLfpXvgPhz2) and [Tyranitar](https://youtu.be/_hHTk2vAdbw?si=tfZpMIIe-xjwyzgU) cries based on a species base stat total. It also includes a few modifications to allow for Porygon to keep it's cry in the RHH intro as well. If you would like to change the cries, this can be done by finding `Cry_Generic_Small`, `Cry_Generic_Medium`, `Cry_Generic_Large`, `Cry_Generic_Largest` and `Cry_RHH_Intro` in `direct_sound_data.inc`.
+Allows for generic cries to be used for all Pokémon when removing cries in `pokeemerald-expansion`. Out of the box it uses the [Caterpie](https://youtu.be/svIIecUEuqM?si=2AC6csYO6Jj0PT0J), [Machop](https://youtu.be/k5b0TLW9ZSw?si=VRr0yJuOdMJxflKh), [Machoke](https://youtu.be/Wu4OdaAfH7k?si=lnF552UK-kcKN8AI), [Machamp](https://youtu.be/_kvnBwbHUe0?si=hbRdORLfpXvgPhz2) and [Tyranitar](https://youtu.be/_hHTk2vAdbw?si=tfZpMIIe-xjwyzgU) cries based on a species base stat total. It also includes a few modifications to allow for [Porygon](https://youtu.be/mUdmzcAwb6U?si=ayWHDOtROiOFywjl) to keep it's cry in the RHH intro as well. If you would like to change the any of these cries, this can be done by finding `Cry_Generic_Small`, `Cry_Generic_Medium`, `Cry_Generic_Large`, `Cry_Generic_Largest` and `Cry_RHH_Intro` in `direct_sound_data.inc`.
 ***
 
 ## Yoshord
