@@ -62,7 +62,9 @@ Note: You do not have to escape spaces here, as you can see in `dir_raw_tilesets
 
 # Using the script
 
-Using the script should be fairly straightforward. Let's say I would like to compile a new secondary tileset. I open Aseprite, create three layers called `bottom`, `middle`, and `top`, and edit in the desired metatiles. Then, I save it to its own folder in `dir_raw_tilesets`, all according to the [tutorial by Gruntlucas](https://github.com/grunt-lucas/porytiles/wiki/Compiling-A-Secondary-Tileset) so far, except the layer naming part. 
+Using the script should be fairly straightforward. Let's say I would like to compile a new secondary tileset. I open Aseprite, create three layers called `bottom`, `middle`, and `top`, and edit in the desired metatiles. Then, I save it to its own folder in `dir_raw_tilesets`, all according to the [tutorial by Gruntlucas](https://github.com/grunt-lucas/porytiles/wiki/Compiling-A-Secondary-Tileset) so far, except the layer naming part.
+
+Ensure that your .aseprite file is named "tilesetase.aseprite". This naming convention is chosen rather arbitrarily - it's just to emphasize that it's the raw tileset in an aseprite format, but this can be altered at will.  
 
 Then, I open WSL, run the script by going to the folder where it's located and inputting the command:
 
