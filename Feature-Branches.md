@@ -1035,3 +1035,13 @@ Setting time<br>
 ### [mega-cries-removal](https://github.com/magical-ice-winged-otter/pokeemerald-expansion/tree/reduce-mega-cries)
 - Saves space by removing mega cries, and instead of using mega cries for mega evolutions, change the cry mode to `CRY_MODE_HIGH_PITCH` like previously discussed in [this ancient thread](https://discord.com/channels/419213663107416084/1113170680310141050/1113170680310141050)
 - Tested on version 1.8.6, with savings of 1.76% (71.79 --> 70.03). Should merge fine to the latest 1.9+ version (tested with 1.9.4).
+If you don't want to use `CRY_MODE_HIGH_PITCH`, you can edit this part of `sounds.c`:
+```c
+    // If we're not using extra mega cries, we need to modify the cry mode for mega evolutions.
+    #if !P_USE_EXTRA_MEGA_CRY
+    if (gSpeciesInfo[species].isMegaEvolution)
+    {
+        mode = CRY_MODE_HIGH_PITCH;
+    }
+    #endif //P_USE_EXTRA_MEGA_CRY
+```
