@@ -105,6 +105,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**RubyRaven6**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rubyraven6)
   * [In-Game Time Suite](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#in-game-time-suite)
 
+- [**lordraindance**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#lordraindance)
+  * [Mega Cries Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mega-cries-removal)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -1026,3 +1029,9 @@ Setting time<br>
 ![sethour](https://github.com/user-attachments/assets/0720e316-cb6d-4c98-b986-5a6b23f1d17e)
 ![setminute](https://github.com/user-attachments/assets/0a34656a-4086-4be1-b583-46aac6d60fa3)
 
+
+## lordraindance
+
+### [mega-cries-removal](https://github.com/magical-ice-winged-otter/pokeemerald-expansion/tree/reduce-mega-cries)
+- Saves space by removing mega cries, and instead of using mega cries for mega evolutions, change the cry mode to `CRY_MODE_HIGH_PITCH` like previously discussed in [this ancient thread](https://discord.com/channels/419213663107416084/1113170680310141050/1113170680310141050)
+- Tested on version 1.8.6, with savings of 1.76% (71.79 --> 70.03). Should merge fine to the latest 1.9+ version (tested with 1.9.4).
