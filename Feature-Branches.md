@@ -107,6 +107,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**lordraindance**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#lordraindance)
   * [Mega Cries Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mega-cries-removal)
+  * [Bard Phonemes Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bard-phonemes-removal)
 
 # Other branches to check!
 
@@ -1045,3 +1046,7 @@ If you don't want to use `CRY_MODE_HIGH_PITCH`, you can edit this part of `sound
     }
     #endif //P_USE_EXTRA_MEGA_CRY
 ```
+
+### [bard-phonemes-removal](https://github.com/magical-ice-winged-otter/pokeemerald-expansion/tree/remove-bard-audio)
+- Saves space by replacing every bard phoneme with the smallest `.aif` file in `sound/direct_sound_samples/phonemes`. You can actually save more space by using a 0KB file, but I don't know how to edit .aif files.
+- Savings of 0.26% space.
