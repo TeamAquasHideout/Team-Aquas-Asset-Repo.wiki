@@ -8,7 +8,7 @@ With a few code changes, you can eliminate that giant gap to look like this:
 
 ![dex_skipped_gap_example](https://github.com/user-attachments/assets/1bf94cee-7bb1-452f-8709-0def1f46e8bf)
 
-[Click here](https://github.com/jschoeny/pokeemerald-expansion/compare/572ea14...0acaa42) if you just want to see a diff of the changes.
+[Click here](https://github.com/jschoeny/pokeemerald-expansion/compare/572ea14...0acaa42) if you just want to see a diff of the changes. Or you can download the [patch file here](https://github.com/user-attachments/files/17842434/dex_skip_gaps.patch).
 
 - [Vanilla Pokédex](#vanilla-pokédex)
 - [HGSS Pokédex (Expansion)](#hgss-pokédex)
