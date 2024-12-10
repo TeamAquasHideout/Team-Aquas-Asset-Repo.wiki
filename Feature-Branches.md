@@ -107,7 +107,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Bard Phonemes Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bard-phonemes-removal)
 
 - [**iriv24**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24)
-  * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24/tx_registered_items_menu)
+  * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
 
 # Other branches to check!
 
