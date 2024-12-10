@@ -106,6 +106,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Mega Cries Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mega-cries-removal)
   * [Bard Phonemes Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bard-phonemes-removal)
 
+- [**iriv24**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24)
+  * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24/tx_registered_items_menu)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -1022,3 +1025,19 @@ If you don't want to use `CRY_MODE_HIGH_PITCH`, you can edit this part of `sound
 ### [bard-phonemes-removal](https://github.com/magical-ice-winged-otter/pokeemerald-expansion/tree/remove-bard-audio)
 - Saves space by replacing every bard phoneme with the smallest `.aif` file in `sound/direct_sound_samples/phonemes`. You can actually save more space by using a 0KB file, but I don't know how to edit .aif files.
 - Savings of 0.26% space.
+
+
+## iriv24
+GitHub Repo: https://github.com/iriv24/pokeemerald-expansion
+
+### [iriv24/tx_registered_items_menu](https://github.com/iriv24/pokeemerald-expansion/tree/iriv24/tx_registered_items_menu) 
+This branch is an updated version of TheXaman's "Register items in a list menu" feature with slightly different behavior than the original which also includes a bugfix from RavePossum.
+
+_Written for pokeemerald-expansion 1.10.X_
+
+Adds the functionality from TheXaman's original feature to allow for registering multiple key items. See his [original post with the feature here](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/page-15#post-10380770).
+The difference with my implementation in this branch is that instead of registering one item to be used with the "select" button and registering more items to be put in a list accessed by the "L" button (this is the original functionality), I changed it so that all registered items are accessed from the "select" button. With my implementation, if you only have one item registered and press "select", it automatically uses it, and if you have more than one registered and press "select", it opens the list.
+
+Please credit TheXaman for the original feature and RavePossum for his bugfix!
+
+![registeritems](https://github.com/user-attachments/assets/74629a5f-d90b-4b52-b03b-322b4ca9ce86)
