@@ -105,3 +105,5 @@ Note that these tilesets are meant to be compatible with *triple layer metatiles
 * [Underwater Ruins Secondary](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Secondary) - Various, ported by Rahtak
 
 * [Underwater Reef](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Underwater%20Reef%20Secondary) - Various, ported by Rahtak
+
+* [Small Town with Lab](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/tree/main/Tilesets/The%20Great%20Tileset%20Exchange/Full%20Tilesets/Small%20town%20with%20lab%20Secondary) - Various, ported by Rahtak
