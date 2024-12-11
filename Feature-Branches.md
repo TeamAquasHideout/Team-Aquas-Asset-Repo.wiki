@@ -107,6 +107,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Bard Phonemes Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bard-phonemes-removal)
 
 - [**iriv24**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24)
+  * [TheXaman's original "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#original_tx_registered_items_menu) (updated for expansion)
   * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
 
 # Other branches to check!
@@ -1029,6 +1030,20 @@ If you don't want to use `CRY_MODE_HIGH_PITCH`, you can edit this part of `sound
 
 ## iriv24
 GitHub Repo: https://github.com/iriv24/pokeemerald-expansion
+
+### [original_tx_registered_items_menu](https://github.com/iriv24/pokeemerald-expansion/tree/original_tx_registered_items_menu)
+This branch is a port of TheXaman's "Register items in a list menu" feature with his original implementation that has been updated for compatibility with more recent expansion versions. This also includes a bugfix from RavePossum.
+
+_Written for pokeemerald-expansion 1.10.X_
+
+Adds the functionality from TheXaman's original feature to allow for registering multiple key items. See his [original post with the feature here](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/page-15#post-10380770).
+
+Please credit TheXaman for the original feature and RavePossum for his bugfix!
+
+
+![registeritemsxaman](https://github.com/user-attachments/assets/d8132d85-a7c9-470a-9c45-763e0a488eb7)
+
+
 
 ### [iriv24/tx_registered_items_menu](https://github.com/iriv24/pokeemerald-expansion/tree/iriv24/tx_registered_items_menu) 
 This branch is an updated version of TheXaman's "Register items in a list menu" feature with slightly different behavior than the original which also includes a bugfix from RavePossum.
