@@ -110,6 +110,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [TheXaman's original "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#original_tx_registered_items_menu) (updated for expansion)
   * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
 
+- [**Bivurnum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bivurnum)
+  * [NPC Followers for expansion 1.9 & 1.10](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers) (adapted from ghoulslash's original follow-me branch)
+  * [FRLG Map Previews](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -1056,3 +1060,32 @@ The difference with my implementation in this branch is that instead of register
 Please credit TheXaman for the original feature and RavePossum for his bugfix!
 
 ![registeritems](https://github.com/user-attachments/assets/74629a5f-d90b-4b52-b03b-322b4ca9ce86)
+
+
+## Bivurnum
+Github repo: https://github.com/Bivurnum/pokeemerald
+
+### NPC Followers  
+This branch allows you to set any existing NPC to follow behind the player.  
+Some notable features of this branch:
+* It automatically hides following Pokémon while a follow-me follower is active.
+* A battle partner can be tied to the follower to automatically make all battles multi-battles while with the partner (like in DPP).
+* New configs/customization options.
+Note: This feature does slightly increase the size of the saveblock.
+
+[Click here](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9-&-1.10) to go to the in-depth usage guide and install instructions.
+
+Thank you to ghoulslash for the [original follow-me feature](https://github.com/ghoulslash/pokeemerald/tree/follow_me) that this is based on.
+Thank you to Kasen and Xiros for your invaluable assistance in bug testing.
+
+
+
+### FRLG Map Previews
+This branch ports FRLG's map preview system to pokeemerald and expansion.
+New configs and accessibility options have been added, including the ability to trigger map previews from scripts.
+
+[Click here](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews) to go to the in-depth usage guide and install instructions.
+
+Thank you to psf and Katieix for helping me refine this feature.
+
+![map_preview_example](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/map_preview_example.gif)
