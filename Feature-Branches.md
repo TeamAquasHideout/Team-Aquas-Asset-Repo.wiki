@@ -1071,6 +1071,7 @@ Some notable features of this branch:
 * It automatically hides following Pokémon while a follow-me follower is active.
 * A battle partner can be tied to the follower to automatically make all battles multi-battles while with the partner (like in DPP).
 * New configs/customization options.
+
 Note: This feature does slightly increase the size of the saveblock.
 
 [Click here](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9-&-1.10) to go to the in-depth usage guide and install instructions.
