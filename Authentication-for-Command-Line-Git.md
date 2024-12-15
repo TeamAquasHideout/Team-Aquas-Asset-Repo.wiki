@@ -34,6 +34,10 @@ First we'll need to copy the public SSH key to our clipboard to paste in later. 
 ```bash
 clip.exe < ~/.ssh/id_ed25519.pub
 ```
+If you're on macOS, the command is as follows
+```zsh
+pbcopy < ~/.ssh/id_ed25519.pub
+```
 
 Now go to [github.com](https://github.com/), log in, click your profile picture at the top right, and then select "Settings" in the list.
 
