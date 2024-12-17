@@ -25,7 +25,6 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Put random birds on the roofs of your towns!](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Put-random-birds-on-the-roofs-of-your-towns!>)
 * [Always hook a fish, and they cant get away](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Fish-are-always-hooked,-and-cant-get-away>)
 * [Easily Toggle Different Wild Encounter Tables](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Easily-Toggle-Different-Wild-Encounter-Tables)
-* [Add a Macro that Returns 1.9 Following Pokémon to their Ball for Scripts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Add-a-Macro-that-Returns-1.9-Following-Pok%C3%A9mon-to-their-Ball-for-Scripts)
 * [Wander In Grass Movement Type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Wander-in-Grass-Movement-Type)
 * [How Backup Map Data works](https://github.com/fakuzatsu/verdant/wiki/Backup-Map-Data)
 
