@@ -71,7 +71,9 @@ The commit message will look something like this:
 
 ![CommitsAhead](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b4c64bc5-3583-4811-9e96-d2b3444f7871)
 
-The main benefits of forking for our purposes are that it's very easy to update with new contributions the repository receives, and it's very easy to submit your own contributions to the upstream repository. Updating will be a very manual process otherwise, and contributing to the upstream repository will be impossible if you decide to later on.
+The main benefits of forking for our purposes are that it's very easy to update with new contributions the repository receives, and it's very easy to submit your own contributions to the upstream repository. Contributing to the upstream repository through pull requests is only possible from a fork.
+
+For instructions to create a cloned repo on GitHub that isn't a fork, see the [Can't Fork common error](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#cant-fork--no-available-destinations-to-fork).
 
 ## Getting Your Fork On Your Machine
 Now that you've got your own copy of the repository hosted on your GitHub, you'll want a copy on your machine so you can make changes to it and build your game. A very important concept that most new GitHub users struggle with is that *your local copy is just a copy, and the remote copy hosted on GitHub is the master copy*. It doesn't matter if you delete your entire file structure on your local machine, your project is still safe on GitHub. You can get your repository set up on 7 different computers, and the master copy is still safe on GitHub. Your local copy is just a means of *accessing* your repo to do things with it. The most common commands that let you interact with the remote copy of your repo will be covered in [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull), though some others are listed in [Overview of Useful Git Commands](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands).
