@@ -36,6 +36,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 * [Pokemon Emerald Text Preview](https://meejle.github.io)
 * [Random Region Generator](https://theworldofpokemon.com/randomRegionGenerator.html)
 * [Showdown Export Converter](https://ydarissep.github.io/Showdown-Export-Converter)
+* [The World of Pokemon](https://theworldofpokemon.com/)
 
 ### Patching / Making Patches
 * [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
