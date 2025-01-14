@@ -114,6 +114,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [NPC Followers for expansion 1.9 & 1.10](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers)
   * [FRLG Map Previews](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
 
+- [**hedara**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
+  * [Crafting system](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -1076,3 +1079,11 @@ New configs and accessibility options have been added, including the ability to 
 Thank you to psf and Katieix for helping me refine this feature.
 
 ![map_preview_example](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/map_preview_example.gif)
+
+## hedara
+Github repo: https://github.com/hedara90/pokeemerald-expansion
+### [Crafting System](https://github.com/hedara90/pokeemerald-expansion/tree/crafting)
+Built for pokeemerald-expansion.
+[Usage instructions](https://github.com/hedara90/pokeemerald-expansion/blob/crafting/docs/tutorials/how_to_even_craft.md)
+
+![Crafting](https://github.com/user-attachments/assets/b5e29479-8595-43c3-b6e5-55e43be06112)
