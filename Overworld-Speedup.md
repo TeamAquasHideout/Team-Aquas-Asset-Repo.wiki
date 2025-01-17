@@ -65,7 +65,7 @@ Again in `overworld.c`, in the function `CB2_Overworld` make these changed.
           SetFieldVBlankCallback();
   }
 ```
-In this case `VarGet(VAR_OVERWORLD_SPEEDUP)` is used to get the value of speedup, but it can easily be saved elsewhere.
+In this case `VarGet(VAR_OVERWORLD_SPEEDUP)` is used to get the value of speedup, but it can easily be saved elsewhere. If using this code directly, make sure to define `VAR_OVERWORLD_SPEEDUP` in `constants/vars.h`.
 
 
 And it's as easy as that! As a caveat, I did not see a massive notable difference between x8 & x16 speeds, and x32 speeds started having visible performance issues.
