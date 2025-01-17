@@ -1,6 +1,6 @@
 **Tutorial was written using `pret/pokeemerald`, but can easily be ported to `pret/pokefirered` or `RHH/pokeemerald-expansion`.**
 ***
-This creates an option for overworld speedup, which can be toggled through a scripting variable or the options menu. This animates sprites multiple times per frame in order to achieve a similar effect to emulator speedup, without music distortion and greater control.
+This creates an option for overworld speedup, which can be toggled through a scripting variable or the options menu. This animates sprites multiple times per frame in order to achieve a similar effect to emulator speedup, with greater control and without music distortion.
 
 # Defining Overworld Speeds
 Firstly, decide on the increased overworld speeds you wish to have, below I've chosen the base speed and three increased speeds, also defining their `_EXTRA_ITERATIONS`. These values are however many extra animations need to be done per frame to achieve the desired speed. In `include/constants/.h` file if your choosing, define the following constants:
