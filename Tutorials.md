@@ -27,6 +27,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Easily Toggle Different Wild Encounter Tables](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Easily-Toggle-Different-Wild-Encounter-Tables)
 * [Wander In Grass Movement Type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Wander-in-Grass-Movement-Type)
 * [How Backup Map Data works](https://github.com/fakuzatsu/verdant/wiki/Backup-Map-Data)
+* [Overworld Speedup](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Overworld-Speedup)
 
 ### Graphics
 * [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
