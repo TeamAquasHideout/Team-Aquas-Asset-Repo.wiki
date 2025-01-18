@@ -1055,7 +1055,7 @@ Please credit TheXaman for the original feature and RavePossum for his bugfix!
 Github repos:
 * https://github.com/Bivurnum/pokeemerald-expansion
 
-### [NPC Followers](https://github.com/Bivurnum/decomps-resources/wiki/follow-me-for-pokeemerald-expansion)
+### [NPC Followers](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion)
 This branch allows you to set any existing NPC to follow behind the player in pokeemerald-expansion.  
 Some notable features of this branch:
 * It automatically hides following Pokémon while a follow-me follower is active.
@@ -1064,7 +1064,7 @@ Some notable features of this branch:
 
 Note: This feature does slightly increase the size of the saveblock.
 
-[Click here](https://github.com/Bivurnum/decomps-resources/wiki/follow-me-for-pokeemerald-expansion) to go to the in-depth usage guide and install instructions.
+[Click here](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion) to go to the in-depth usage guide and install instructions.
 
 Thank you to ghoulslash for the [original follow-me feature](https://github.com/ghoulslash/pokeemerald/tree/follow_me) that this is based on.  
 Thank you to Kasen and Xiros for your invaluable assistance in bug testing.
