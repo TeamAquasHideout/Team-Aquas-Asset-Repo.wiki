@@ -1052,9 +1052,10 @@ Please credit TheXaman for the original feature and RavePossum for his bugfix!
 
 
 ## Bivurnum
-Github repo: https://github.com/Bivurnum/pokeemerald
+Github repos:
+* https://github.com/Bivurnum/pokeemerald-expansion
 
-### [NPC Followers](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9-&-1.10)
+### [NPC Followers](https://github.com/Bivurnum/decomps-resources/wiki/follow-me-for-pokeemerald-expansion)
 This branch allows you to set any existing NPC to follow behind the player in pokeemerald-expansion.  
 Some notable features of this branch:
 * It automatically hides following Pokémon while a follow-me follower is active.
@@ -1063,18 +1064,20 @@ Some notable features of this branch:
 
 Note: This feature does slightly increase the size of the saveblock.
 
-[Click here](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-expansion-1.9-&-1.10) to go to the in-depth usage guide and install instructions.
+[Click here](https://github.com/Bivurnum/decomps-resources/wiki/follow-me-for-pokeemerald-expansion) to go to the in-depth usage guide and install instructions.
 
 Thank you to ghoulslash for the [original follow-me feature](https://github.com/ghoulslash/pokeemerald/tree/follow_me) that this is based on.  
 Thank you to Kasen and Xiros for your invaluable assistance in bug testing.
 
 
 
-### [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
+### [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion)
 This branch ports FRLG's map preview system to pokeemerald and expansion.
 New configs and accessibility options have been added, including the ability to trigger map previews from scripts.
 
 [Click here](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews) to go to the in-depth usage guide and install instructions.
+
+[Click here](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview) for a guide on how to create your own custom map previews.
 
 Thank you to psf and Katieix for helping me refine this feature.
 
