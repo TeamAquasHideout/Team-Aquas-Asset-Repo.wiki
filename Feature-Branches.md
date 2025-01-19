@@ -963,6 +963,8 @@ This currently looks for `ITEM_VARIABLE_ROD` as an item, but if you wish to use 
 
 This adds functionality to allow the player to skip cutscenes that they have already seen, for example, a villains monologue before a fight that causes the player to white out.
 
+![cutscene](https://github.com/user-attachments/assets/518a61f7-4a11-4de3-b215-0f3b08bfb381)
+
 For expansion users, if you do not wish for `VAR_0x8004` to be used, you can make the following change in `event.inc`:
 ```diff
 @ Starts the given cutscene which can be skipped if seen before.
