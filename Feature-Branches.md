@@ -91,6 +91,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
   * [Upgradable Fishing Rod](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#upgradable-fishing-rod)
+  * [Basic Cutscene Skipping](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#basic-cutscene-skipping)
   * [Generic Pokémon Cries](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#generic-pokémon-cries)
 
 - [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
@@ -955,6 +956,31 @@ Checkout the README of [this branch](https://github.com/HashtagMarky/pokeemerald
 Adds functionality to allow for an upgradable fishing rod through the flags `OW_FLAG_VARIABLE_ROD_GOOD_TECHNIQUE` and `OW_FLAG_VARIABLE_ROD_SUPER_TECHNIQUE`. I'd recommend repurposing `FLAG_RECEIVED_OLD_ROD`, `FLAG_RECEIVED_GOOD_ROD` and `FLAG_RECEIVED_SUPER_ROD` for these. The variable `OW_VAR_VARIABLE_ROD_USE_TECHNIQUE` is used to remember the selected fishing technique and use it in the case of the upgradable fishing rod being used as a registered item.
 
 This currently looks for `ITEM_VARIABLE_ROD` as an item, but if you wish to use this with an existing fishing rod, change this to the item id of the existing fishing rod key item that you want to use and remember to give it the field use function `ItemUseOutOfBattle_VariableRod`.
+
+### [Basic Cutscene Skipping](https://github.com/HashtagMarky/pokeemerald/tree/dev-cutscene-skipping)
+
+[Here is the branch.](https://github.com/HashtagMarky/pokeemerald/tree/dev-cutscene-skipping)
+
+This adds functionality to allow the player to skip cutscenes that they have already seen, for example, a villains monologue before a fight that causes the player to white out.
+
+For expansion users, if you do not wish for `VAR_0x8004` to be used, you can make the following change in `event.inc`:
+```diff
+@ Starts the given cutscene which can be skipped if seen before.
+.macro startcutscene scene:req
+- setvar VAR_0x8004 \scene
+callnative StartSkippableCutscene
++ .byte \scene
+.endm
+```
+And this one in `cutscene.c`
+```diff
+- u32 cutscene = gSpecialVar_0x8004;
++ u32 cutscene = ScriptReadByte(ctx);
+```
+
+To use this you will need to create to place `startcutscene` at the beginning of your scripted cutscene and `endcutscene` at the end. You will also need to create a script that is run when a cutscene is skipped, and populate `src/data/cutscene.h` as shown in the example within it.
+
+There are two ways to track whether a cutscene has been viewed before, by using already defined flags, or by using bits saved directly in the SaveBlock. By default, you will have to use a define a flag to be used by each cutscene in `sCutsceneSkipScripts`, but if you wish to not worry about repurposing flags in this way, setting `CUTSCENE_FLAG_TRACKING` to `FALSE` in `include/cutscene.h` will track whether or not the cutscene has been viewed before by using bits in the SaveBlock. (8 bits per 8 cutscenes currently stored in SaveBlock2)
 
 ### [Generic Pokémon Cries](https://github.com/HashtagMarky/pokeemerald/commit/9707bda305f978e59da58aef9e8f9aa14c619696)
 
