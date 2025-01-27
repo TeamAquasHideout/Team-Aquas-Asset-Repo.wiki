@@ -122,10 +122,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
   * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
-  * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/No-Whiteout-After-Player-Loss)
-  * [pokevial](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/pokevial)
-  * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/QoL‐Field‐Moves)
-  * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald_temp/wiki/Unbound-Quest-Menu)
+  * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald/wiki/No-Whiteout-After-Player-Loss)
+  * [pokevial](https://github.com/PokemonSanFran/pokeemerald/wiki/pokevial)
+  * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald/wiki/QoL‐Field‐Moves)
+  * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald/wiki/Unbound-Quest-Menu)
     * There is also an additional tutorial by RubyRaven6 to make the quests dynamically change their description, location, and icon which can be found [here](https://github.com/RubyRaven6/pokeemerald-expansion/wiki/Complex-Quests-Tutorial).
 
 - [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
