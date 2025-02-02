@@ -1118,3 +1118,8 @@ Built for pokeemerald-expansion.
 [Usage instructions](https://github.com/hedara90/pokeemerald-expansion/blob/crafting/docs/tutorials/how_to_even_craft.md)
 
 ![Crafting](https://github.com/user-attachments/assets/b5e29479-8595-43c3-b6e5-55e43be06112)
+
+## Flash1Lucky
+Github repo: https://github.com/Flash1Lucky/pokeemerald-expansion
+### [Dynamic Move Descriptions] (https://github.com/Flash1Lucky/pokeemerald-expansion/tree/dynamic-move-descriptions)
+This feature branch updates the move info display to dynamically adjust power and accuracy based on abilities, held items, and other effects. It also changes the font color to show whether a move's stats have increased or decreased, making it easier for players to see real-time changes. Built for pokeemerald-expansion 1.10.2.
