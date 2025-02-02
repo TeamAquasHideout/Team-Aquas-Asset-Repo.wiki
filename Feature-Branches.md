@@ -1121,5 +1121,8 @@ Built for pokeemerald-expansion.
 
 ## Flash1Lucky
 Github repo: https://github.com/Flash1Lucky/pokeemerald-expansion
-### [Dynamic Move Descriptions] (https://github.com/Flash1Lucky/pokeemerald-expansion/tree/dynamic-move-descriptions)
+### [Dynamic Move Descriptions](https://github.com/Flash1Lucky/pokeemerald-expansion/tree/dynamic-move-descriptions)
 This feature branch updates the move info display to dynamically adjust power and accuracy based on abilities, held items, and other effects. It also changes the font color to show whether a move's stats have increased or decreased, making it easier for players to see real-time changes. Built for pokeemerald-expansion 1.10.2.
+
+![image](https://github.com/user-attachments/assets/67d2d764-6ea2-4407-842a-0292f5fb30b9)
+
