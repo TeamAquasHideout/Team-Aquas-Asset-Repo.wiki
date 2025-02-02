@@ -118,6 +118,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**hedara**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
   * [Crafting system](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
 
+- [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
+  * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
