@@ -317,6 +317,10 @@ In the wise words of RavePossum, GitHub has a rough time when you use HTTP 2.0 f
 **Fix:**
 You can force GitHub to use HTTP1.1 by running `git config --global http.version HTTP/1.1`, and then running whatever you ran previously again.
 
+This can also be the result of an unstable internet connection. You can try a couple more times, or simply try again later.
+
+If none of that works, try switching to using SSH as detailed in [Authentication for Command Line Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Authentication-for-Command-Line-Git).
+
 ## Support for password authentication removed
 
 Having issues pushing code with command line git, like below? Check out [Authentication for Command Line Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Authentication-for-Command-Line-Git).
