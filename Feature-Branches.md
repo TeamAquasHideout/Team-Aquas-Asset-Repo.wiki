@@ -81,9 +81,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**AlexOn1ne**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#alexon1ine)
   * [Rogue Battle Speed Up](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rogue-battle-speed-up)
 
-- [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kaixer)
-  * [Custom InGame Codes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ingame-Codes)
-
 - [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
   * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
@@ -862,21 +859,6 @@ GitHub repo: https://github.com/AlexOn1ine/pokeemerald-expansion-1
 Battle speed up, ported by Alex from Pokemon Emerald Rogue by Pokabbie.
 
 ![battlespeed](https://github.com/user-attachments/assets/fa8512c0-1434-46a6-bef7-e761709ea0c2)
-
-***
-
-## Kaixer
-GitHub repo: https://github.com/dynasticemerald/pokeemerald-expansion
-
-### [Custom InGame Codes](https://github.com/dynasticemerald/pokeemerald-expansion/tree/EXPANSION_CODES_BRANCH)
-
-## WARNING: This does break saves.
-If you wanna know how to use the feature in this branch, check out include/config/codes.h.
-By default the codes feature (UTILITY_CODES) is turned to FALSE, just turn it (UTILITY_CODES) to TRUE if you would like to use the feature.
-This is my first branch for this Wiki so hope you'll enjoy it!
-This branch this also based on v1.8.5 for expansion, but will be updates once the next version comes out.
-
-***
 
 ## Kasen
 GitHub repo: https://github.com/Kasenn/pokeemerald-expansion-kasen
