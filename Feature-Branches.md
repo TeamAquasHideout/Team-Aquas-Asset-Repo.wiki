@@ -118,6 +118,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
   * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
 
+- [**AsparagusEduardo**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AsparagusEduardo)
+  * [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ditto-face-support)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
@@ -1115,3 +1118,11 @@ _Written for pokeemerald-expansion 1.10.X_
 <img src="https://github.com/user-attachments/assets/e60feac7-da35-461c-9453-579058ad3545" width="300">
 <img src="https://github.com/user-attachments/assets/949e05f2-060e-4513-8e5c-25dffa5f541d" width="300">
 <img src="https://github.com/user-attachments/assets/5efab487-cada-47ef-b01f-053210f94cc8" width="300">
+
+## AsparagusEduardo
+### [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Ditto-face-support)
+
+_Written for pokeemerald-expansion 1.11.X_
+
+![mGBA_KHTUumc8Tt](https://github.com/user-attachments/assets/36e51f49-99bc-4c25-9d4b-16080997f5d6)
+
