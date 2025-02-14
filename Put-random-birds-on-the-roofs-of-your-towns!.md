@@ -142,6 +142,18 @@ void SetRoofBirds(void)
         {
             u8 visibleCount = randomBirdArray[birdCount][Random() % 4];
             Shuffle8(birdIndexes, birdCount);
+
+            // Mark the birds that will be visible as Seen in the Pokedex
+            for (i = 0; i < visibleCount; i++)
+            {
+                u8 birdIndex = birdIndexes[i];
+                template = &gSaveBlock1Ptr->objectEventTemplates[birdIndex];
+
+                // Find the SPECIES constant from the graphicsId
+                u32 speciesId = template->graphicsId - OBJ_EVENT_GFX_MON_BASE;
+                GetSetPokedexFlag(speciesId, FLAG_SET_SEEN);
+            }
+
             // Hide random birds until only `visibleCount` remain
             for (i = visibleCount; i < birdCount; i++)
             {
