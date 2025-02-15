@@ -461,6 +461,8 @@ GitHub repo: https://github.com/mudskipper13/pokeemerald
 
 ### [Outfits System](https://github.com/mudskipper13/pokeemerald/tree/feature/outfits-system-rhh)
 
+_Written only for pokeemerald-expansion 1.10.X_
+
 This is an implementation of an Outfits System, that basically gives you the ability to change your _whole_ look in-game. For anything else not mentioned here, check out the README of the feature branch.
 
 FYI this feature is only available for pokeemerald-expansion users. Originally there is a vanilla branch, however I was unable to make something to work properly with it so I have to deprecated it. You can still get the vanilla version on `archive/outfits-system-vanilla` branch, but it is not recommended as I do not maintain it proper as much as the expansion version.
@@ -470,6 +472,8 @@ https://github.com/user-attachments/assets/15a04178-914b-4225-8c61-4894c63055ef
 (TODO: Add a guide for adding new outfit)
 
 ### [Custom (Overworld) Message Box Design](https://github.com/mudskipper13/pokeemerald/tree/msgbox)
+
+_Written for Vanilla and pokeemerald-expansion 1.10.X_
 
 This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs.
 
@@ -483,6 +487,8 @@ This should prevent poryscript from accidentally truncating the texts that uses 
 I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits.
 
 ### New Shop Menu UI
+
+_Written for Vanilla and pokeemerald-expansion 1.10.X_
 
 Branches:
 
@@ -509,6 +515,8 @@ These branches creates a new interface design for the shop menu and replaces the
 Here, I provided two branches here. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
 
 ### [Field Mugshot System](https://github.com/mudskipper13/pokeemerald/tree/feature/field-mugshot)
+
+_Written for Vanilla and pokeemerald-expansion 1.10.X_
 
 ![image](https://github.com/user-attachments/assets/0cf15b29-5cda-48f6-b27b-7701e51e0299)
 
@@ -564,101 +572,9 @@ Result of the strings above in-game:
 
 There's only one branch for this so it should work for expansion as well barring a few or so merge conflicts. If you get too much conflicts merging with git, you can also manual merge with the diff [here](https://github.com/pret/pokeemerald/compare/master...mudskipper13:pokeemerald:feature/field-mugshot).
 
-#### **IMPORTANT NOTE: `createfieldmugshot` uses `VAR_TEMP_E` and `VAR_TEMP_F` to accept the user's arguments for the mugshot id and emote id respectively, so be careful if you were also using those two variables in your script with the mugshot usage. This does not apply to the escape strings and only for scripting!**
+#### **IMPORTANT NOTE: `createfieldmugshot` uses `VAR_TEMP_E` and `VAR_TEMP_F` to accept the user's arguments for the mugshot id and emote id respectively, so be careful if you were also using those two variables in your script with the mugshot usage. This does not apply to the escape strings and only for the scripting macros/commands!**
 
-#### How to add new mugshots
-
-In this guide, we'll use this Cynthia sprite as the new mugshot.
-
-![image](https://github.com/user-attachments/assets/f3536415-7a0e-4f36-ae6b-5d5d5c13c593)
-
-0. Add a folder called `name` inside `graphics/field_mugshots/`, where `name` is your character's name e.g. `graphics/field_mugshots/cynthia`. After doing so, we'll save the sprite inside that as `normal.png`.
-
-1. Add a new constant called something like `MUGSHOT_CYNTHIA` and increase the value of `MUGSHOT_COUNT` by one or so depending on how many mugshots you're trying to add at once in `include/constants/field_mugshots.h`, like so:
-```diff
-#define MUGSHOT_TEST  1
-+#define MUGSHOT_CYNTHIA 2
--#define MUGSHOT_COUNT 2
-+#define MUGSHOT_COUNT 3
-```
-
-2. In `src/data/field_mugshots.h`, add the INCBIN(s) for the sprite(s) after `sFieldMugshotPal_TestAlt`. Make sure that you make the INCBIN similar to the other INCBINs here (u32 and .4bpp.lz for graphics, u16 and .gbapal for palettes)
-```diff
-static const u32 sFieldMugshotGfx_TestNormal[] = INCBIN_U32("graphics/field_mugshots/test/normal.4bpp.lz");
-static const u32 sFieldMugshotGfx_TestAlt[] = INCBIN_U32("graphics/field_mugshots/test/alt.4bpp.lz");
-static const u16 sFieldMugshotPal_TestNormal[] = INCBIN_U16("graphics/field_mugshots/test/normal.gbapal");
-static const u16 sFieldMugshotPal_TestAlt[] = INCBIN_U16("graphics/field_mugshots/test/alt.gbapal");
-+// Cynthia
-+static const u32 sFieldMugshotGfx_CynthiaNormal[] = INCBIN_U32("graphics/field_mugshots/cynthia/normal.4bpp.lz");
-+static const u16 sFieldMugshotPal_CynthiaNormal[] = INCBIN_U16("graphics/field_mugshots/cynthia/normal.gbapal");
-```
-
-3. Still inside `src/data/field_mugshots.h`, add a new entry of mugshot for Cynthia in the `sFieldMugshots` array after `MUGSHOT_TEST`.
-```diff
-...
-    [MUGSHOT_TEST] =
-    {
-        [EMOTE_NORMAL] =
-        {
-            .gfx = sFieldMugshotGfx_TestNormal,
-            .pal = sFieldMugshotPal_TestNormal,
-        },
-
-        [EMOTE_ALT] =
-        {
-            .gfx = sFieldMugshotGfx_TestAlt,
-            .pal = sFieldMugshotPal_TestAlt,
-        },
-    },
-+
-+    [MUGSHOT_CYNTHIA] =
-+    {
-+        {
-+            .gfx = sFieldMugshotGfx_CynthiaNormal,
-+            .pal = sFieldMugshotPal_CynthiaNormal,
-+        },
-+    },
-};
-```
-
-4. Go to `charmap.txt` and add your new mugshot constant(s), it should have the same value as their respective `MUGSHOT_x` define constants. If you have a mugshot with an id exceeding 9 (nine), use hexadecimal number, basically following the syntax of other constants that already exists there. (This is technically entirely optional, but it is convinient instead of writing something vague like `{CREATE_MUGSHOT 1 2}`)
-```diff
-...
-@ mugshot stuff begins
-
-MUGSHOT_TEST = 01
-+MUGSHOT_CYNTHIA = 02
-
-EMOTE_NORMAL = 00
-EMOTE_ALT = 01
-
-@ mugshot stuff ends
-...
-```
-
-And that should be it! Now to spawn the mugshot, do something like this in your desired script:
-```
-...
-	createfieldmugshot MUGSHOT_CYNTHIA @ spawn the needed mugshot
-	... other stuff ...
-	destroyfieldmugshot @ once you're done showing the sprite, destroy it
-...
-```
-Or alternatively spawn it directly to the string you want the mugshot to show, your choice:
-```
-...
-    ... other stuff ...
-    .string "{CREATE_MUGSHOT MUGSHOT_CYNTHIA EMOTE_NORMAL}"
-    ... other stuff ...
-...
-```
-(poryscript should also be similar to this!)
-
-In-game result:
-
-![image](https://github.com/user-attachments/assets/53eeb39c-31a2-4352-8e8a-c20ced2c7bb1)
-
-***
+For a guide on how to add your own Field Mugshots, see [here](https://github.com/mudskipper13/pokeemerald/wiki/How-to-add-new-Field-Mugshots)!
 
 ## Vol
 GitHub Repo: https://github.com/vol8/pokeemerald
