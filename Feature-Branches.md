@@ -461,9 +461,9 @@ GitHub repo: https://github.com/mudskipper13/pokeemerald
 
 ### [Outfits System](https://github.com/mudskipper13/pokeemerald/tree/feature/outfits-system-rhh)
 
-This is an implementation of an Outfits System, that basically gives you the ability to change your _whole_ look in-game. For anything else that is also added, check out the README of both branches.
+This is an implementation of an Outfits System, that basically gives you the ability to change your _whole_ look in-game. For anything else not mentioned here, check out the README of the feature branch.
 
-FYI this feature is only available for pokeemerald-expansion users. Originally there is a vanilla branch, however I was unable to make something to work properly with it so I have to deprecated it. You can still get the vanilla version but it is not recommended as I do not maintain it proper as much as the expansion version.
+FYI this feature is only available for pokeemerald-expansion users. Originally there is a vanilla branch, however I was unable to make something to work properly with it so I have to deprecated it. You can still get the vanilla version on `archive/outfits-system-vanilla` branch, but it is not recommended as I do not maintain it proper as much as the expansion version.
 
 https://github.com/user-attachments/assets/15a04178-914b-4225-8c61-4894c63055ef
 
