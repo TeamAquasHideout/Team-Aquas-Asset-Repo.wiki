@@ -459,20 +459,13 @@ https://github.com/user-attachments/assets/f6093662-a7dc-490f-8c9e-33ccbeeb7c9f
 ## mudskip
 GitHub repo: https://github.com/mudskipper13/pokeemerald
 
-### Outfits System
+### [Outfits System](https://github.com/mudskipper13/pokeemerald/tree/feature/outfits-system-rhh)
 
-Branches:
+This is an implementation of an Outfits System, that basically gives you the ability to change your _whole_ look in-game. For anything else that is also added, check out the README of both branches.
 
-[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/outfits)
+FYI this feature is only available for pokeemerald-expansion users. Originally there is a vanilla branch, however I was unable to make something to work properly with it so I have to deprecated it. You can still get the vanilla version but it is not recommended as I do not maintain it proper as much as the expansion version.
 
-[pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/outfits-rhh)
-
-
-This is an implementation of outfits system, that basically gives you the ability to change your look in-game. For anything else that is also added, check out the README of both branches.
-
-There's two branches I've provided, please use only _one_ of them. `outfits` for those who use normal [pokeemerald](<https://github.com/pret/pokeemerald>), and `outfits-rhh` for those who use [pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>)
-
-![ui-complete](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/89f26d44-d894-4ad5-8e9c-fee427b5efb4)
+https://github.com/user-attachments/assets/15a04178-914b-4225-8c61-4894c63055ef
 
 (TODO: Add a guide for adding new outfit)
 
@@ -494,7 +487,6 @@ I put this on a branch so that you only need to implement this by pulling/cherry
 Branches:
 
 [pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui)
-
 [pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui-rhh)
 
 
@@ -510,17 +502,15 @@ These branches creates a new interface design for the shop menu and replaces the
 * 3x2 grid-based item navigation
 * New graphics following the original vanilla style
 * Assets template folder included for easier configuration
-* LGPE+ Premier Balls (for pokeemerald branch, the expansion has one since 1.8.0)
+* LGPE+ Premier Balls (for pokeemerald branch, pokeemerald-expansion has one since 1.8.0)
 * Support for Decoration Shops
 * And likely more I didn't mention here
 
-Similar to the Outfits System, I've provided two branches here as well. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
-
+Here, I provided two branches here. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
 
 ### [Field Mugshot System](https://github.com/mudskipper13/pokeemerald/tree/feature/field-mugshot)
 
 ![image](https://github.com/user-attachments/assets/0cf15b29-5cda-48f6-b27b-7701e51e0299)
-
 
 This branch adds a basic system for showing a mugshot in form of a sprite (instead of a window with anon's system) within a script in the overworld.
 
