@@ -48,7 +48,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
-  * [Custom (Overworld) Message Box Design](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#custom-overworld-message-box-design)
   * [New Shop Menu UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
   * [Field Mugshot System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#field-mugshot-system)
 
@@ -470,21 +469,6 @@ FYI this feature is only available for pokeemerald-expansion users. Originally t
 https://github.com/user-attachments/assets/15a04178-914b-4225-8c61-4894c63055ef
 
 (TODO: Add a guide for adding new outfit)
-
-### [Custom (Overworld) Message Box Design](https://github.com/mudskipper13/pokeemerald/tree/msgbox)
-
-_Written for Vanilla and pokeemerald-expansion 1.10.X_
-
-This is a branch that contains my custom message box design from my little project FireFlower, which has its design mixed between FRLG and RSE designs.
-
-Note that some texts from vanilla Emerald or the ones you made may get truncated as the result of decreasing the width size of the new message box; This is something that the user needs to fix on their end to avoid too much conflicts coming from the branch. However, if you are using poryscript and use `format()` for your texts (vanilla texts are not included as they're not originally in poryscript `format()`), this can be fixed automatically by editing the Makefile on this particular part:
-```diff
--data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json
-+data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json -l 198
-```
-This should prevent poryscript from accidentally truncating the texts that uses `format()`. As for those who don't use poryscript, you may have to go on your own there. ^^
-
-I put this on a branch so that you only need to implement this by pulling/cherry-picking. I recommend toying around the palette used for the message box to suits your taste and need as I did change them to a reddish theme. And of course, this is free to use/edit with credits.
 
 ### New Shop Menu UI
 
