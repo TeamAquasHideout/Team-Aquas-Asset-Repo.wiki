@@ -1000,7 +1000,7 @@ Built for pokeemerald-expansion.
 ## Flash1Lucky
 Github repo: https://github.com/Flash1Lucky/pokeemerald-expansion
 ### [Dynamic Move Descriptions](https://github.com/Flash1Lucky/pokeemerald-expansion/tree/dynamic-move-descriptions)
-This feature branch updates the move info display to dynamically adjust power and accuracy based on abilities, held items, and other effects. It also changes the font color to show whether a move's stats have increased or decreased, making it easier for players to see real-time changes. In the example pictures, I've got a Iron Fist Chimchar, Compound Eyes Butterfree, Hustle Raticate, and a Treecko with a Wide Lens.
+This feature branch updates the move info display to dynamically adjust power and accuracy based on abilities, held items, and other effects. It also changes the font color to show whether a move's stats have increased or decreased, making it easier for players to see real-time changes. In the example pictures, I've got a Iron Fist Chimchar, Compound Eyes Butterfree, Hustle Raticate, and a Treecko with a Wide Lens. This was also made to be compatible with devolov's and PokemonCrazy's Type Effectiveness feature which can be found [here](https://github.com/pret/pokeemerald/wiki/Show-Type-Effectiveness-In-Battle-Using-Pre-Existing--Function-and-Disable-in-Option-Menu).
 
 _Written for pokeemerald-expansion 1.10.X_
 
