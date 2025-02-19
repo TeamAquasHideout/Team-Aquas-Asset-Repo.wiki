@@ -93,7 +93,7 @@ void BtlController_HandleFaintAnimation(u32 battler)
 +            }
 +        }
 +    }
-+}
+}
 ```
 
 And that's all done!
