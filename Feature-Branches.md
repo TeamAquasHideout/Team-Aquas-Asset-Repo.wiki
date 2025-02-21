@@ -122,7 +122,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 # Other branches to check!
 
-- [**psf**](https://github.com/PokemonSanFran/pokeemerald_temp)
+- [**psf**](https://github.com/PokemonSanFran/pokeemerald)
   * These are all links to the appropriate pages of psf's wiki. His documentation is fantastic, we won't be expanding on it here.
   * [No Whiteout After Player Loss](https://github.com/PokemonSanFran/pokeemerald/wiki/No-Whiteout-After-Player-Loss)
   * [pokevial](https://github.com/PokemonSanFran/pokeemerald/wiki/pokevial)
