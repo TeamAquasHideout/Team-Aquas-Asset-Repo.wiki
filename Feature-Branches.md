@@ -110,6 +110,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Bivurnum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bivurnum)
   * [NPC Followers for expansion 1.9 & 1.10](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers)
   * [FRLG Map Previews](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
+  * [Fishing Minigame (Stardew Valley style)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#fishing-minigame)
 
 - [**hedara**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
   * [Crafting system](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
@@ -980,7 +981,7 @@ Thank you to Kasen and Xiros for your invaluable assistance in bug testing.
 
 
 
-### [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion)
+### [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
 This branch ports FRLG's map preview system to pokeemerald and expansion.
 New configs and accessibility options have been added, including the ability to trigger map previews from scripts.
 
@@ -991,6 +992,17 @@ New configs and accessibility options have been added, including the ability to 
 Thank you to psf and Katieix for helping me refine this feature.
 
 ![map_preview_example](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/map_preview_example.gif)
+
+
+
+### [Fishing Minigame](https://github.com/Bivurnum/decomps-resources/wiki/Fishing-Minigame-(Stardew-Valley-style))
+This branch adds a fishing minigame in the style of Stardew Valley's.
+
+[Click here](https://github.com/Bivurnum/decomps-resources/wiki/Fishing-Minigame-(Stardew-Valley-style)) to go to the documentation and install guide.
+
+![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_ow_example.gif)
+
+
 
 ## hedara
 Github repo: https://github.com/hedara90/pokeemerald-expansion
