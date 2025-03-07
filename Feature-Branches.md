@@ -963,7 +963,8 @@ Please credit TheXaman for the original feature and RavePossum for his bugfix!
 
 ## Bivurnum
 Github repos:
-* https://github.com/Bivurnum/pokeemerald-expansion
+* [https://github.com/Bivurnum/pokeemerald](https://github.com/Bivurnum/pokeemerald)
+* [https://github.com/Bivurnum/pokeemerald-expansion](https://github.com/Bivurnum/pokeemerald-expansion)
 
 ### [NPC Followers](https://github.com/Bivurnum/decomps-resources/wiki/follow%E2%80%90me-for-pokeemerald%E2%80%90expansion)
 This branch allows you to set any existing NPC to follow behind the player in pokeemerald-expansion.  
