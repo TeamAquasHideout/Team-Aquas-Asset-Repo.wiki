@@ -476,11 +476,11 @@ https://github.com/user-attachments/assets/15a04178-914b-4225-8c61-4894c63055ef
 
 ### New Shop Menu UI
 
-_Written for Vanilla and pokeemerald-expansion 1.10.X_
+_Written for Vanilla and pokeemerald-expansion 1.11.X_
 
 Branches:
 
-[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui)
+[pokeemerald](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui-vanilla)
 [pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui-rhh)
 
 
@@ -500,7 +500,7 @@ These branches creates a new interface design for the shop menu and replaces the
 * Support for Decoration Shops
 * And likely more I didn't mention here
 
-Here, I provided two branches here. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
+Here, I provided two branches here. This means you may only merge _one_ of the branches provided. Use `feature/new-shop-ui-vanilla` for those using vanilla [pret/pokeemerald](<https://github.com/pret/pokeemerald>) and use `feature/new-shop-ui-rhh` for those using [rh-hideout/pokeemerald-expansion](<https://github.com/rh-hideout/pokeemerald-expansion>) respectively.
 
 ### [Field Mugshot System](https://github.com/mudskipper13/pokeemerald/tree/feature/field-mugshot)
 
