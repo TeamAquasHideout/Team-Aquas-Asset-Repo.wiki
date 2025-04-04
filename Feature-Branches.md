@@ -43,8 +43,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
 
 - [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
-  * [Move Info](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#move-info)
-  * [Mystery Gift Codes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mystery-gift-codes)
+  * [Move Relearner](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#move-relearner)
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
@@ -438,24 +437,17 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-4
 ## PCG
 Github Repo: https://github.com/PCG06/pokeemerald
 
-### [Move info](https://github.com/PCG06/pokeemerald/tree/battle-move-info)
-Adds a feature in the battle UI where pressing R shows the move's base power, accuracy and contact/no contact. Ported from Elite Redux!
+### [Move Relearner](https://github.com/PCG06/pokeemerald/tree/move_relearner)
 
-With Modified Calc
+_Written only for pokeemerald-expansion 1.11.X_
 
-![with-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/802ff6b8-5192-496b-a8e0-fe821635a8f0)
+Expands the move relearner to teach Egg, TM and Tutor moves.
 
-Without Modified Calc
+https://github.com/user-attachments/assets/18ddcc6e-887d-44b8-a183-34d0f18c9377
 
-![without-modified-calc](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/657afa9c-f659-472b-8c7c-925d6e4cd646)
+Also comes with a lot of configurations!
 
-TODO: Support for RHH 1.9.0.
-
-### [Mystery Gift Codes](https://github.com/PCG06/pokeemerald/tree/mystery_gift_codes)
-Adds a new Mystery Gift feature which uses gift codes, rather than E-Card shenanigans, like in CFRU, although no code was used from there. Credits to Pawkkie for the base implementation, which I modified and made a script for.
-
-https://github.com/user-attachments/assets/f6093662-a7dc-490f-8c9e-33ccbeeb7c9f
-
+![image](https://github.com/user-attachments/assets/2b25f01c-ebc7-4046-9a6a-5e2a9c7a80f1)
 
 ***
 
