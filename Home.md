@@ -39,6 +39,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 * [Random Region Generator](https://theworldofpokemon.com/randomRegionGenerator.html)
 * [Showdown Export Converter](https://ydarissep.github.io/Showdown-Export-Converter)
 * [The World of Pokemon](https://theworldofpokemon.com/)
+* [Bivurnum's Decomp Resources](https://github.com/Bivurnum/decomps-resources/wiki)
 
 ### Patching / Making Patches
 * [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
