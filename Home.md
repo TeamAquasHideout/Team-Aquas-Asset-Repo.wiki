@@ -64,6 +64,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 * [Pokecommunity Forums](https://www.pokecommunity.com)
 * [EeveeExpo Forums](https://eeveeexpo.com)
 * [PMD Sprite Repository](https://sprites.pmdcollab.org)
+* [Fire Red Overworld Sprite Resource](https://www.pokecommunity.com/threads/fire-red-overworld-sprite-resource.407124/)
 
 ### Discords
 * [Team Aqua's Hideout](https://discord.gg/hX3a63RYzZ)
