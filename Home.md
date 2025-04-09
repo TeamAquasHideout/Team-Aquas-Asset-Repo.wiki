@@ -63,6 +63,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 * [Relic Castle Resource Archive](https://docs.google.com/spreadsheets/d/1_n2Tp1TIljLL1E-uBTzV6TTfDQzIxc58-8ZcvLI2LKM/edit#gid=0)
 * [Pokecommunity Forums](https://www.pokecommunity.com)
 * [EeveeExpo Forums](https://eeveeexpo.com)
+* [PMD Sprite Repository](https://sprites.pmdcollab.org)
 
 ### Discords
 * [Team Aqua's Hideout](https://discord.gg/hX3a63RYzZ)
