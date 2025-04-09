@@ -270,6 +270,11 @@ Restore
 * `git restore .` for all files
 * Restores specified file to what it was prior to any changes being made. Doesn't update your branch or make a new commit, just gets rid of changes to restore the file to the way it started. 
 
+Bisect
+* `git bisect <term>`
+* Supports binary searching commits, really useful when trying to identify which commit caused a bug with a large number of commits to sort through
+* Checks [docs](https://git-scm.com/docs/git-bisect) for details
+
 Log
 * `git log`
 * Displays a list of all commits. You can use the arrow keys to navigate or press Q to exit the log.
