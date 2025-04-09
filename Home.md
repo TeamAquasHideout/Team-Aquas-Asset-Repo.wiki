@@ -29,6 +29,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 ### Design Aids
 * [Pawkkie's Mons-At-A-Glance Pokedex Building Sheet](https://docs.google.com/spreadsheets/d/1Eur48OvtlAq2-jzrpNTuc6im3BAvbDLmPuJcm2d3teY/edit?usp=sharing)
 * [Turtleye's Updated Version of Pawkkie's Sheet](https://docs.google.com/spreadsheets/d/1SNvfFQPSoCHsM0v2sXKY6ZW0EvCCPs6i_3W8U27frjs/edit?gid=507499074#gid=507499074)
+* [Pokémon Typing Analyser - Starter Matchups](https://bitcrush.org/poketools/typing-analyser#mode=trio)
 * [Pokémon Offensive / Defensive Type Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
 * [Pokédex Type Distribution Checker](https://bitcrush.org/poketools/) - great for custom regions & mons!
 * [Porygon Playground](https://www.huderlem.com/porygion-playground/)
