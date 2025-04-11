@@ -120,6 +120,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**AsparagusEduardo**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AsparagusEduardo)
   * [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ditto-face-support)
 
+- [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Kaixer)
+  * [Expanded Vanilla Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#expanded-vanilla-summary-screen)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1025,4 +1028,9 @@ _Written for pokeemerald-expansion 1.10.X_
 _Written for pokeemerald-expansion 1.11.X_
 
 ![mGBA_KHTUumc8Tt](https://github.com/user-attachments/assets/36e51f49-99bc-4c25-9d4b-16080997f5d6) ![mGBA_Z6bJEGICzi](https://github.com/user-attachments/assets/4b540187-68e0-4004-a4b8-30b75b4747f1) ![mGBA_4b5tBLEjew](https://github.com/user-attachments/assets/2b2063d2-6fa1-4d50-938c-6cb9c56d59ee) ![mGBA_xcBr6EgACL](https://github.com/user-attachments/assets/4019a0a6-aeb2-4d1c-b507-4469265c843d)
+
+## Kaixer
+### [Expanded Vanilla Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Expanded-Vanilla-Summary-Screen)
+
+_Written for pokeemerald-expansion 1.11.X_
 
