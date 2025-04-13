@@ -694,9 +694,9 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 GitHub Repo: https://github.com/NicoSwag/pokeemerald-expansion
 
 ### [Nico's Cool UI](https://github.com/NicoSwag/pokeemerald-expansion/tree/nicos_cool_ui)
-![](https://github.com/NicoSwag/pokeemerald-expansion/blob/nicos_cool_ui/pokeyaeeh-124.png)
+![](https://github.com/NicoSwag/pokeemerald-expansion/blob/nicos_cool_ui/pokeemerald-0.png)
 
-A shiny new battle UI for the expansion. Includes single battles, double battles and safari. Free to use and edit with credits. I can't guarantee there won't be any issues with pulling this, and for anything feel free to contact `nico_swag` on Discord.
+A shiny new battle UI for the expansion, inspired by BW. Includes single and double battles. Meant to be used with darker backgrounds, otherwise the text will be hard to read. Big thanks to Archie for the double battles hp text code.
 
 ***
 
