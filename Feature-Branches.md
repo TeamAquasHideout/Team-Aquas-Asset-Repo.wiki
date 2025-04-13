@@ -697,7 +697,7 @@ GitHub Repo: https://github.com/NicoSwag/pokeemerald-expansion
 ![Singles](https://github.com/NicoSwag/pokeemerald-expansion/blob/nicos_cool_ui/pokeemerald-0.png)
 ![Doubles](https://github.com/NicoSwag/pokeemerald-expansion/blob/nicos_cool_ui/pokeemerald-1.png)
 
-A shiny new battle UI for the expansion, inspired by BW. Includes single and double battles, and also supports type icons. Meant to be used with darker backgrounds, otherwise the text will be hard to read. Big thanks to Archie for the double battles hp text code.
+A shiny new battle UI for the expansion, inspired by BW. Includes single and double battles, and also supports type icons. Meant to be used with darker backgrounds, otherwise the text will be hard to read. Battle gimmicks currently unsupported. Big thanks to Archie for the double battles HP text code.
 
 ***
 
