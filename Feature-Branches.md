@@ -1031,7 +1031,7 @@ _Written for pokeemerald-expansion 1.11.X_
 ![mGBA_KHTUumc8Tt](https://github.com/user-attachments/assets/36e51f49-99bc-4c25-9d4b-16080997f5d6) ![mGBA_Z6bJEGICzi](https://github.com/user-attachments/assets/4b540187-68e0-4004-a4b8-30b75b4747f1) ![mGBA_4b5tBLEjew](https://github.com/user-attachments/assets/2b2063d2-6fa1-4d50-938c-6cb9c56d59ee) ![mGBA_xcBr6EgACL](https://github.com/user-attachments/assets/4019a0a6-aeb2-4d1c-b507-4469265c843d)
 
 ## Kaixer
-### [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#vanilla-summary-screen-expanded)
+### [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/vanilla-summary-screen-expanded)
 
 _Written for pokeemerald-expansion 1.11.X_
 
