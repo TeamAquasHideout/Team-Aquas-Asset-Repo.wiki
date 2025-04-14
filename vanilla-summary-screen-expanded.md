@@ -8,12 +8,12 @@ and I will get back too you as soon as possible. (I do work a lot so please don'
 There's also some graphics changes to make the summary screen more pleasing on the eye, such as:
 - New Type Icons.
 - Pokémon sprites portrait looks more clean.
-- and much more.\
+- and much more.
 
 ![type icons and portrait preview](https://github.com/user-attachments/assets/7010d8e6-da23-4789-bb3e-71e8b2658b7a)
 ***
 
-Configs:\
+## Configs:
 For those who are wondering these, "Configs" are in `config/summary.h`.
 
 - `P_SUMMARY_SCREEN_MON_SHADOWS` config:
