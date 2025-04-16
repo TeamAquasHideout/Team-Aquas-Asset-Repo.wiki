@@ -6,7 +6,7 @@ If you have any questions or suggestions for this Free Use Branch you can DM @ka
 and I will get back too you as soon as possible. (I do work a lot so please don't spam DM or spam ping me if I'm not online, thanks.)
 
 There's also some graphics changes to make the summary screen more pleasing on the eye, such as:
-- New Type Icons.
+- New Type Icons. (Can be turned off by turning P_BATTLE_SCREEN_NEW_TYPE_ICONS to FALSE)
 - Pokémon sprites portrait looks more clean.
 - and much more.
 
