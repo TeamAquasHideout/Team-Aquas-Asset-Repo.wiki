@@ -14,7 +14,7 @@ There's also some graphics changes to make the summary screen more pleasing on t
 ***
 
 ## Configs:
-For those who are wondering these, "Configs" are in `config/summary.h`.
+For those who are wondering these, "Configs" are in `include/config/summary.h`.
 
 - `P_SUMMARY_SCREEN_MON_SHADOWS` config:
   - Adds a shadow of the Pokémons sprite in the summary screen.
