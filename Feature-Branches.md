@@ -123,6 +123,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Kaixer)
   * [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#vanilla-summary-screen-expanded)
 
+- [**Aichiya**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aichiya)
+  * [B2W2 Music](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#b2w2-music)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
