@@ -905,6 +905,7 @@ Adds the GenV seasons feature to pokeemerald.
 ![summer](https://github.com/user-attachments/assets/65902525-c6fe-4c32-92c8-b7694b26bd5a)
 ![fall](https://github.com/user-attachments/assets/cc936313-43bc-497b-887b-5cbe1551839d)
 ![winter](https://github.com/user-attachments/assets/32757f44-ecbb-41c1-9d10-dff4103617c3)
+***
 
 ## lordraindance
 
@@ -925,7 +926,7 @@ If you don't want to use `CRY_MODE_HIGH_PITCH`, you can edit this part of `sound
 ### [bard-phonemes-removal](https://github.com/magical-ice-winged-otter/pokeemerald-expansion/tree/remove-bard-audio)
 - Saves space by replacing every bard phoneme with the smallest `.aif` file in `sound/direct_sound_samples/phonemes`. You can actually save more space by using a 0KB file, but I don't know how to edit .aif files.
 - Savings of 0.26% space.
-
+***
 
 ## iriv24
 GitHub Repo: https://github.com/iriv24/pokeemerald-expansion
@@ -939,10 +940,7 @@ Adds the functionality from TheXaman's original feature to allow for registering
 
 Please credit TheXaman for the original feature and RavePossum for his bugfix!
 
-
 ![registeritemsxaman](https://github.com/user-attachments/assets/d8132d85-a7c9-470a-9c45-763e0a488eb7)
-
-
 
 ### [iriv24/tx_registered_items_menu](https://github.com/iriv24/pokeemerald-expansion/tree/iriv24/tx_registered_items_menu) 
 This branch is an updated version of TheXaman's "Register items in a list menu" feature with slightly different behavior than the original which also includes a bugfix from RavePossum.
@@ -955,7 +953,7 @@ The difference with my implementation in this branch is that instead of register
 Please credit TheXaman for the original feature and RavePossum for his bugfix!
 
 ![registeritems](https://github.com/user-attachments/assets/74629a5f-d90b-4b52-b03b-322b4ca9ce86)
-
+***
 
 ## Bivurnum
 Github repos:
@@ -978,8 +976,6 @@ Note: This feature does slightly increase the size of the saveblock.
 Thank you to ghoulslash for the [original follow-me feature](https://github.com/ghoulslash/pokeemerald/tree/follow_me) that this is based on.  
 Thank you to grintoul, Kasen and Xiros for your invaluable assistance in bug testing.
 
-
-
 ### [FRLG Map Previews](https://github.com/Bivurnum/decomps-resources/wiki/FRLG-Map-Previews)
 This branch ports FRLG's map preview system to pokeemerald and expansion.
 New configs and accessibility options have been added, including the ability to trigger map previews from scripts.
@@ -993,15 +989,13 @@ Thank you to psf and Katieix for helping me refine this feature.
 ![map_preview_example](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/map_preview_example.gif)
 
 
-
 ### [Fishing Minigame](https://github.com/Bivurnum/decomps-resources/wiki/Fishing-Minigame-(Stardew-Valley-style))
 This branch adds a fishing minigame in the style of Stardew Valley's.
 
 [Click here](https://github.com/Bivurnum/decomps-resources/wiki/Fishing-Minigame-(Stardew-Valley-style)) to go to the documentation and install guide.
 
 ![](https://github.com/Bivurnum/decomps-resources/blob/main/assets/gifs/fishing_minigame/fishing_game_ow_example.gif)
-
-
+***
 
 ## hedara
 Github repo: https://github.com/hedara90/pokeemerald-expansion
@@ -1010,6 +1004,7 @@ Built for pokeemerald-expansion.
 [Usage instructions](https://github.com/hedara90/pokeemerald-expansion/blob/crafting/docs/tutorials/how_to_even_craft.md)
 
 ![Crafting](https://github.com/user-attachments/assets/b5e29479-8595-43c3-b6e5-55e43be06112)
+***
 
 ## Flash1Lucky
 Github repo: https://github.com/Flash1Lucky/pokeemerald-expansion
@@ -1022,16 +1017,35 @@ _Written for pokeemerald-expansion 1.10.X_
 <img src="https://github.com/user-attachments/assets/e60feac7-da35-461c-9453-579058ad3545" width="300">
 <img src="https://github.com/user-attachments/assets/949e05f2-060e-4513-8e5c-25dffa5f541d" width="300">
 <img src="https://github.com/user-attachments/assets/5efab487-cada-47ef-b01f-053210f94cc8" width="300">
+***
 
 ## AsparagusEduardo
+Github repo: https://github.com/AsparagusEduardo/pokeemerald
 ### [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Ditto-face-support)
 
 _Written for pokeemerald-expansion 1.11.X_
 
 ![mGBA_KHTUumc8Tt](https://github.com/user-attachments/assets/36e51f49-99bc-4c25-9d4b-16080997f5d6) ![mGBA_Z6bJEGICzi](https://github.com/user-attachments/assets/4b540187-68e0-4004-a4b8-30b75b4747f1) ![mGBA_4b5tBLEjew](https://github.com/user-attachments/assets/2b2063d2-6fa1-4d50-938c-6cb9c56d59ee) ![mGBA_xcBr6EgACL](https://github.com/user-attachments/assets/4019a0a6-aeb2-4d1c-b507-4469265c843d)
+***
 
 ## Kaixer
+Github repo: https://github.com/KaixerRealNewAcc/pokeemerald-expansion
 ### [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Vanilla-Summary-Screen-Expanded)
 
 _Written for pokeemerald-expansion 1.11.X_
 
+***
+
+## Aichiya
+Github repo: https://github.com/aichiya/pokeemerald-expansion
+### [B2W2 Music](https://github.com/aichiya/pokeemerald-expansion/tree/pokeemerald-expansion-bw2-music)
+
+_Written for pokeemerald-expansion 1.11.X_
+
+The current pokeemerald-expansion can't hold the BW2 music if you don't cut some content.
+Pokemon cries (include/config/pokemon.h) have been disabled to accomodate the BW2 music.
+You can enable the cries, but the rom will exceed 32MB.
+
+https://github.com/user-attachments/assets/62da0d96-0257-421e-a7fe-41e8781e9270
+
+***
