@@ -45,14 +45,14 @@ For those who are wondering these, "Configs" are in `include/config/summary.h`.
 
 - `P_SUMMARY_SCREEN_ABILITY_COLOR` config:
   - if the Pokémon has a hidden ability, the name of the hidden ability turns into a red color.
-    - Can be change with easily with `ABILITY_COLOR_VALUE`.
+    - Can be changed easily with `ABILITY_COLOR_VALUE`.
 
 ![pokeemerald-26](https://github.com/user-attachments/assets/2bd97ac7-ee21-4702-9e02-f7fa8b530357)
 ![pokeemerald-25](https://github.com/user-attachments/assets/ff60a237-18fd-42ab-a340-8f0509094b8b)
 
 - `P_SUMMARY_SCREEN_BACKGROUND_COLOR` config:
   - if the Pokémon is shiny, the background of the summary screen will change to a gold & purple color.
-    - Can be change with easily with `BACKGROUND_COLOR_VALUE`.
+    - Can be changed easily with `BACKGROUND_COLOR_VALUE`.
 
 ![pokeemerald-26](https://github.com/user-attachments/assets/2bd97ac7-ee21-4702-9e02-f7fa8b530357)
 ![pokeemerald-26](https://github.com/user-attachments/assets/1312a6f9-992f-4efc-8eb0-81a481ad1057)
