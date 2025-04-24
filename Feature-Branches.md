@@ -139,6 +139,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
   * merrp has branches that include several features all at once. Check their README for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
 
+- [**tustin**](https://github.com/tustin2121/pokeemerald/)
+  * tustin has several branches, the most sought after being his namebox branch.
+
 # Feature Branch Details
 
 ## Archie
