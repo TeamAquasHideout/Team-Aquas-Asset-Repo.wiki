@@ -44,6 +44,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
   * [Move Relearner](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#move-relearner)
+  * [Givemon Competitive Sets](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#givemon-competitive-sets)
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
@@ -287,6 +288,16 @@ https://github.com/user-attachments/assets/18ddcc6e-887d-44b8-a183-34d0f18c9377
 Also comes with a lot of configurations!
 
 ![image](https://github.com/user-attachments/assets/2b25f01c-ebc7-4046-9a6a-5e2a9c7a80f1)
+
+### [Givemon Competitive Sets](https://github.com/PCG06/pokeemerald/tree/givemon_competitive_sets)
+
+_Written only for pokeemerald-expansion 1.11.X_
+
+Adds a customized `givemon` macro to give the player pre-built competitive sets.  
+Sets are imcomplete! Feel free to reach out on discord to help!
+
+![givecustomizedmon](https://github.com/user-attachments/assets/194296a0-17bc-435b-bc1b-e2376258f109)
+
 
 ***
 
