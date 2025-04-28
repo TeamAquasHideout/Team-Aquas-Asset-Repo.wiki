@@ -289,7 +289,7 @@ Also comes with a lot of configurations!
 
 ![image](https://github.com/user-attachments/assets/2b25f01c-ebc7-4046-9a6a-5e2a9c7a80f1)
 
-### [Givemon Competitive Sets](https://github.com/PCG06/pokeemerald/tree/givemon_competitive_sets)
+### [Givemon Competitive Sets](givemon_sets)
 
 _Written only for pokeemerald-expansion 1.11.X_
 
