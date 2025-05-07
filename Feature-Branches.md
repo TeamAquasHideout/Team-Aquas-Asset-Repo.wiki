@@ -114,6 +114,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**hedara**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
   * [Crafting system](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
+  * [Species JSON export](https://github.com/hedara90/pokeemerald-expansion/tree/print-mons-json)
 
 - [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
   * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
@@ -851,6 +852,13 @@ Built for pokeemerald-expansion.
 [Usage instructions](https://github.com/hedara90/pokeemerald-expansion/blob/crafting/docs/tutorials/how_to_even_craft.md)
 
 ![Crafting](https://github.com/user-attachments/assets/b5e29479-8595-43c3-b6e5-55e43be06112)
+
+### [Species JSON export](https://github.com/hedara90/pokeemerald-expansion/tree/print-mons-json)
+Built for emerald-expansion.
+How to use:
+1. Comment out the `#define NDEBUG` line in `include/config/general.h`.
+2. Export the data with `make -j check TESTS="Print mons" > output.json`, might have to run it twice to reduce the amount of general compile messages.
+3. Clean up the output in `output.json` by removing all lines before and after the JSON data, if nothing needed to be recompiled it should be the first 6 lines and the 4 last lines.
 ***
 
 ## Flash1Lucky
