@@ -128,6 +128,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Aichiya**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aichiya)
   * [B2W2 Music](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#b2w2-music)
 
+- [**Zetraphes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Zetraphes)
+  * [Pokémon Randomizer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#randomizer)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -903,4 +906,28 @@ You can enable the cries, but the rom will exceed 32MB.
 
 https://github.com/user-attachments/assets/62da0d96-0257-421e-a7fe-41e8781e9270
 
+***
+
+## Zetraphes
+Github repo: https://github.com/Zetraphes/pokeemerald-expansion
+### [Pokémon Randomizer](https://github.com/Zetraphes/pokeemerald-expansion/tree/tertu-randomizer)
+
+_Written for pokeemerald-expansion 1.11.X_
+
+This branch is a randomizer written by tertu with a few adjustments and additions from iriv24 and me. Original branch [here.](https://github.com/tertu-m/pokeemerald/tree/ex-rz-upstream1).
+
+Features include:
+* Species mode options (tertu)
+* Randomized wild encounters (tertu)
+* Randomized trainers (tertu)
+* Randomized field items (tertu)
+* Randomized static encounter (tertu)
+* Randomized abilities (iriv24)
+* Randomized starters and gift mons (Zetraphes)
+* Randomized eggs (Zetraphes)
+* Boss trainers with no randomized abilities (iriv24)
+* Implementation of "Boss: Yes/No" inside trainers.party (Zetraphes)
+* New macro: givemonrandom (ScrCmd_createmonrandom) gives random mon instead of specified mon if latter is inside gStarterAndGiftMonTable (Zetraphes)
+
+**HUGE THANKS** to tertu for most of the randomizer and iriv24 for implementing random abilities and Boss trainers!
 ***
