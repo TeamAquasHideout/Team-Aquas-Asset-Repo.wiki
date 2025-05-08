@@ -923,7 +923,7 @@ Features include:
 * Randomized field items (tertu)
 * Randomized static encounter (tertu)
 * Randomized abilities (iriv24)
-* Randomized starters and gift mons (Zetraphes)
+* Randomized starters and gift mons (mostly tertu & Zetraphes)
 * Randomized eggs (Zetraphes)
 * Boss trainers with no randomized abilities (iriv24)
 * Implementation of "Boss: Yes/No" inside trainers.party (Zetraphes)
