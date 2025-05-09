@@ -914,7 +914,7 @@ Github repo: https://github.com/Zetraphes/pokeemerald-expansion
 
 _Written for pokeemerald-expansion 1.11.X_
 
-This branch is a randomizer written by tertu with a few adjustments and additions from iriv24 and me. Original branch [here.](https://github.com/tertu-m/pokeemerald/tree/ex-rz-upstream1).
+This branch is a randomizer written by tertu with a few adjustments and additions from iriv24 and me. [Original branch](https://github.com/tertu-m/pokeemerald/tree/ex-rz-upstream1).
 
 Features include:
 * Species mode options (tertu)
@@ -930,4 +930,13 @@ Features include:
 * New macro: givemonrandom (ScrCmd_createmonrandom) gives random mon instead of specified mon if latter is inside gStarterAndGiftMonTable (Zetraphes)
 
 **HUGE THANKS** to tertu for most of the randomizer and iriv24 for implementing random abilities and Boss trainers!
+
+### [Mid-battle Evolutions](https://github.com/Zetraphes/pokeemerald-expansion/tree/MidBattleEvo)
+
+_Written for pokeemerald-expansion 1.11.X_
+
+This is a port of CtrlFootPrint's "Mid-battle Evolutions" branch for pokeemerald-expansion. See [original post](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10464666) for more details.
+
+![Mid-battle Evolution](https://github.com/user-attachments/assets/912d2623-79b8-437e-9137-1f009d6af027)
+
 ***
