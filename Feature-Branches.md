@@ -935,7 +935,7 @@ Features include:
 
 _Written for pokeemerald-expansion 1.11.X_
 
-This is a port of CtrlFootPrint's "Mid-battle Evolutions" branch for pokeemerald-expansion. See [original post](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10464666) for more details.
+This is a port of CtrlFootPrint's [Mid-battle Evolutions](https://github.com/CtrlFootPrint/pokeemerald/tree/MidBattleEvo) branch for pokeemerald-expansion. See [original post](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10464666) for more details.
 
 ![Mid-battle Evolution](https://github.com/user-attachments/assets/912d2623-79b8-437e-9137-1f009d6af027)
 
