@@ -924,7 +924,7 @@ Features include:
 * Randomized static encounter (tertu)
 * Randomized abilities (iriv24)
 * Randomized starters and gift mons (mostly tertu & Zetraphes)
-* Randomized eggs (Zetraphes)
+* Randomized eggs (mostly tertu & Zetraphes)
 * Boss trainers with no randomized abilities (iriv24)
 * Implementation of "Boss: Yes/No" inside trainers.party (Zetraphes)
 * New macro: givemonrandom (ScrCmd_createmonrandom) gives random mon instead of specified mon if latter is inside gStarterAndGiftMonTable (Zetraphes)
