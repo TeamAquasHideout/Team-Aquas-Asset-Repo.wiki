@@ -130,6 +130,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Zetraphes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Zetraphes)
   * [Pokémon Randomizer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#randomizer)
+  * [Mid-battle Evolution](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mid-battle-evolutions)
 
 # Other branches to check!
 
