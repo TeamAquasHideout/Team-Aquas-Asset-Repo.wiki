@@ -34,6 +34,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Micro Tileset Insertion Summary](<https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Micro-Tileset-Insertion-Summary>)
 * [Porytiles Automation with Aseprite and Shell Script](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Porytiles-automation-with-Aseprite-CLI-and-Shell-script)
 * [Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
+* [Title Screen Easy Fade Colors](https://github.com/Bivurnum/decomps-resources/wiki/Title-Screen-Easy-Fade-Colors)
 
 ### Battling
 * [~How To Make A New Move~ [OUTDATED, pre 1.8 expansion]](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
