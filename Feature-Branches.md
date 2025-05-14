@@ -133,7 +133,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Mid-battle Evolution](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mid-battle-evolutions)
 
 - [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
-  * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#game-corner-expansion)
+  * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Expansion-Compatible_Game_Corner_Expansion)
 
 # Other branches to check!
 
@@ -947,7 +947,7 @@ This is a port of CtrlFootPrint's [Mid-battle Evolutions](https://github.com/Ctr
 
 ## AGSMGMaster64
 Github repo: https://github.com/agsmgmaster64/worldlinkdeluxe-ame
-### [Expansion-Compatible Game Corner Expansion](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/gacha-expansion)
+### [Expansion-Compatible_Game_Corner_Expansion](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/gacha-expansion)
 
 _Written for pokeemerald-expansion 1.11.X_
 
