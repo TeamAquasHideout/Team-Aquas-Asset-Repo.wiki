@@ -132,6 +132,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Pokémon Randomizer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#randomizer)
   * [Mid-battle Evolution](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mid-battle-evolutions)
 
+- [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
+  * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#game-corner-expansion)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -939,5 +942,20 @@ _Written for pokeemerald-expansion 1.11.X_
 This is a port of CtrlFootPrint's [Mid-battle Evolutions](https://github.com/CtrlFootPrint/pokeemerald/tree/MidBattleEvo) branch for pokeemerald-expansion. See [original post](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10464666) for more details.
 
 ![Mid-battle Evolution](https://github.com/user-attachments/assets/912d2623-79b8-437e-9137-1f009d6af027)
+
+***
+
+## AGSMGMaster64
+Github repo: https://github.com/agsmgmaster64/worldlinkdeluxe-ame
+### [Expansion-Compatible Game Corner Expansion](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/gacha-expansion)
+
+_Written for pokeemerald-expansion 1.11.X_
+
+This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyopc/pokeemerald-gamecorner-expansion) branch for pokeemerald-expansion. Along with making it compatible for pokeemerald-expansion, this branch also adds in configurations to make it easier to change the associated flags and variables required to make the minigames within this feature branch function properly.
+
+![GameCornerPinball](https://github.com/user-attachments/assets/36dcec84-11f2-4af4-a35d-84b63d7a9174) ![GameCornerSnake](https://github.com/user-attachments/assets/97bcd307-57d8-4b43-889d-12fd8c752ebf)
+![GameCornerBlackJack](https://github.com/user-attachments/assets/9c2796b1-20bd-4eac-ad04-cb0d516a1d12) ![GameCornerBlockStack](https://github.com/user-attachments/assets/236cc16b-0873-46af-80e9-477844cc5771)
+![GameCornerDerby](https://github.com/user-attachments/assets/e65e4c11-aec2-416d-8c0e-67dd8fb0f343) ![GameCornerDropBall](https://github.com/user-attachments/assets/d5b11009-a191-4818-a66b-f5be75ab7e7f)
+![GameCornerFlapBird](https://github.com/user-attachments/assets/274ae4a9-c734-4d2b-946b-865c18c8dc3b) ![GameCornerGacha](https://github.com/user-attachments/assets/5f38eb4e-60f7-41b7-85b0-defbda1e0dfb)
 
 ***
