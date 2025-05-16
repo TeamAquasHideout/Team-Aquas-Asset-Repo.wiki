@@ -46,6 +46,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Useful Script Commands, Specials, and Macros](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros)
 * [Time based Nurse Joy greetings](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Time-based-Nurse-Joy-greetings)
 * [Fast healing Nurse Joy](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Fast-healing-Nurse-Joy)
+* [Continue Script After Warp](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Continue-Script-After-Warp)
 
 ### Audio
 * [Battle BGM changes upon last switch in](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Battle-BGM-changes-upon-last-switch-in)
