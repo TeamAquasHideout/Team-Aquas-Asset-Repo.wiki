@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > This does not work if you are using Merrp's icon branch!
 
-### All credits go to CFRU.
+All credits go to CFRU.
 
 
 
