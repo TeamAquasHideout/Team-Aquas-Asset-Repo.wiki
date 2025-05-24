@@ -64,7 +64,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
   * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
   * [pokefirered Debug Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
-  * [pokefirered Sideways Stairs](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches##pokefirered-sideways-stairs)
+  * [pokefirered Sideways Stairs](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-sideways-stairs)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
   * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
