@@ -64,6 +64,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
   * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
   * [pokefirered Debug Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
+  * [pokefirered Sideways Stairs](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches##pokefirered-sideways-stairs)
 
 - [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
   * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
@@ -542,6 +543,11 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 
 - These are a port **for pokefirered** of the overworld debug, Pokemon debug, and battle debug menus from RHH's pokeemerald-expansion.
 - You can pull each menu individually or all 3 at once with the `debug_suite` branch.
+
+### [pokefirered Sideways Stairs](https://github.com/ravepossum/pokefirered/tree/ghoulslash_sideways_stairs)
+
+- This is a port **for pokefirered** of [Ghoulslash's sideways stairs for pokeemerald](https://github.com/ghoulslash/pokeemerald/tree/sideways_stairs).
+- It does not contain the tile graphics - just the code. See [the original post by Ghoulslash](https://www.pokecommunity.com/threads/sideways-stairs.435887/) for instructions and graphics.
 
 ***
 
