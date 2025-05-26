@@ -427,6 +427,14 @@ It is compatible with DNS and Dynamic OW Palettes, but is missing a branch for e
 ![StartMenu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
 ![debug](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/d376c96a-2d67-49fd-b025-244409c7f7af)
 
+### [Phantonomy: Adding in-game menu palette switching using the option menu.](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/tree/vol_start_menu_pal_switcher)
+
+_Implemented in pokeemerald-expansion 1.11_
+
+Adds options menu page 2 and an option to toggle the menu palette with 4 basic options, og grey, blue, red, and green. You can add more options if you have save space available for it. You can also edit the bg.png to make fun designs. 
+
+#### Note: There is a small visual bug with this menu on expansion with DNS, as the icons may flicker once when returning to the menu after closing out of an option when outside. 
+
 ### [Town Map port](https://github.com/vol8/pokeemerald/tree/expansion-town-map)
 _Written for base pokeemerald_
 
