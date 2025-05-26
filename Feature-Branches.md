@@ -431,8 +431,6 @@ It is compatible with DNS and Dynamic OW Palettes, but is missing a branch for e
 
 _Implemented in pokeemerald-expansion 1.11_
 
-![alt text](https://ibb.co/4n5QD8wv)
-
 Commits: 
 1. [Adding Custom Start Menu to Expansion](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/commit/d1a7aeced11f06e8e4b15ce27cb67a0c533244b3)
 2. [Adding Palette Changing Functionality and Adding to Page 2 of Options Menu](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/commit/dad98d148d93e35b69fc1bde7ce01368c1c214c2)
