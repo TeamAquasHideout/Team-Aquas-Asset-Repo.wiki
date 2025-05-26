@@ -427,22 +427,6 @@ It is compatible with DNS and Dynamic OW Palettes, but is missing a branch for e
 ![StartMenu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
 ![debug](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/d376c96a-2d67-49fd-b025-244409c7f7af)
 
-### Phantonomy: Adding in-game menu palette switching using the option menu.
-
-_Implemented in pokeemerald-expansion 1.11_
-
-Commits: 
-1. [Adding Custom Start Menu to Expansion](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/commit/d1a7aeced11f06e8e4b15ce27cb67a0c533244b3)
-2. [Adding Palette Changing Functionality and Adding to Page 2 of Options Menu](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/commit/dad98d148d93e35b69fc1bde7ce01368c1c214c2)
-
-The above commits contain the diffs you'd need to implement Vol's Custom Start Menu to expansion, and to add functionality to swap the palette using the options menu. You can ignore the changes to the `battle_environment/cave` directory as those are irrelevant here. In the first commit, I also swapped the PokeNav for the DexNav, you can skip this as well if you'd like to keep it more vanilla. 
-
-I implemented the option on page 2 of the options menu, so to do the same you'd need to follow [this](https://github.com/pret/pokeemerald/wiki/Multipage-Options-Menu) pret tutorial to add that. Additionally, I included space in saveblock2 for 8 pals at the cost of 4 window frames, though you could include only 4 pals without having to compensate.
-
-IMPORTANT OVERSIGHT: I forgot to change `WINDOW_FRAMES_COUNT` in `text_window.h` to 16 from 20 in the second commit, so if you do cut window frames, update this value.
-
-#### Note: There is a small visual bug with this menu on expansion with DNS, as the icons may flicker once when returning to the menu after closing out of an option when outside. 
-
 ### [Town Map port](https://github.com/vol8/pokeemerald/tree/expansion-town-map)
 _Written for base pokeemerald_
 
