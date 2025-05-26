@@ -435,6 +435,8 @@ Adds options menu page 2 and an option to toggle the menu palette with 4 basic o
 
 #### Note: There is a small visual bug with this menu on expansion with DNS, as the icons may flicker once when returning to the menu after closing out of an option when outside. 
 
+![gif of menu pal switching](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/blob/vol_start_menu_pal_switcher/Phantonomy_vol_start_menu_pal_swticher.webp)
+
 ### [Town Map port](https://github.com/vol8/pokeemerald/tree/expansion-town-map)
 _Written for base pokeemerald_
 
