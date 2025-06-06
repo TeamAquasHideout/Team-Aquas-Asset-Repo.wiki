@@ -54,7 +54,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
   * [Porytiles Automation with Aseprite and Shell Script](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Porytiles-automation-with-Aseprite-CLI-and-Shell-script)
 * [Porydelete](https://github.com/Voluptua/porydelete)
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
-* [PorySuite](https://github.com/jschoeny/PorySuite)
+* [Porylive](https://github.com/Porylive/porylive)
 
 ### TONC
 * [GBADev.net](https://gbadev.net/tonc/intro.html)
