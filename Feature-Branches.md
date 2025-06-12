@@ -887,15 +887,15 @@ How to use:
 ## Flash1Lucky
 Github repo: https://github.com/Flash1Lucky/pokeemerald-expansion
 ### [Dynamic Move Descriptions](https://github.com/Flash1Lucky/pokeemerald-expansion/tree/dynamic-move-descriptions)
-This feature branch updates the move info display to dynamically adjust power and accuracy based on abilities, held items, and other effects. It also changes the font color to show whether a move's stats have increased or decreased, making it easier for players to see real-time changes. In the example pictures, I've got a Iron Fist Chimchar, Compound Eyes Butterfree, Hustle Raticate, and a Treecko with a Wide Lens. This was also made to be compatible with devolov's and PokemonCrazy's Type Effectiveness feature which can be found [here](https://github.com/pret/pokeemerald/wiki/Show-Type-Effectiveness-In-Battle-Using-Pre-Existing--Function-and-Disable-in-Option-Menu).
+This feature branch updates the move info display to dynamically adjust power and accuracy based on abilities, held items, and other effects. It also changes the font color to show whether a move's stats have increased or decreased, making it easier for players to see real-time changes. In the example pictures, I've got a Iron Fist Chimchar, Compound Eyes Butterfree, Hustle Raticate, and a Treecko with a Wide Lens. This was also made to be compatible with devolov's and PokemonCrazy's Type Effectiveness feature which can be found [here](https://github.com/pret/pokeemerald/wiki/Show-Type-Effectiveness-In-Battle-Using-Pre-Existing--Function-and-Disable-in-Option-Menu). A recent refactor changed how this feature work by making it way more efficient which also fixed a bug that this feature was causing to the battle debug menu. So be sure to pull the update if you pulled this feature in the past.
 
-_Written for pokeemerald-expansion 1.10.X_
+_Written for pokeemerald-expansion 1.12.X_
 
 <img src="https://github.com/user-attachments/assets/8e89c845-c6c7-4f11-8261-01857c4e792f" width="300">
 <img src="https://github.com/user-attachments/assets/e60feac7-da35-461c-9453-579058ad3545" width="300">
 <img src="https://github.com/user-attachments/assets/949e05f2-060e-4513-8e5c-25dffa5f541d" width="300">
 <img src="https://github.com/user-attachments/assets/5efab487-cada-47ef-b01f-053210f94cc8" width="300">
-***
+
 
 ## AsparagusEduardo
 Github repo: https://github.com/AsparagusEduardo/pokeemerald
