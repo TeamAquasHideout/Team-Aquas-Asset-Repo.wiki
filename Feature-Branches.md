@@ -93,6 +93,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
   * [Technique Manual](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
+  * [Dynamic Decorations](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-decorations)
 
 - [**Kyphii**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kyphii)
   * [Dynamic Palettes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-palettes)
@@ -746,7 +747,16 @@ GitHub repo: https://github.com/rayrobdod/pokeemerald
 ### [Technique Manual](https://github.com/rayrobdod/pokeemerald/tree/technique_manual)
 
 The idea with this is to replace TMs with a system in which you complete research tasks to master moves, and upon mastery you can teach that move to your Pokémon.
+
 https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
+
+### [Dynamic Decorations](https://github.com/rayrobdod/pokeemerald/tree/dynamic_decorations)
+
+BG decorations (i.e. not dolls or cushions) are changed to no longer be represented as a list of metatile ids into a static `secret_base` primary tileset. Instead, a decoration is represented as a independent tileset and a metatile list; when in a secret base, the tilesets and metatiles of the decorations active in the current secret base will be combined to form the tileset and metatiles of the secret base.
+
+This change means that the variety of decorations and how those decorations can be placed is no longer limited by tiles per tileset and metatiles per tileset. The tradeoff is that the number of decorations active at once is limited by those factors instead - however the vanilla 16 decoration limit still comfortably fits in a tileset.
+
+https://github.com/user-attachments/assets/c48ef65b-78ff-469d-98cb-f19bc380f819
 ***
 
 ## Kyphii
