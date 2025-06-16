@@ -270,6 +270,7 @@ can be used to buffer a specified type name into a string variable.
 	.endm
 ```
 `src/scrcmd.c`
+* Note: add `#include "battle_main.h"` somewhere at the top of the file.
 ```C
 bool8 ScrCmd_buffertypename(struct ScriptContext *ctx)
 {
@@ -629,6 +630,7 @@ Checks the selected Pokemon's Hidden Power type and stores its value to VAR_0x80
 	.endm
 ```
 `src/scrcmd.c`
+* Note: add `#include "battle_main.h"` somewhere at the top of the file.
 ```C
 bool8 ScrCmd_gethiddenpowertype(struct ScriptContext *ctx)
 {
