@@ -6,6 +6,8 @@ Here are some script commands, specials, or macros you may find useful.
 * [Random Egg Generation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#random-egg-generation)
 * [Warp hole with coordinates](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#warp-hole-with-coordinates)
 * [Check player party for specific Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-player-party-for-specific-pokemon)
+* [Buffer type name](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer_type_name)
+* [Check if a party Pokemon matches the specified type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check_if_a_party_pokemon_matches_the_specified_type)
 
 # debugprint
 
@@ -245,6 +247,84 @@ Poryscript usage examples:
 ```
 checkpartymon(SPECIES_PIKACHU, FALSE)     // Checks the entire party for a Pikachu. Sets VAR_RESULT to TRUE if found, and VAR_0x8000 to the slot it is in.
 checkpartymon(SPECIES_RAICHU, TRUE)     // Only checks if the lead mon is a Raichu. Sets VAR_RESULT to TRUE if found, and VAR_0x8000 to 0. 
+```
+
+# Buffer type name
+can be used to buffer a specified type name into a string variable. 
+`asm/macros/event.inc`:
+```
+	@ buffers the name of the type to the specified string variable.
+	.macro buffertypename stringVarId:req, type:req
+	callnative ScrCmd_buffertypename
+	stringvar \stringVarId
+	.2byte \type
+	.endm
+```
+`src/scrcmd.c`
+```C
+bool8 ScrCmd_buffertypename(struct ScriptContext *ctx)
+{
+    u8 stringVarIndex = ScriptReadByte(ctx);
+    u16 type = VarGet(ScriptReadHalfword(ctx));
+
+    StringCopy(sScriptStringVars[stringVarIndex], gTypesInfo[type].name);
+    return FALSE;
+}
+```
+Default GF scripting usage example:
+```
+buffertypename STR_VAR_1, TYPE_ELECTRIC     @ Makes {STR_VAR_1} print as `Electric`
+```
+Poryscript usage example:
+```
+buffertypename(STR_VAR_1, TYPE_ELECTRIC)     // Makes {STR_VAR_1} print as `Electric`
+```
+
+# Check if a party Pokemon matches the specified type
+Checks if a Pokemon of the specified type is in the party. Sets VAR_RESULT as TRUE/FALSE and VAR_0x8000 to the party slot of the matching Pokemon (or to PARTY_SIZE if no Pokemon match)
+`asm/macros/event.inc`:
+```
+	@ Checks if a Pokemon of the specified type is in the party.
+	@ Sets VAR_RESULT as TRUE/FALSE and VAR_0x8000 to the party slot of the matching Pokemon.
+	.macro istypeinparty type:req
+	callnative ScrCmd_IsTypeInParty
+	.2byte \type
+	.endm
+```
+`src/scrcmd.c`
+```C
+bool8 ScrCmd_IsTypeInParty(struct ScriptContext *ctx)
+{
+    u16 type = VarGet(ScriptReadHalfword(ctx));
+    u8 i;
+    u16 species;
+    struct Pokemon *pokemon;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        pokemon = &gPlayerParty[i];
+        if (GetMonData(pokemon, MON_DATA_SANITY_HAS_SPECIES) && !GetMonData(pokemon, MON_DATA_IS_EGG))
+        {
+            species = GetMonData(pokemon, MON_DATA_SPECIES);
+            if (gSpeciesInfo[species].types[0] == type || gSpeciesInfo[species].types[1] == type)
+            {
+                gSpecialVar_Result = TRUE;
+                gSpecialVar_0x8000 = i;
+                return TRUE;
+            }
+        }
+    }
+    gSpecialVar_Result = FALSE;
+    gSpecialVar_0x8000 = PARTY_SIZE;
+    return FALSE;
+}
+```
+Default GF scripting usage example:
+```
+istypeinparty TYPE_FIRE     @ Checks if a Pokemon in the player's party matches the fire type
+```
+Poryscript usage example:
+```
+istypeinparty(TYPE_FIRE)     // Checks if a Pokemon in the player's party matches the fire type
 ```
 # More
 
