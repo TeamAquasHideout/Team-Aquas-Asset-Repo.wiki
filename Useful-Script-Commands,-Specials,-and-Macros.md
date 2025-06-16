@@ -8,6 +8,7 @@ Here are some script commands, specials, or macros you may find useful.
 * [Check player party for specific Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-player-party-for-specific-pokemon)
 * [Buffer type name](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer-type-name)
 * [Check if a party Pokemon matches the specified type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-if-a-party-pokemon-matches-the-specified-type)
+* [Defeat trainer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#defeat-trainer)
 
 # debugprint
 
@@ -325,6 +326,103 @@ istypeinparty TYPE_FIRE     @ Checks if a Pokemon in the player's party matches 
 Poryscript usage example:
 ```
 istypeinparty(TYPE_FIRE)     // Checks if a Pokemon in the player's party matches the fire type
+```
+
+# Defeat trainer
+* Note: Mainly for debugging
+
+This macro will instantly set the trainer as defeated, and award money and exp candy based on the trainer's team (assuming they haven't been beaten already). Do note that the calculations are very basic and do not include any experience boosts (traded mon, lucky egg etc.), money boosts (amulet coin), and does not take into calculation gen 5+ exp scaling based on the player's party's level.
+`asm/macros/event.inc`:
+```
+	@ set trainer defeated and give winning money and exp
+	.macro defeattrainer trainer:req
+	callnative ScrCmd_DefeatTrainer
+	.2byte \trainer
+	.endm
+```
+`src/scrcmd.c`
+```C
+#define XL_CANDY_EXP    30000
+#define L_CANDY_EXP     10000
+#define M_CANDY_EXP     3000
+#define S_CANDY_EXP     800
+#define XS_CANDY_EXP    100
+
+void ScrCmd_DefeatTrainer(struct ScriptContext *ctx)
+{
+    u16 trainer = VarGet(ScriptReadHalfword(ctx));
+
+    if (FlagGet(TRAINER_FLAGS_START + trainer))
+        return;
+    SetTrainerFlag(trainer);
+
+    const struct TrainerMon *party = GetTrainerPartyFromId(trainer);
+    u8 partySize = GetTrainerPartySizeFromId(trainer);
+    u8 lastMonLevel = party[partySize - 1].lvl;
+    u8 trainerMoney = gTrainerClasses[GetTrainerClassFromId(trainer)].money ?: 5;
+    u32 money = 4 * lastMonLevel * trainerMoney;
+    s32 exp = 0;
+    u8 i;
+    u16 xl = 0, l = 0, m = 0, s = 0, xs = 0;
+    
+    AddMoney(&gSaveBlock1Ptr->money, money);
+
+    for (i = 0; i < partySize; i++)
+    {
+        exp += (gSpeciesInfo[party[i].species].expYield * party[i].lvl * 150) / 700;
+        // Base trainer exp without scaling and without any exp boosts
+    }
+    while (exp >= XL_CANDY_EXP)
+    {
+        xl++;
+        exp -= XL_CANDY_EXP;
+    }
+    while (exp >= L_CANDY_EXP)
+    {
+        l++;
+        exp -= L_CANDY_EXP;
+    }
+    while (exp >= M_CANDY_EXP)
+    {
+        m++;
+        exp -= M_CANDY_EXP;
+    }
+    while (exp >= S_CANDY_EXP)
+    {
+        s++;
+        exp -= S_CANDY_EXP;
+    }
+    while (exp >= XS_CANDY_EXP)
+    {
+        xs++;
+        exp -= XS_CANDY_EXP;
+    }
+
+    if (xl)
+        AddBagItem(ITEM_EXP_CANDY_XL, xl);
+    if (l)
+        AddBagItem(ITEM_EXP_CANDY_L, l);
+    if (m)
+        AddBagItem(ITEM_EXP_CANDY_M, m);
+    if (s)
+        AddBagItem(ITEM_EXP_CANDY_S, s);
+    if (xs)
+        AddBagItem(ITEM_EXP_CANDY_XS, xs);
+}
+
+#undef XL_CANDY_EXP
+#undef L_CANDY_EXP
+#undef M_CANDY_EXP
+#undef S_CANDY_EXP
+#undef XS_CANDY_EXP
+```
+Default GF scripting usage example:
+```
+defeattrainer TRAINER_DRAKE
+```
+Poryscript usage example:
+```
+defeattrainer(TRAINER_DRAKE)
 ```
 # More
 
