@@ -6,8 +6,8 @@ Here are some script commands, specials, or macros you may find useful.
 * [Random Egg Generation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#random-egg-generation)
 * [Warp hole with coordinates](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#warp-hole-with-coordinates)
 * [Check player party for specific Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-player-party-for-specific-pokemon)
-* [Buffer type name](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer_type_name)
-* [Check if a party Pokemon matches the specified type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check_if_a_party_pokemon_matches_the_specified_type)
+* [Buffer type name](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer-type-name)
+* [Check if a party Pokemon matches the specified type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-if-a-party-pokemon-matches-the-specified-type)
 
 # debugprint
 
