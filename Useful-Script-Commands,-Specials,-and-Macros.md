@@ -11,6 +11,8 @@ Here are some script commands, specials, or macros you may find useful.
 * [Defeat trainer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#defeat-trainer)
 * [Check item quantity](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-item-quantity)
 * [Remove objects by flag](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#remove-objects-by-flag)
+* [Set player party level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#set-player-party-level)
+* [Check Pokemon's level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemon's-level)
 
 # debugprint
 
@@ -516,6 +518,91 @@ removeobjectbyflag FLAG_TEMP_1
 Poryscript usage examples:
 ```
 removeobjectbyflag(FLAG_TEMP_1)
+```
+
+# Set player party level
+Sets the entire player party to the specified level. Does not evolve Pokemon or grant them moves. Potentially useful for testing.
+`asm/macros/event.inc`:
+```
+	@ Sets the player's entire party to specified level
+	.macro setpartylevel level:req
+	callnative ScrCmd_setpartylevel
+	.2byte \level
+	.endm
+```
+`src/scrcmd.c`
+```C
+void ScrCmd_setpartylevel(struct ScriptContext *ctx)
+{
+    u8 level = VarGet(ScriptReadHalfword(ctx));
+    s32 i;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {   
+        u32 species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES, NULL);
+
+        SetMonData(&gPlayerParty[i], MON_DATA_LEVEL, &level);
+        SetMonData(&gPlayerParty[i], MON_DATA_EXP, &gExperienceTables[gSpeciesInfo[species].growthRate][level]);
+        CalculateMonStats(&gPlayerParty[i]);
+    }
+}
+```
+Default GF scripting usage examples:
+```
+setpartylevel 40     @ Sets the player's entire team to level 40.
+```
+Poryscript usage examples:
+```
+setpartylevel(40)     // Sets the player's entire team to level 40.
+```
+
+# Check Pokemon's level
+Check the level of a selected Pokemon, and set VAR_RESULT to TRUE if the Pokemon is equal or higher level than the specified level. Also records the level in VAR_0x8000. Use in combination with a special like `ChoosePartyMon`
+`asm/macros/event.inc`:
+```
+	@ Checks if the chosen Pokemon matches the required level.
+	@ Use together with special ChoosePartyMon for example.
+	@ Sets VAR_RESULT to TRUE if Pokemon is same level or higher than the specified level,
+	@ and records the Pokemon's level to VAR_0x8000.
+	.macro checkmonlevel level:req
+	callnative ScrCmd_checkmonlevel
+	.2byte \level
+	.endm
+```
+`src/scrcmd.c`
+```C
+void ScrCmd_checkmonlevel(struct ScriptContext *ctx)
+{
+    u8 requiredLevel = VarGet(ScriptReadHalfword(ctx));
+    u8 monLevel = GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_LEVEL, 0);
+
+    gSpecialVar_0x8000 = monLevel;
+
+    if (GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_IS_EGG, NULL))
+    {
+        gSpecialVar_Result = SPECIES_EGG;
+    }
+    else if (monLevel >= requiredLevel)
+    {
+        gSpecialVar_Result = TRUE;
+    }
+    else
+    {
+        gSpecialVar_Result = FALSE;
+    }
+}
+```
+Default GF scripting usage examples:
+```
+special ChoosePartyMon
+waitstate
+checkmonlevel 50     @ Checks if the chosen Pokemon is level 50 or higher. sets VAR_RESULT to TRUE/FALSE and VAR_0x8000 to the Pokemon's level
+```
+Poryscript usage examples:
+```
+special(ChoosePartyMon)
+waitstate
+checkmonlevel(50)     // Checks if the chosen Pokemon is level 50 or higher. sets VAR_RESULT to TRUE/FALSE and VAR_0x8000 to the Pokemon's level
 ```
 # More
 
