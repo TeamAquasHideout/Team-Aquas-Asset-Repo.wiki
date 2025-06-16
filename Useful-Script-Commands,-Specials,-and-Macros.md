@@ -2,6 +2,11 @@
 
 Here are some script commands, specials, or macros you may find useful.
 
+* [debugprint](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#debugprint)
+* [Random Egg Generation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#random-egg-generation)
+* [Warp hole with coordinates](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#warp-hole-with-coordinates)
+* [Check player party for specific Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-player-party-for-specific-pokemon)
+
 # debugprint
 
 _RavePossum_
