@@ -159,6 +159,88 @@ static void CreateBoxEgg(struct BoxPokemon *mon, u16 species)
 #undef MAX_EGG_COUNT
 ```
 
+# Warp hole with coordinates 
+Normally the `warphole` script macro warps the player to the same coordinates that they started with. This macro will let you customize the coordinates the player falls to.
+`asm/macros/event.inc`:
+```
+	@ Warps the player to the specified map and plays a falling animation.
+	@ Warp commands can be given either the id of which warp location to go to on the destination map
+	@ or a pair of x/y coordinates to go to directly on the destination map.
+	.macro warpholexy map:req, a, b, c
+	callnative ScrCmd_warpholexy
+	formatwarp \map, \a, \b, \c
+	.endm
+```
+`src/scrcmd.c`
+```C
+bool8 ScrCmd_warpholexy(struct ScriptContext *ctx)
+{
+    u8 mapGroup = ScriptReadByte(ctx);
+    u8 mapNum = ScriptReadByte(ctx);
+    u8 warpId = ScriptReadByte(ctx);
+    u16 x = VarGet(ScriptReadHalfword(ctx));
+    u16 y = VarGet(ScriptReadHalfword(ctx));
+
+    SetWarpDestination(mapGroup, mapNum, warpId, x, y);
+    DoFallWarp();
+    ResetInitialPlayerAvatarState();
+    return TRUE;
+}
+```
+Default GF scripting usage example:
+```
+warpholexy MAP_UNDERGROUND_RUINS, 24, 63
+```
+Poryscript usage example:
+```
+warpholexy(MAP_UNDERGROUND_RUINS, 24, 63)
+```
+
+# Check player party for specific Pokemon 
+Checks if the player has a Pokemon that matches the given species. Can check either lead mon or the entire party. VAR_RESULT is set to TRUE/FALSE depending on if the species is found, and VAR_0x8000 is set to the slot the Pokemon was found in.
+`asm/macros/event.inc`:
+```
+	@ Checks the player's party for the specified species.
+	@ If 'leadmononly' is set to 'TRUE', checks only for the first Pokemon in the party.
+	@ Sets VAR_RESULT as TRUE/FALSE whether the species is found, and stores the slot of the Pokemon in VAR_0x8000.
+	.macro checkpartymon species:req, leadmononly:req
+	callnative ScrCmd_checkpartymon
+	.2byte \species
+	.byte \leadmononly
+	.endm
+```
+`src/scrcmd.c`
+```C
+bool8 ScrCmd_checkpartymon(struct ScriptContext *ctx)
+{
+    u16 species = ScriptReadHalfword(ctx);
+    u8 leadmononly = ScriptReadByte(ctx);
+    u8 i;
+    u8 slots = (leadmononly == TRUE) ? 1 : PARTY_SIZE;
+
+    for (i = 0; i < slots; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, 0) == species)
+        {
+            gSpecialVar_0x8000 = i;
+            gSpecialVar_Result = TRUE;
+            return TRUE;
+        }
+    }
+    gSpecialVar_Result = FALSE;
+    return FALSE;
+}
+```
+Default GF scripting usage examples:
+```
+checkpartymon SPECIES_PIKACHU, FALSE     @ Checks the entire party for a Pikachu. Sets VAR_RESULT to TRUE if found, and VAR_0x8000 to the slot it is in.
+checkpartymon SPECIES_RAICHU, TRUE     @ Only checks if the lead mon is a Raichu. Sets VAR_RESULT to TRUE if found, and VAR_0x8000 to 0. 
+```
+Poryscript usage examples:
+```
+checkpartymon(SPECIES_PIKACHU, FALSE)     // Checks the entire party for a Pikachu. Sets VAR_RESULT to TRUE if found, and VAR_0x8000 to the slot it is in.
+checkpartymon(SPECIES_RAICHU, TRUE)     // Only checks if the lead mon is a Raichu. Sets VAR_RESULT to TRUE if found, and VAR_0x8000 to 0. 
+```
 # More
 
 You can find more on the pret wiki: 
