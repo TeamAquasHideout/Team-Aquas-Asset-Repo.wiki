@@ -13,6 +13,7 @@ Here are some script commands, specials, or macros you may find useful.
 * [Remove objects by flag](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#remove-objects-by-flag)
 * [Set player party level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#set-player-party-level)
 * [Check Pokemon's level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-level)
+* [Check Pokemon's Hidden Power type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-hidden-power-type)
 
 # debugprint
 
@@ -613,6 +614,55 @@ special(ChoosePartyMon)
 waitstate
 checkmonlevel(50)     // Checks if the chosen Pokemon is level 50 or higher. sets VAR_RESULT to TRUE/FALSE and VAR_0x8000 to the Pokemon's level
 ```
+
+# Check Pokemon's Hidden Power type
+Checks the selected Pokemon's Hidden Power type and stores its value to VAR_0x8000 and buffers the name of the type to the specified string variable. Use together with a special like `ChoosePartyMon`.
+
+`asm/macros/event.inc`:
+```
+	@ Stores the hidden power type of a Pokemon to VAR_0x8000
+	@ and buffers the name of the type to the specified string variable.
+	@ Use together with a special like ChoosePartyMon.
+	.macro gethiddenpowertype stringVarId:req
+	callnative ScrCmd_gethiddenpowertype
+	stringvar \stringVarId
+	.endm
+```
+`src/scrcmd.c`
+```C
+bool8 ScrCmd_gethiddenpowertype(struct ScriptContext *ctx)
+{
+    u8 stringVarIndex = ScriptReadByte(ctx);
+    u8 slot = gSpecialVar_0x8004;
+
+    u32 typeBits = ((GetMonData(&gPlayerParty[slot], MON_DATA_HP_IV) & 1) << 0)
+        | ((GetMonData(&gPlayerParty[slot], MON_DATA_ATK_IV) & 1) << 1)
+        | ((GetMonData(&gPlayerParty[slot], MON_DATA_DEF_IV) & 1) << 2)
+        | ((GetMonData(&gPlayerParty[slot], MON_DATA_SPEED_IV) & 1) << 3)
+        | ((GetMonData(&gPlayerParty[slot], MON_DATA_SPATK_IV) & 1) << 4)
+        | ((GetMonData(&gPlayerParty[slot], MON_DATA_SPDEF_IV) & 1) << 5);
+
+    u8 type = ((NUMBER_OF_MON_TYPES - 6) * typeBits) / 63 + 2;
+    if (type >= TYPE_MYSTERY)
+        type++;
+
+    StringCopy(sScriptStringVars[stringVarIndex], gTypesInfo[type].name);
+    return FALSE;
+}
+```
+Default GF scripting usage examples:
+```
+special ChoosePartyMon
+waitstate
+gethiddenpowertype STR_VAR_3
+```
+Poryscript usage examples:
+```
+special(ChoosePartyMon)
+waitstate
+gethiddenpowertype(STR_VAR_3)
+```
+
 # More
 
 You can find more on the pret wiki: 
