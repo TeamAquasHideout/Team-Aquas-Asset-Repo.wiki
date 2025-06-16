@@ -9,6 +9,8 @@ Here are some script commands, specials, or macros you may find useful.
 * [Buffer type name](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer-type-name)
 * [Check if a party Pokemon matches the specified type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-if-a-party-pokemon-matches-the-specified-type)
 * [Defeat trainer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#defeat-trainer)
+* [Check item quantity](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-item-quantity)
+* [Remove objects by flag](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#remove-objects-by-flag)
 
 # debugprint
 
@@ -423,6 +425,97 @@ defeattrainer TRAINER_DRAKE
 Poryscript usage example:
 ```
 defeattrainer(TRAINER_DRAKE)
+```
+
+# Check item quantity
+checks how many of the specified item the player has. Stores the value in VAR_0x8005.
+`asm/macros/event.inc`:
+```
+	@ Checks how many of the specified item player has in the bag, and writes the value to VAR_0x8005.
+	.macro checkitemquant itemId:req
+	callnative ScrCmd_checkitemquantity
+	.2byte \itemId
+	.endm
+```
+`src/scrcmd.c`
+```C
+u16 CheckBagItemQuantity(u16 itemId)
+{
+    u8 i;
+    u8 pocket;
+    u16 count = 0;
+
+    if (GetItemPocket(itemId) == 0)
+        return FALSE;
+
+    pocket = GetItemPocket(itemId) - 1;
+    
+    for (i = 0; i < gBagPockets[pocket].capacity; i++)
+    {
+        if (gBagPockets[pocket].itemSlots[i].itemId == itemId)
+        {
+            u16 quantity = GetBagItemQuantity(&gBagPockets[pocket].itemSlots[i].quantity);
+            count += quantity;
+        }
+    }
+    return count;
+}
+
+bool8 ScrCmd_checkitemquantity(struct ScriptContext *ctx)
+{
+    u16 itemId = VarGet(ScriptReadHalfword(ctx));
+
+    gSpecialVar_0x8005 = CheckBagItemQuantity(itemId);
+    return FALSE;
+}
+```
+Default GF scripting usage examples:
+```
+checkitemquant ITEM_POTION
+```
+Poryscript usage examples:
+```
+checkitemquant(ITEM_POTION)
+```
+
+# Remove objects by flag
+Removes all object from the current map that use the specified flag. Will also set the flag.
+`asm/macros/event.inc`:
+```
+	@ Attempts to remove all objects on the current map with the specified flag.
+	@ Also sets the flag.
+	.macro removeobjectbyflag flag:req
+	callnative ScrCmd_removeobjectbyflag
+	.2byte \flag
+	.endm
+```
+`src/scrcmd.c`
+```C
+bool8 ScrCmd_removeobjectbyflag(struct ScriptContext *ctx)
+{
+    u8 i;
+    u16 flag = ScriptReadHalfword(ctx);
+
+    FlagSet(flag);
+
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        if (gMapHeader.events->objectEvents[i].flagId == flag)
+        {
+            u8 localId = gMapHeader.events->objectEvents[i].localId;
+            RemoveObjectEventByLocalIdAndMap(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+        }
+    }
+    return FALSE;
+}
+```
+Default GF scripting usage examples:
+```
+removeobjectbyflag FLAG_TEMP_1
+```
+Poryscript usage examples:
+```
+removeobjectbyflag(FLAG_TEMP_1)
 ```
 # More
 
