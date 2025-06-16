@@ -12,7 +12,7 @@ Here are some script commands, specials, or macros you may find useful.
 * [Check item quantity](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-item-quantity)
 * [Remove objects by flag](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#remove-objects-by-flag)
 * [Set player party level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#set-player-party-level)
-* [Check Pokemon's level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemon's-level)
+* [Check Pokemon's level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-level)
 
 # debugprint
 
