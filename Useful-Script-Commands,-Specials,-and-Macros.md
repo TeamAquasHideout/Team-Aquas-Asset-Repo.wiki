@@ -173,6 +173,7 @@ static void CreateBoxEgg(struct BoxPokemon *mon, u16 species)
 
 # Warp hole with coordinates 
 Normally the `warphole` script macro warps the player to the same coordinates that they started with. This macro will let you customize the coordinates the player falls to.
+
 `asm/macros/event.inc`:
 ```
 	@ Warps the player to the specified map and plays a falling animation.
@@ -210,6 +211,7 @@ warpholexy(MAP_UNDERGROUND_RUINS, 24, 63)
 
 # Check player party for specific Pokemon 
 Checks if the player has a Pokemon that matches the given species. Can check either lead mon or the entire party. VAR_RESULT is set to TRUE/FALSE depending on if the species is found, and VAR_0x8000 is set to the slot the Pokemon was found in.
+
 `asm/macros/event.inc`:
 ```
 	@ Checks the player's party for the specified species.
@@ -255,7 +257,8 @@ checkpartymon(SPECIES_RAICHU, TRUE)     // Only checks if the lead mon is a Raic
 ```
 
 # Buffer type name
-can be used to buffer a specified type name into a string variable. 
+can be used to buffer a specified type name into a string variable.
+
 `asm/macros/event.inc`:
 ```
 	@ buffers the name of the type to the specified string variable.
@@ -287,6 +290,7 @@ buffertypename(STR_VAR_1, TYPE_ELECTRIC)     // Makes {STR_VAR_1} print as `Elec
 
 # Check if a party Pokemon matches the specified type
 Checks if a Pokemon of the specified type is in the party. Sets VAR_RESULT as TRUE/FALSE and VAR_0x8000 to the party slot of the matching Pokemon (or to PARTY_SIZE if no Pokemon match)
+
 `asm/macros/event.inc`:
 ```
 	@ Checks if a Pokemon of the specified type is in the party.
@@ -336,6 +340,7 @@ istypeinparty(TYPE_FIRE)     // Checks if a Pokemon in the player's party matche
 * Note: Mainly for debugging
 
 This macro will instantly set the trainer as defeated, and award money and exp candy based on the trainer's team (assuming they haven't been beaten already). Do note that the calculations are very basic and do not include any experience boosts (traded mon, lucky egg etc.), money boosts (amulet coin), and does not take into calculation gen 5+ exp scaling based on the player's party's level.
+
 `asm/macros/event.inc`:
 ```
 	@ set trainer defeated and give winning money and exp
@@ -431,6 +436,7 @@ defeattrainer(TRAINER_DRAKE)
 
 # Check item quantity
 checks how many of the specified item the player has. Stores the value in VAR_0x8005.
+
 `asm/macros/event.inc`:
 ```
 	@ Checks how many of the specified item player has in the bag, and writes the value to VAR_0x8005.
@@ -482,6 +488,7 @@ checkitemquant(ITEM_POTION)
 
 # Remove objects by flag
 Removes all object from the current map that use the specified flag. Will also set the flag.
+
 `asm/macros/event.inc`:
 ```
 	@ Attempts to remove all objects on the current map with the specified flag.
@@ -522,6 +529,7 @@ removeobjectbyflag(FLAG_TEMP_1)
 
 # Set player party level
 Sets the entire player party to the specified level. Does not evolve Pokemon or grant them moves. Potentially useful for testing.
+
 `asm/macros/event.inc`:
 ```
 	@ Sets the player's entire party to specified level
@@ -558,6 +566,7 @@ setpartylevel(40)     // Sets the player's entire team to level 40.
 
 # Check Pokemon's level
 Check the level of a selected Pokemon, and set VAR_RESULT to TRUE if the Pokemon is equal or higher level than the specified level. Also records the level in VAR_0x8000. Use in combination with a special like `ChoosePartyMon`
+
 `asm/macros/event.inc`:
 ```
 	@ Checks if the chosen Pokemon matches the required level.
