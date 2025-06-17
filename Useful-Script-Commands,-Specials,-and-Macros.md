@@ -449,33 +449,11 @@ checks how many of the specified item the player has. Stores the value in VAR_0x
 ```
 `src/scrcmd.c`
 ```C
-u16 CheckBagItemQuantity(u16 itemId)
-{
-    u8 i;
-    u8 pocket;
-    u16 count = 0;
-
-    if (GetItemPocket(itemId) == 0)
-        return FALSE;
-
-    pocket = GetItemPocket(itemId) - 1;
-    
-    for (i = 0; i < gBagPockets[pocket].capacity; i++)
-    {
-        if (gBagPockets[pocket].itemSlots[i].itemId == itemId)
-        {
-            u16 quantity = GetBagItemQuantity(&gBagPockets[pocket].itemSlots[i].quantity);
-            count += quantity;
-        }
-    }
-    return count;
-}
-
 bool8 ScrCmd_checkitemquantity(struct ScriptContext *ctx)
 {
     u16 itemId = VarGet(ScriptReadHalfword(ctx));
 
-    gSpecialVar_0x8005 = CheckBagItemQuantity(itemId);
+    gSpecialVar_0x8005 = CountTotalItemQuantityInBag(itemId);
     return FALSE;
 }
 ```
