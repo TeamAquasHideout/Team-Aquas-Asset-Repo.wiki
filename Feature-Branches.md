@@ -132,13 +132,13 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Zetraphes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Zetraphes)
   * [Pokémon Randomizer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#randomizer)
-  * [Mid-battle Evolution](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mid-battle-evolutions)
+  * [Mid-battle Evolution](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#`mid-battle-evolutions`)
 
 - [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
   * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Expansion-Compatible_Game_Corner_Expansion)
 
-- [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#FosterProgramming)
-  * [Shake Movement Actions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#movement_action_shake)
+- [**Jamie Foster**]
+  * [Shake Movement Actions]
 
 # Other branches to check!
 
@@ -986,6 +986,8 @@ This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyop
 ![GameCornerBlackJack](https://github.com/user-attachments/assets/9c2796b1-20bd-4eac-ad04-cb0d516a1d12) ![GameCornerBlockStack](https://github.com/user-attachments/assets/236cc16b-0873-46af-80e9-477844cc5771)
 ![GameCornerDerby](https://github.com/user-attachments/assets/e65e4c11-aec2-416d-8c0e-67dd8fb0f343) ![GameCornerDropBall](https://github.com/user-attachments/assets/d5b11009-a191-4818-a66b-f5be75ab7e7f)
 ![GameCornerFlapBird](https://github.com/user-attachments/assets/274ae4a9-c734-4d2b-946b-865c18c8dc3b) ![GameCornerGacha](https://github.com/user-attachments/assets/5f38eb4e-60f7-41b7-85b0-defbda1e0dfb)
+
+***
 
 ## Jamie Foster
 GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
