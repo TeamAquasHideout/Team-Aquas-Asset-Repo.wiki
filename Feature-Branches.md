@@ -984,4 +984,10 @@ This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyop
 ![GameCornerDerby](https://github.com/user-attachments/assets/e65e4c11-aec2-416d-8c0e-67dd8fb0f343) ![GameCornerDropBall](https://github.com/user-attachments/assets/d5b11009-a191-4818-a66b-f5be75ab7e7f)
 ![GameCornerFlapBird](https://github.com/user-attachments/assets/274ae4a9-c734-4d2b-946b-865c18c8dc3b) ![GameCornerGacha](https://github.com/user-attachments/assets/5f38eb4e-60f7-41b7-85b0-defbda1e0dfb)
 
+## Jamie Foster
+GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
+
+### [Shake Movement Actions](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_action_shake)
+
+This adds two new movement actions: shake_horizontal and shake_vertical that will oscillate an object event sprite for 32 frames
 ***
