@@ -137,8 +137,8 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
   * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Expansion-Compatible_Game_Corner_Expansion)
 
-- [**Jamie Foster**]
-  * [Shake Movement Actions]
+- [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
+  * [Shake Movement Actions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shake_Movement_Actions)
 
 # Other branches to check!
 
@@ -989,10 +989,10 @@ This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyop
 
 ***
 
-## Jamie Foster
+## Jamie Foster<a name="Jamie_Foster">
 GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
 
-### [Shake Movement Actions](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_action_shake)
+### [Shake Movement Actions](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_action_shake)<a name="Shake_Movement _Actions">
 
 This adds two new movement actions: shake_horizontal and shake_vertical that will oscillate an object event sprite for 32 frames
 ***
