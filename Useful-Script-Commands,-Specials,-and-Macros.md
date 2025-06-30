@@ -173,6 +173,7 @@ static void CreateBoxEgg(struct BoxPokemon *mon, u16 species)
 ```
 
 # Warp hole with coordinates 
+
 Normally the `warphole` script macro warps the player to the same coordinates that they started with. This macro will let you customize the coordinates the player falls to.
 
 `asm/macros/event.inc`:
@@ -185,6 +186,8 @@ Normally the `warphole` script macro warps the player to the same coordinates th
 	formatwarp \map, \a, \b, \c
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_warpholexy` with `.byte SCR_OP_WARPHOLEXY`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_WARPHOLEXY    ScrCmd_warpholexy` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 bool8 ScrCmd_warpholexy(struct ScriptContext *ctx)
@@ -224,6 +227,8 @@ Checks if the player has a Pokemon that matches the given species. Can check eit
 	.byte \leadmononly
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_checkpartymon` with `.byte SCR_OP_CHECKPARTYMON`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_CHECKPARTYMON    ScrCmd_checkpartymon` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 bool8 ScrCmd_checkpartymon(struct ScriptContext *ctx)
@@ -269,6 +274,8 @@ can be used to buffer a specified type name into a string variable.
 	.2byte \type
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_buffertypename` with `.byte SCR_OP_BUFFERTYPENAME`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_BUFFERTYPENAME    ScrCmd_buffertypename` to the bottom of the list.
+
 `src/scrcmd.c`
 * Note: add `#include "battle_main.h"` somewhere at the top of the file.
 ```C
@@ -302,6 +309,8 @@ Checks if a Pokemon of the specified type is in the party. Sets VAR_RESULT as TR
 	.2byte \type
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_IsTypeInParty` with `.byte SCR_OP_ISTYPEINPARTY`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_ISTYPEINPARTY    ScrCmd_IsTypeInParty` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 bool8 ScrCmd_IsTypeInParty(struct ScriptContext *ctx)
@@ -351,6 +360,8 @@ This macro will instantly set the trainer as defeated, and award money and exp c
 	.2byte \trainer
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_DefeatTrainer` with `.byte SCR_OP_DEFEATTRAINER`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_DEFEATTRAINER    ScrCmd_DefeatTrainer` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 #define XL_CANDY_EXP    30000
@@ -447,6 +458,8 @@ checks how many of the specified item the player has. Stores the value in VAR_0x
 	.2byte \itemId
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_checkitemquantity` with `.byte SCR_OP_CHECKITEMQUANT`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_CHECKITEMQUANT    ScrCmd_checkitemquantity` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 bool8 ScrCmd_checkitemquantity(struct ScriptContext *ctx)
@@ -478,6 +491,8 @@ Removes all object from the current map that use the specified flag. Will also s
 	.2byte \flag
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_removeobjectbyflag` with `.byte SCR_OP_REMOVEOBJECTBYFLAG`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_REMOVEOBJECTBYFLAG    ScrCmd_removeobjectbyflag` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 bool8 ScrCmd_removeobjectbyflag(struct ScriptContext *ctx)
@@ -518,6 +533,8 @@ Sets the entire player party to the specified level. Does not evolve Pokemon or 
 	.2byte \level
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_setpartylevel` with `.byte SCR_OP_SETPARTYLEVEL`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_SETPARTYLEVEL    ScrCmd_setpartylevel` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 void ScrCmd_setpartylevel(struct ScriptContext *ctx)
@@ -558,6 +575,8 @@ Check the level of a selected Pokemon, and set VAR_RESULT to TRUE if the Pokemon
 	.2byte \level
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_checkmonlevel` with `.byte SCR_OP_CHECKMONLEVEL`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_CHECKMONLEVEL    ScrCmd_checkmonlevel` to the bottom of the list.
+
 `src/scrcmd.c`
 ```C
 void ScrCmd_checkmonlevel(struct ScriptContext *ctx)
@@ -607,6 +626,8 @@ Checks the selected Pokemon's Hidden Power type and stores its value to VAR_0x80
 	stringvar \stringVarId
 	.endm
 ```
+* Note: Written for Pokeemerald-expansion. Vanilla emerald doesn't have support for callnatives, so an entry in the `gScriptCmdTable` is required. replace `callnative ScrCmd_gethiddenpowertype` with `.byte SCR_OP_GETHIDDENPOWERTYPE`and in `data/script_cmd_table.inc`, add `script_cmd_table_entry SCR_OP_GETHIDDENPOWERTYPE    ScrCmd_gethiddenpowertype` to the bottom of the list.
+
 `src/scrcmd.c`
 * Note: add `#include "battle_main.h"` somewhere at the top of the file.
 ```C
