@@ -1007,6 +1007,7 @@ GitHub repo: https://github.com/prof-harpe/pokeemerald-expansion
 ### [Decapitalized](https://github.com/prof-harpe/pokeemerald-expansion/tree/Decapitalized)
 
 This fully decapitalizes (almost) all text in the game.
+
 ![Decapitalized Move Tutor](https://github.com/user-attachments/assets/5595c40c-f271-41dd-8b3c-4055d0b5585f)
 ![Decapitalized Pokémon Moves](https://github.com/user-attachments/assets/c4671b76-9ac0-40c6-8ce9-264002c7fdb1)
 ![Decapitalized Condition](https://github.com/user-attachments/assets/184ab15a-1679-49ec-b682-0ec4cde2fc9c)
