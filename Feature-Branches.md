@@ -697,6 +697,7 @@ GitHub repo: https://github.com/HashtagMarky/pokeemerald
 
 ### [Rotom Phone Start Menu](https://github.com/HashtagMarky/pokeemerald/tree/rotom_start_menu)
 A Rotom Phone (and generic flip phone) start menu in the overworld or full screen. Checkout `rotom_start_menu.h` for information on this branch.
+
 ![rotom_phone](https://github.com/user-attachments/assets/a82246ad-bd72-485e-aea7-0bb67276f6e7)
 ![pokeikigai-0](https://github.com/user-attachments/assets/87fbae83-6aee-417b-b925-1237f327f670)
 ![pokeikigai-1](https://github.com/user-attachments/assets/5a049344-e112-4ecc-ad79-9d1aa390becb)
