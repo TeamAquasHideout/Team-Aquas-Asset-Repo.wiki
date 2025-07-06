@@ -86,6 +86,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
 
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
+  * [Rotom Phone Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rotom-phone-start-menu)
   * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
   * [Upgradable Fishing Rod](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#upgradable-fishing-rod)
   * [Basic Cutscene Skipping](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#basic-cutscene-skipping)
@@ -693,6 +694,14 @@ Note: The branch already includes default prices for some items/moves from vanil
 
 ## HashtagMarky
 GitHub repo: https://github.com/HashtagMarky/pokeemerald
+
+### [Rotom Phone Start Menu](https://github.com/HashtagMarky/pokeemerald/tree/rotom_start_menu)
+A Rotom Phone (and generic flip phone) start menu in the overworld or full screen. Checkout `rotom_start_menu.h` for information on this branch.
+![rotom_phone](https://github.com/user-attachments/assets/a82246ad-bd72-485e-aea7-0bb67276f6e7)
+![pokeikigai-0](https://github.com/user-attachments/assets/87fbae83-6aee-417b-b925-1237f327f670)
+![pokeikigai-1](https://github.com/user-attachments/assets/5a049344-e112-4ecc-ad79-9d1aa390becb)
+![pokeikigai-2](https://github.com/user-attachments/assets/67af0d62-1999-429a-80a0-29b2d52ea5e1)
+
 
 ### [Ikiagi OW Encounter Tools](https://github.com/HashtagMarky/pokeemerald/tree/ikigai/ow-encounters)
 Checkout the README of [this branch](https://github.com/HashtagMarky/pokeemerald/tree/ikigai/ow-encounters) to find commits and guides on various tools such as the `GetOverworldMonSpecies` function, and the `startoverworldencounter` and `setobjectaswildencounter` macros, designed to help develop you own overworld encounter system.
