@@ -145,7 +145,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
 
 - [**Belle**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
-  * [Quest_Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
+  * [Quest Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
 
 # Other branches to check!
 
@@ -1031,7 +1031,7 @@ This fully decapitalizes (almost) all text in the game.
 ## Belle
 GitHub Repo: https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104
 
-### [Quest_Icon](https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104)
+### [Quest_Icons](https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104)
 
 Quest Icons are here!!
 I implemented quest icon bubbles on top of NPCs for the Unbound Quest Menu.
