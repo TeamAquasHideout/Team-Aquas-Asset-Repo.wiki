@@ -145,7 +145,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
 
 - [**Belle**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
-  * [Quest Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
+  * [Quest_Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
 
 # Other branches to check!
 
