@@ -1031,7 +1031,7 @@ This fully decapitalizes (almost) all text in the game.
 ## Belle
 GitHub Repo: https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104
 
-### [Quest Icon](https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104)<a name="Quest_Icon">
+### [Quest_Icon](https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104)
 
 Quest Icons are here!!
 I implemented quest icon bubbles on top of NPCs for the Unbound Quest Menu.
