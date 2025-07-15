@@ -1039,5 +1039,4 @@ It's implemented by setting the NPC's trainer type to TRAINER_TYPE_QUEST_GIVER a
 The quest bubble stays on top of the NPC until the quest is complete, but making them go away once the quest is started should be a simple change as well.
 Right now the quest bubble stays even through cutscenes as well, so if that's something that people want changed, I can try to implement as well.
 
-https://github.com/user-attachments/assets/797ed712-c901-48ed-94d3-8f0e382728e7
-
+![questicon](https://github.com/user-attachments/assets/2825f746-4c5d-4e06-8851-f188c1596c20)
