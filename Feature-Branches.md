@@ -144,6 +144,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Prof. Harpe**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#prof-harpe)
   * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
 
+- [**Belle**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
+  * [Quest Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1024,3 +1027,17 @@ This fully decapitalizes (almost) all text in the game.
 ![Decapitalized Condition](https://github.com/user-attachments/assets/184ab15a-1679-49ec-b682-0ec4cde2fc9c)
 
 ***
+
+## Belle
+GitHub Repo: https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104
+
+### [Quest Icon](https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104)<a name="Quest_Icon">
+
+Quest Icons are here!!
+I implemented quest icon bubbles on top of NPCs for the Unbound Quest Menu.
+It's implemented by setting the NPC's trainer type to TRAINER_TYPE_QUEST_GIVER and setting a quest_id number (matching your quest) in Porymap's custom attributes option.
+The quest bubble stays on top of the NPC until the quest is complete, but making them go away once the quest is started should be a simple change as well.
+Right now the quest bubble stays even through cutscenes as well, so if that's something that people want changed, I can try to implement as well.
+
+https://github.com/user-attachments/assets/797ed712-c901-48ed-94d3-8f0e382728e7
+
