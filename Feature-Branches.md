@@ -156,7 +156,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [QoL-Field-Moves](https://github.com/PokemonSanFran/pokeemerald/wiki/QoL‐Field‐Moves)
   * [Unbound Quest Menu](https://github.com/PokemonSanFran/pokeemerald/wiki/Unbound-Quest-Menu)
     * There is also an additional tutorial by RubyRaven6 to make the quests dynamically change their description, location, and icon which can be found [here](https://github.com/PokemonSanFran/pokeemerald/pull/6).
-    * There is now a Quest Icon feature by Belle to add quest icon bubbles on top of NPCs that have quests available, which can be found [here](https://github.com/user-attachments/assets/2825f746-4c5d-4e06-8851-f188c1596c20).
+    * There is now a Quest Icon feature by Belle to add quest icon bubbles on top of NPCs that have quests available, which can be found [here](https://github.com/lienne/pokemon-starbound/commit/6fc1ea7046e10402eb068fb338d2076045b8c104).
 
 - [**merrp**](https://github.com/aarant/pokeemerald?tab=readme-ov-file#pokémon-emerald)
   * merrp has branches that include several features all at once. Check their README for details. Followers, dynamic palettes, a day night system, and custom lighting are all available, though you often need to get many of them at once.
