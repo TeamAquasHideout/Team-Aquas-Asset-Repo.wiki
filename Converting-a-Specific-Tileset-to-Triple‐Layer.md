@@ -8,10 +8,13 @@ The tool can be downloaded [here](https://gist.github.com/Ddaretrogamer/7bdb5b98
 
 ## Usage 
 This required python3 so download and install that. Then run the following command from the directory which contains the python script:
-```python3 triple_layer_converter_pointed.py --tsroot <path/to/pokeemerald/data/tilesets>```
-
+```
+python3 triple_layer_converter_pointed.py --tsroot <path/to/pokeemerald/data/tilesets>
+```
 For my ``pokeemerald-expansion`` project located at this path ``/User/Me/Desktop/decomps`` it looks something like this:
-```python3 triple_layer_converter_pointed.py --tsroot User/Me/Desktop/decomps/pokeemerald-expansion/data/tilesets```
+```
+python3 triple_layer_converter_pointed.py --tsroot User/Me/Desktop/decomps/pokeemerald-expansion/data/tilesets
+```
 
 This will list all tilesets in your project and prompt to you enter the one you'd like converted. It will say the name and ``[OK]`` when it's complete
 
