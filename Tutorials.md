@@ -35,7 +35,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Porytiles Automation with Aseprite and Shell Script](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Porytiles-automation-with-Aseprite-CLI-and-Shell-script)
 * [Creating a New Map Preview](https://github.com/Bivurnum/decomps-resources/wiki/Creating-a-New-Map-Preview)
 * [Title Screen Easy Fade Colors](https://github.com/Bivurnum/decomps-resources/wiki/Title-Screen-Easy-Fade-Colors)
-* [Converting a Specific Tileset to Triple-Layer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Converting-a-Specific-Tileset-to-Triple%E2%80%90Layer)
+* [Converting a Specific Tileset to Triple-Layer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Converting-a-Specific-Tileset-to-Triple%E2%80%90Layer) (unsure of how useful this is anymore)
 
 ### Battling
 * [~How To Make A New Move~ [OUTDATED, pre 1.8 expansion]](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/How-To-Make-A-New-Move)
