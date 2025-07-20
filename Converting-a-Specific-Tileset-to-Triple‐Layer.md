@@ -26,5 +26,5 @@ Credit to SBird for his original tool, and Phantonomy for this modification of i
 SBirds tool points to the /data/tilesets directory, and converts all tilesets to triple layer. This tool (which is based on SBird's), is pointed to the same directory, but parses for available tilesets, prints a list of available tilesets, and prompts you to input the tileset you would like converted.
 
 ### What uses does this have?
-You know what.. I don't know because SBird's code has a ``{SKIP}`` for tilesets that are already formatted
+You know what.. I don't know because SBird's code has a ``{SKIP}`` for tilesets that are already formatted meaning it should not overwrite them.
 
