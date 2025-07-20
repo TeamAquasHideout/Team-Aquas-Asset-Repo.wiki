@@ -7,7 +7,7 @@ Read this [pret tutorial](https://github.com/pret/pokeemerald/wiki/Triple-layer-
 The tool can be downloaded [here](https://gist.github.com/Ddaretrogamer/7bdb5b98896fafc496c96795afa6479f).
 
 ## Usage 
-This required python3 so download and install that. Then run the following command:
+This required python3 so download and install that. Then run the following command from the directory which contains the python script:
 ```python3 triple_layer_converter_pointed.py --tsroot <path/to/pokeemerald/data/tilesets>```
 
 For my ``pokeemerald-expansion`` project located at this path ``/User/Me/Desktop/decomps`` it looks something like this:
