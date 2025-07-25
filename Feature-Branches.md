@@ -127,7 +127,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Kaixer)
   * [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#vanilla-summary-screen-expanded)
-  * [Wild Pokemon encounter text changed](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#wild-pokemon-encouter-text-changed)
+  * [Wild Pokemon encounter text changed](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#wild-pokemon-encounter-text-changed)
 
 
 - [**Aichiya**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aichiya)
