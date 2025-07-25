@@ -127,6 +127,8 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Kaixer)
   * [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#vanilla-summary-screen-expanded)
+  * [Wild Pokemon encounter text changed](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kaixer)
+
 
 - [**Aichiya**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aichiya)
   * [B2W2 Music](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#b2w2-music)
@@ -942,6 +944,15 @@ Github repo: https://github.com/KaixerRealNewAcc/pokeemerald-expansion
 ### [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Vanilla-Summary-Screen-Expanded)
 
 _Written for pokeemerald-expansion 1.11.X_
+
+### [Wild Pokemon encounter text changed](https://github.com/KaixerRealNewAcc/dynastic-emerald/tree/Wild-Encounter-Message-Changed)
+
+_Written for pokeemerald-expansion 1.12.X_
+<img width="240" height="160" alt="pokeemerald-5" src="https://github.com/user-attachments/assets/5df1f8d8-b12f-4362-9e00-991d3dfb2f94" />
+<img width="240" height="160" alt="pokeemerald-7" src="https://github.com/user-attachments/assets/6a7423b1-b3e0-4ce1-8743-e7f196286a41" />
+<img width="240" height="160" alt="pokeemerald-4" src="https://github.com/user-attachments/assets/2d27ff31-76e7-4f5e-b50b-274ba72e87fd" />
+
+
 
 ***
 
