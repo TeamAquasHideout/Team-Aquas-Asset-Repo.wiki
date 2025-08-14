@@ -71,7 +71,7 @@ bool8 ScrCmd_debugprint(struct ScriptContext *ctx)
 `asm/macros/event.inc`:
 ```
 	.macro debugprint str:req, numOrVar=65535
-	.byte 0xXY
+	.byte SCR_OP_DEBUGPRINT
 	.4byte \str
 	.2byte \numOrVar
 	.endm
@@ -79,7 +79,7 @@ bool8 ScrCmd_debugprint(struct ScriptContext *ctx)
 
 `data/script_cmd_table.inc`
 ```
-	.4byte ScrCmd_debugprint                        @ 0xXY
+		script_cmd_table_entry SCR_OP_DEBUGPRINT   ScrCmd_debugprint,   requests_effects=1  @ 0xXY
 ```
 
 Like with all new script commands, add the table entry at the end of the list, and match up the byte number after the `@` sign with the value you put next to `.byte` in `event.inc`. `XY` is just a placeholder for that value.
