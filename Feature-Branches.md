@@ -139,7 +139,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
   * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-game-corner-expansion)
-  * [Expansion-Compatible FRLG Item PC, TM Case, & Berry Pouch](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-frlg-item-pc,-tm-case,-&-berry-pouch)
+  * [Expansion-Compatible FRLG Misc Item Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-frlg-misc-item-menus)
 
 - [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
   * [Shake Movement Actions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shake_Movement_Actions)
@@ -1017,7 +1017,7 @@ This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyop
 ![GameCornerDerby](https://github.com/user-attachments/assets/e65e4c11-aec2-416d-8c0e-67dd8fb0f343) ![GameCornerDropBall](https://github.com/user-attachments/assets/d5b11009-a191-4818-a66b-f5be75ab7e7f)
 ![GameCornerFlapBird](https://github.com/user-attachments/assets/274ae4a9-c734-4d2b-946b-865c18c8dc3b) ![GameCornerGacha](https://github.com/user-attachments/assets/5f38eb4e-60f7-41b7-85b0-defbda1e0dfb)
 
-### [Expansion-Compatible FRLG Item PC, TM Case, & Berry Pouch](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/frlg-item-expansion)
+### [Expansion-Compatible FRLG Misc Item Menus](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/frlg-items-expansion)
 
 _Written for pokeemerald-expansion 1.13.X_
 
