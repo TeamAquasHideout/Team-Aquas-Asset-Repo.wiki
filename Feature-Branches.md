@@ -1016,6 +1016,17 @@ This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyop
 ![GameCornerDerby](https://github.com/user-attachments/assets/e65e4c11-aec2-416d-8c0e-67dd8fb0f343) ![GameCornerDropBall](https://github.com/user-attachments/assets/d5b11009-a191-4818-a66b-f5be75ab7e7f)
 ![GameCornerFlapBird](https://github.com/user-attachments/assets/274ae4a9-c734-4d2b-946b-865c18c8dc3b) ![GameCornerGacha](https://github.com/user-attachments/assets/5f38eb4e-60f7-41b7-85b0-defbda1e0dfb)
 
+### [Expansion-compatible FRLG Item PC, TM Case, & Berry Pouch](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/frlg-item-expansion)
+
+_Written for pokeemerald-expansion 1.13.X_
+
+This is a mostly direct port of the Item PC, TM Case, and Berry Pouch from FRLG for pokeemerald-expansion. This also adds support for FRLG descriptions as well for any item, although currently, all berries only have FRLG-like descriptions, and with the exception of the new menus added, the only other place that supports the longer descriptions is the Pokemon Storage PC. A new file to configure the TM Case and Berry Pouch specifically is created as well, within `include/config/frlg_bag.h`.
+
+<img width="240" height="160" alt="pokeemerald-695" src="https://github.com/user-attachments/assets/541cdaf6-4cfc-4be6-8d80-afbf9d9e3764" />
+<img width="240" height="160" alt="pokeemerald-698" src="https://github.com/user-attachments/assets/50a9ddf0-a90e-49d8-a2d9-52c45b49e3e8" />
+<img width="240" height="160" alt="pokeemerald-699" src="https://github.com/user-attachments/assets/ed906c8a-950b-4e05-859b-e53cc8a7f1bd" />
+
+
 ***
 
 ## Jamie Foster<a name="Jamie_Foster">
@@ -1024,7 +1035,6 @@ GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
 ### [Shake Movement Actions](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_action_shake)<a name="Shake_Movement_Actions">
 
 This adds two new movement actions: shake_horizontal and shake_vertical that will oscillate an object event sprite for 32 frames
-
 ***
 
 ## Prof. Harpe
