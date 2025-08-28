@@ -1007,7 +1007,7 @@ This is a port of CtrlFootPrint's [Mid-battle Evolutions](https://github.com/Ctr
 Github repo: https://github.com/agsmgmaster64/worldlinkdeluxe-ame
 ### [Expansion-Compatible_Game_Corner_Expansion](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/gacha-expansion)
 
-_Written for pokeemerald-expansion 1.11.X_
+_Written for pokeemerald-expansion 1.13.X_
 
 This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyopc/pokeemerald-gamecorner-expansion) branch for pokeemerald-expansion. Along with making it compatible for pokeemerald-expansion, this branch also adds in configurations to make it easier to change the associated flags and variables required to make the minigames within this feature branch function properly.
 
