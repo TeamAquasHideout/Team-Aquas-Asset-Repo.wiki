@@ -150,6 +150,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Belle**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
   * [Quest Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
 
+- [**Space Otter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#space-otter)
+  * [Variant Colours](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#variant-colours)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1064,7 +1067,7 @@ Right now the quest bubble stays even through cutscenes as well, so if that's so
 
 ![questicon](https://github.com/user-attachments/assets/2825f746-4c5d-4e06-8851-f188c1596c20)
 
-## SpaceOtter
+## Space Otter
 GitHub Repo: https://github.com/SpaceOtter99/pokeemerald-expansion/tree/colour-variants
 
 ### [Variant Colours](https://github.com/SpaceOtter99/pokeemerald-expansion/tree/colour-variants)
