@@ -1063,3 +1063,17 @@ The quest bubble stays on top of the NPC until the quest is complete, but making
 Right now the quest bubble stays even through cutscenes as well, so if that's something that people want changed, I can try to implement as well.
 
 ![questicon](https://github.com/user-attachments/assets/2825f746-4c5d-4e06-8851-f188c1596c20)
+
+## SpaceOtter
+GitHub Repo: https://github.com/SpaceOtter99/pokeemerald-expansion/tree/colour-variants
+
+### [Variant Colours](https://github.com/SpaceOtter99/pokeemerald-expansion/tree/colour-variants)
+
+Allows for PID-based modifications to sections of a pokemon palette's Hue, Luma & Chroma values per colour to produce variations. Uses a perceptually uniform colour space ([OKLab](https://bottosson.github.io/posts/oklab/)) so that hue modifications stay the same brightness/saturation (luma/chroma). 
+Has a customisable 'default variation' and allows for per-species overrides (up to two palette overrides per species)
+
+More info available on the feature branch page
+
+![variant colours example](https://github.com/SpaceOtter99/pokeemerald-expansion/blob/colour-variants/pokemonVariations2.jpeg)
+
+
