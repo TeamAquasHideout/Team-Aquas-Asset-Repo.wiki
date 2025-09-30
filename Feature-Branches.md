@@ -142,7 +142,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Expansion-Compatible FRLG Misc Item Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-frlg-misc-item-menus)
 
 - [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
-  * [Shake Movement Actions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shake_Movement_Actions)
+  * [Jamie's Movement Pack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Movement_Pack)
 
 - [**Prof. Harpe**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#prof-harpe)
   * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
@@ -1036,9 +1036,13 @@ This is a mostly direct port of the Item PC, TM Case, and Berry Pouch from FRLG 
 ## Jamie Foster<a name="Jamie_Foster">
 GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
 
-### [Shake Movement Actions](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_action_shake)<a name="Shake_Movement_Actions">
+### [Jamie's Movement Pack](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_pack)<a name="Jamie_Movement_Pack">
 
-This adds two new movement actions: shake_horizontal and shake_vertical that will oscillate an object event sprite for 32 frames
+A feature branch that new movements actions to object events, currently features:
+* shake_horizontal and shake_vertical that will oscillate an object event sprite for 32 frames
+* quarter_step_DIR that allows an object to move its sprite a quarter of a tile
+
+More details in the branch README
 ***
 
 ## Prof. Harpe
