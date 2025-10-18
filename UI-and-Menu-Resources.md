@@ -30,12 +30,12 @@ Callbacks and Tasks:
 Tiles, tilemaps, charblocks, screenblocks:
  * https://www.coranac.com/tonc/text/objbg.htm
  * https://www.coranac.com/tonc/text/regbg.htm
- * https://ianfinlayson.net/class/cpsc305/notes/13-tiles <--- this is a highly recommended resource
+ * https://ianfinlayson.net/gba/05-tiles.html <--- this is a highly recommended resource
 * https://www.coranac.com/tonc/text/tte.htm#sec-chr
 
 GBA graphics basics:
  * https://www.coranac.com/tonc/text/video.htm
- * https://ianfinlayson.net/class/cpsc305/notes/06-gba1
+ * https://ianfinlayson.net/class/cpsc305/notes/07-gba1
 
 GBA Memory Layout:
  * https://www.coranac.com/tonc/text/hardware.htm#sec-memory
@@ -43,7 +43,7 @@ GBA Memory Layout:
 
 DMA (Direct Memory Access):
  * https://www.coranac.com/tonc/text/dma.htm
- * https://ianfinlayson.net/class/cpsc305/notes/14-memory
+ * https://ianfinlayson.net/class/cpsc305/notes/13-memory
 
 General Resources:
  * TONC GBA tutorial: https://www.coranac.com/tonc/text/toc.htm
