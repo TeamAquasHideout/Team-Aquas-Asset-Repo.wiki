@@ -153,6 +153,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Space Otter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#space-otter)
   * [Variant Colours](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#variant-colours)
 
+- [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
+  * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1083,4 +1086,13 @@ More info available on the feature branch page
 
 ![variant colours example](https://github.com/SpaceOtter99/pokeemerald-expansion/blob/colour-variants/pokemonVariations2.jpeg)
 
+## Montblanc
+GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
+
+### [SwSh Summary Screen](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Summary-Screen)
+![swsh_summary_screen_demo_1](https://github.com/user-attachments/assets/8ce7a0c8-90bc-4d58-a233-f4a4594c2c3c)
+![swsh_summary_screen_demo_2](https://github.com/user-attachments/assets/d27495e8-df34-401d-8a16-803cc571c781)
+![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
+
+This is a demake of the summary screen from Pokemon Sword and Shield.
 
