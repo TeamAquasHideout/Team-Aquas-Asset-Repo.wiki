@@ -156,6 +156,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
 
+- **Shachar700**
+  * Mid-battle Evolution
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1007,6 +1010,14 @@ _Written for pokeemerald-expansion 1.11.X_
 This is a port of CtrlFootPrint's [Mid-battle Evolutions](https://github.com/CtrlFootPrint/pokeemerald/tree/MidBattleEvo) branch for pokeemerald-expansion. See [original post](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10464666) for more details.
 
 ![Mid-battle Evolution](https://github.com/user-attachments/assets/912d2623-79b8-437e-9137-1f009d6af027)
+
+## Shachar700
+
+### [Mid-battle Evolutions](https://github.com/shachar700/pokeemerald-fork/tree/rhh-13.2-midBattleEvo)
+
+_Updated for pokeemerald-expansion 1.13.2_
+
+[Compare changes](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.13.2...shachar700:pokeemerald-fork:rhh-13.2-midBattleEvo)
 
 ***
 
