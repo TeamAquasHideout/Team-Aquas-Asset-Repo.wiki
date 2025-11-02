@@ -77,6 +77,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Graion Dilach**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#graion-dilach)
   * [Apricorn Trees](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#apricorn-trees)
+  * [Dynamic Level Scaling](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-level-scaling)
 
 - [**AlexOn1ne**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#alexon1ine)
   * [Rogue Battle Speed Up](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rogue-battle-speed-up)
@@ -631,11 +632,15 @@ GitHub repo: https://github.com/GraionDilach/spinarakgreen
 
 ### [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) 
 
-A branch based on pokeeemerald-expansion 1.8.2 and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
+A branch based on pokeemerald-expansion 1.8.2 and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
 
 [See here for detailed documentation.](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
 
 ![apricot_tree](https://github.com/GraionDilach/spinarakgreen/assets/1136302/0f0c3f8c-1130-42f2-9f3c-8a31d6bcf98a)
+
+### [Dynamic Level Scaling](https://github.com/GraionDilach/spinarakgreen/tree/dynamic-scaling-on-113)
+
+A branch based almost on pokeemerald-expansion 1.13.3 to implement level scaling on casual wild encounters, DexNav encounters and enemy trainer battles. It was written with my own scenario in mind however, so I advise you that instead of casually merging the branch as is, implement the commits step-by-step [using the concept documentation](https://github.com/GraionDilach/spinarakgreen/wiki/Dynamic-level-scaling-(pokeemerald%E2%80%90expansion)).
 
 ***
 
