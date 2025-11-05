@@ -159,6 +159,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - **Shachar700**
   * Mid-battle Evolution
+  * Berry Crush Solo
 
 # Other branches to check!
 
@@ -1023,6 +1024,12 @@ This is a port of CtrlFootPrint's [Mid-battle Evolutions](https://github.com/Ctr
 _Updated for pokeemerald-expansion 1.13.2_
 
 [Compare changes](https://github.com/rh-hideout/pokeemerald-expansion/compare/expansion/1.13.2...shachar700:pokeemerald-fork:rhh-13.2-midBattleEvo)
+
+### [Berry Crush Solo](https://github.com/shachar700/pokeemerald-fork/tree/berrycrush)
+
+Credit goes to [Zatsu/Verdant's branch](https://github.com/fakuzatsu/verdant/tree/berrycrush) for the implementation.\
+I cleaned the branch from other changes and switched the activation from Debug Menu to an NPC in Mauville City Pokemon Center F2.\
+It should work on pret and rhh's pokemerald-expansion.
 
 ***
 
