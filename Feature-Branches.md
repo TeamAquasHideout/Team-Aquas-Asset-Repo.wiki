@@ -161,6 +161,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * Mid-battle Evolution
   * Berry Crush Solo
 
+- [**KittyPBoxx**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KittyPBoxx)
+  * [Alpha Blended Maps](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#alpha-blended-maps)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1118,4 +1121,33 @@ GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
 ![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
 This is a demake of the summary screen from Pokemon Sword and Shield.
+
+## KittyPBoxx
+GitHub Repo: https://github.com/KittyPBoxx/pokeemerald/
+
+### [Alpha Blended Maps](https://github.com/KittyPBoxx/pokeemerald/tree/alpha-blended-top-layer-maps)
+
+Allows using the top metatile layer for transparent lighting without having to create lots of unique tiles by adding some config to the map.json. 
+
+- Tools are included to make it easier to draw/visualise overlays and auto generate the config. 
+- Custom elevation rules can be used on maps with overlays so the player can still appear below tiles. 
+- The system can programatically draw tiles using lower layers making it easier to reuse tilesets between maps with and without overlays
+
+Example json config:
+```
+"overlay": {
+  "initial_eva": 4,
+  "initial_evb": 15,
+  "tiles": [
+    {
+      "top_tile_id": 575,
+      "x": 11,
+      "y": 11
+    }
+  ]
+}
+```  
+An in depth guide can be found [here.](https://github.com/KittyPBoxx/pokeemerald/wiki/Transparent-Overlays-in-Maps)
+
+<img width="240" height="188" alt="blend_example_tool" src="https://github.com/user-attachments/assets/ccbbf7a0-63b4-42b7-b7ef-bc2cfc95b1d7" /> ![blend_example2](https://github.com/user-attachments/assets/3483c4ff-95fc-47fb-a8ba-d657fc17c966)
 
