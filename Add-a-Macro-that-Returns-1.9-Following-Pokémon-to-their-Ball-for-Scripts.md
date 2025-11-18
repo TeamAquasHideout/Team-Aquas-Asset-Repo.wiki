@@ -1,3 +1,8 @@
+> [!NOTE]
+> This tutorial is outdated. A similar functionality is now already included in expansion.
+
+~ ~ ~
+
 _created by Bivurnum_  
 _works with pokeemerald-expansion 1.9.0+_
 
