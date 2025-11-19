@@ -636,6 +636,8 @@ GitHub repo: https://github.com/GraionDilach/spinarakgreen
 
 ### [Apricorn Trees](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees) 
 
+_An updated version of this branch is merged into pokeemerald-expansion 1.14._
+
 A branch based on pokeemerald-expansion 1.8.2 and ghoulslash's expanded-overworlds branch to implement the GSC apricorn tree functionality. Includes support for easily adding new apricorns and ghoulslash's Item Description popup branch.
 
 [See here for detailed documentation.](https://github.com/GraionDilach/spinarakgreen/wiki/Apricorn-Trees-(pokeemerald%E2%80%90expansion))
