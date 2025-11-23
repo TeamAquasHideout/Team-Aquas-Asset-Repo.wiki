@@ -20,8 +20,8 @@ In `include/constants/event_object_movement.h`, add a new movement type, remembe
 Then, head to somewhere in `include/event_object_movement.h` and add in these two declarations. Feel free to add them in individually with the movement type and movement step declarations respectively.
 ```diff
 + void MovementType_WanderInGrass(struct Sprite *);
-+ u8 MovementType_WanderInWater_Step4(struct ObjectEvent *, struct Sprite *);
-+ void MovementType_WanderInGrass(struct Sprite *);
++ u8 MovementType_WanderInGrass_Step4(struct ObjectEvent *, struct Sprite *);
++ void MovementType_WanderInWater(struct Sprite *);
 + u8 MovementType_WanderInWater_Step4(struct ObjectEvent *, struct Sprite *);
 ```
 
