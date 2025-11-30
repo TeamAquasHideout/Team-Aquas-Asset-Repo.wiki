@@ -1153,3 +1153,34 @@ An in depth guide can be found [here.](https://github.com/KittyPBoxx/pokeemerald
 
 <img width="240" height="188" alt="blend_example_tool" src="https://github.com/user-attachments/assets/ccbbf7a0-63b4-42b7-b7ef-bc2cfc95b1d7" /> ![blend_example2](https://github.com/user-attachments/assets/3483c4ff-95fc-47fb-a8ba-d657fc17c966)
 
+## fisham
+
+GitHub Repo: https://github.com/fisham-org/pokeemerald-expansion-features
+
+### [Battle Mode Toggle](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Battle-Mode-Toggle)
+
+Adds a "Battle Mode" setting to the options menu that gives players control over the format of trainer battles. Players can force all trainer battles to be singles, force them to be doubles, or use 'mixed' mode (the existing trainer configuration to determine whether a fight is singles or doubles).
+
+https://github.com/user-attachments/assets/aab00117-76d9-452c-833f-53b02d117e46
+
+### [Level Scaling](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Level-Scaling)
+
+A flexible, opt-out level scaling system that automatically adjusts trainer and wild Pokémon levels based on player progression while managing evolution stages to prevent illegal Pokémon appearances.
+
+https://github.com/user-attachments/assets/1c076838-08cd-4ace-9c16-3f2a430e39e8
+
+https://github.com/user-attachments/assets/44f0ad44-19b6-4558-a716-29826319af30
+
+e.g. Victory Road with rules enforcing wild Pokemon & trainer levels, scaled down (party with average level ~25) and scaled up (party with average level 100)
+
+### [Modern QoL Field Moves](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Modern-QoL-Field-Moves)
+
+Modernizes the field move system by allowing Pokemon who can learn an HM move to use it once it has been unlocked (i.e. by receiving a gym badge as defined in `field_move.c`), as well as introducing key items that allow players to use field moves (Cut, Fly, Surf, Strength, Flash, Rock Smash, Waterfall, and Dive) without needing Pokemon that know these moves.
+
+https://github.com/user-attachments/assets/576bf38e-5397-46fe-b1b6-661f77715320
+
+https://github.com/user-attachments/assets/0d32b5ff-8b6d-4fc2-8513-02dc349d5a6c
+
+### [Select Pokemon for Battle](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Select-Pokemon-for-Battle)
+
+Adds the ability to create trainer battles where the player must select a limited number of Pokemon from their party before battle begins, saving the player's party before the battle and restoring it after, while retaining any changes to Pokemon during the battle (e.g. experience, level ups, evolutions)
