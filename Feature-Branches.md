@@ -164,6 +164,12 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**KittyPBoxx**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KittyPBoxx)
   * [Alpha Blended Maps](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#alpha-blended-maps)
 
+- [**fisham33**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fisham33)
+  * [Battle Mode Toggle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Battle-Mode-Toggle)
+  * [Level Scaling](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Level-Scaling)
+  * [Modern QoL Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Modern-QoL-Field-Moves)
+  * [Select Pokemon for Battle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1153,7 +1159,7 @@ An in depth guide can be found [here.](https://github.com/KittyPBoxx/pokeemerald
 
 <img width="240" height="188" alt="blend_example_tool" src="https://github.com/user-attachments/assets/ccbbf7a0-63b4-42b7-b7ef-bc2cfc95b1d7" /> ![blend_example2](https://github.com/user-attachments/assets/3483c4ff-95fc-47fb-a8ba-d657fc17c966)
 
-## fisham
+## fisham33
 
 GitHub Repo: https://github.com/fisham-org/pokeemerald-expansion-features
 
@@ -1184,3 +1190,5 @@ https://github.com/user-attachments/assets/0d32b5ff-8b6d-4fc2-8513-02dc349d5a6c
 ### [Select Pokemon for Battle](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Select-Pokemon-for-Battle)
 
 Adds the ability to create trainer battles where the player must select a limited number of Pokemon from their party before battle begins, saving the player's party before the battle and restoring it after, while retaining any changes to Pokemon during the battle (e.g. experience, level ups, evolutions)
+
+https://github.com/user-attachments/assets/123de86a-a446-4b71-bf7b-8c62bb1c2afd
