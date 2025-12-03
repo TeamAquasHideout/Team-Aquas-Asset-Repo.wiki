@@ -170,6 +170,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Modern QoL Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Modern-QoL-Field-Moves)
   * [Select Pokemon for Battle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
 
+- [**Estellar**](https://github.com/estellarc/pokeemerald)
+  * [Path Finder](https://github.com/estellarc/pokeemerald/tree/feature/pathfinder)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1192,3 +1195,16 @@ https://github.com/user-attachments/assets/0d32b5ff-8b6d-4fc2-8513-02dc349d5a6c
 Adds the ability to create trainer battles where the player must select a limited number of Pokemon from their party before battle begins, saving the player's party before the battle and restoring it after, while retaining any changes to Pokemon during the battle (e.g. experience, level ups, evolutions)
 
 https://github.com/user-attachments/assets/123de86a-a446-4b71-bf7b-8c62bb1c2afd
+
+## Estellar
+GitHub Repo: https://github.com/estellarc/pokeemerald
+
+### [Path Finder](https://github.com/estellarc/pokeemerald/tree/feature/pathfinder)
+_Written for pokeemerald-expansion 1.13.X_
+
+Adds the `moveobjecttocoords` scripting macro, for generating movement scripts, achieved by using the Weighted A* Algorithm. See the README.md in the branch for more detail.
+
+![pathfinder_demo_1](https://github.com/user-attachments/assets/5dcc3934-7a89-4ee8-a6d3-0029206584c4)
+![pathfinder_demo_2](https://github.com/user-attachments/assets/e1f1c3fc-8de1-41a5-9f92-6fa3267f8633)
+![pathfinder_demo_3](https://github.com/user-attachments/assets/436fcf0d-39b6-4832-9593-e964c0303ba6)
+
