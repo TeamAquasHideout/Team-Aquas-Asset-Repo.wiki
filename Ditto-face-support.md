@@ -8,10 +8,10 @@ Should be compatible with version 1.11 once it releases.
 
 - Adds new fields to `gSpeciesInfo` to add support for Ditto-specific graphics for each species.
 - Updated Pokémon Sprite Visualizer to check Ditto sprites (cycle with Select along gender differences)
-- Included examples of the Bulbasaur, Doduo, Growlithe lines :)
+- Included examples of the Bulbasaur, Doduo, Growlithe, Clefairy lines :)
 - Notes:
   - There's no current support for gender-specific Ditto versions.
   - This applies to all transformed mon, not just Ditto.
 
 Link to branch:
-https://github.com/AsparagusEduardo/pokeemerald/tree/_feature/TAAR/dittoSprites
+https://github.com/TeamAquasHideout/pokeemerald/tree/AparagusEduardo/ditto
