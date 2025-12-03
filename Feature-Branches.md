@@ -170,8 +170,8 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Modern QoL Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Modern-QoL-Field-Moves)
   * [Select Pokemon for Battle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
 
-- [**Estellar**](https://github.com/estellarc/pokeemerald)
-  * [Path Finder](https://github.com/estellarc/pokeemerald/tree/feature/pathfinder)
+- [**Estellar**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#estellar)
+  * [Path Finder](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#path-finder)
 
 # Other branches to check!
 
