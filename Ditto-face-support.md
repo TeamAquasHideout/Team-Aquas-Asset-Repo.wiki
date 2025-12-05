@@ -14,4 +14,4 @@ Compatible with Expansion 1.14.1.
   - This applies to all transformed mon, not just Ditto.
 
 Link to branch:
-https://github.com/TeamAquasHideout/pokeemerald/tree/AparagusEduardo/ditto
+https://github.com/TeamAquasHideout/pokeemerald/tree/AsparagusEduardo/ditto
