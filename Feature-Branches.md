@@ -156,6 +156,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
+  * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
 
 - **Shachar700**
   * Mid-battle Evolution
@@ -1132,6 +1133,11 @@ GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
 ![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
 This is a demake of the summary screen from Pokemon Sword and Shield.
+
+### [SwSh Message Box](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_message_box)
+![swsh_message_box_demo](https://github.com/user-attachments/assets/5f6d4190-7329-4932-bfa7-39f00b527e54)
+
+Requires expansion 1.14.0. For name box usage, see [mudskipper's tutorial](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/docs/tutorials/how_to_namebox.md).
 
 ## KittyPBoxx
 GitHub Repo: https://github.com/KittyPBoxx/pokeemerald/
