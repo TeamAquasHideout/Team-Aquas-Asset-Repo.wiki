@@ -158,9 +158,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
   * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
 
-- **Shachar700**
-  * Mid-battle Evolution
-  * Berry Crush Solo
+- [**Shachar700**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shachar700)
+  * [Mid-battle Evolution](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mid-battle-evolutions-1)
+  * [Berry Crush Solo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mid-battle-evolutions-1)
 
 - [**KittyPBoxx**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KittyPBoxx)
   * [Alpha Blended Maps](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#alpha-blended-maps)
