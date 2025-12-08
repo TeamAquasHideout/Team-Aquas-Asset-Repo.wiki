@@ -171,7 +171,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Modern QoL Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Modern-QoL-Field-Moves)
   * [Select Pokemon for Battle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
 
-- [**Estellar**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#estellar)
+- [**EstellarCheese**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#estellarcheese)
   * [Path Finder](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#path-finder)
 
 # Other branches to check!
@@ -1202,7 +1202,7 @@ Adds the ability to create trainer battles where the player must select a limite
 
 https://github.com/user-attachments/assets/123de86a-a446-4b71-bf7b-8c62bb1c2afd
 
-## Estellar
+## EstellarCheese
 GitHub Repo: https://github.com/estellarc/pokeemerald
 
 ### [Path Finder](https://github.com/estellarc/pokeemerald/tree/feature/pathfinder)
