@@ -45,6 +45,8 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
   * [Move Relearner](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#move-relearner)
   * [Givemon Competitive Sets](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#givemon-competitive-sets)
+  * [Camomons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#camomons)
+  * [Scalemons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#scalemons)
 
 - [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
   * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
@@ -327,6 +329,9 @@ Github Repo: https://github.com/PCG06/pokeemerald
 
 ### [Move Relearner](https://github.com/PCG06/pokeemerald/tree/move_relearner)
 
+**This branch has been merged into pokeemerald-expansion since 1.14, it is suggested to use that over this.  
+For an older project, consider manually implementing that: [#8040](https://github.com/rh-hideout/pokeemerald-expansion/pull/8040)**
+
 _Written only for pokeemerald-expansion 1.11.X_
 
 Expands the move relearner to teach Egg, TM and Tutor moves.
@@ -339,12 +344,29 @@ Also comes with a lot of configurations!
 
 ### [Givemon Competitive Sets](https://github.com/PCG06/pokeemerald/tree/givemon_sets)
 
-_Written only for pokeemerald-expansion 1.11.X_
+_Written only for pokeemerald-expansion 1.14.X_
 
 Adds a customized `givemon` macro to give the player pre-built competitive sets.  
 Sets are imcomplete! Feel free to reach out on discord to help!
 
 ![givecustomizedmon](https://github.com/user-attachments/assets/194296a0-17bc-435b-bc1b-e2376258f109)
+
+### [Camomons](https://github.com/PCG06/pokeemerald/tree/camomons)
+
+_Written only for pokeemerald-expansion 1.14.X_
+
+Implements Pokémon Showdown's fan game mode [Camomons](https://www.smogon.com/forums/threads/camomons.3656413/) into pokeemerald-expansion.
+
+![camomons](https://github.com/user-attachments/assets/131a4da6-cf7f-41a3-be32-55c5b3082ce3)
+<img width="240" height="160" alt="camomons-battle" src="https://github.com/user-attachments/assets/81dad7c2-2814-4195-9c4c-6f3b6a6dc540" />
+
+### [Scalemons](https://github.com/PCG06/pokeemerald/tree/scalemons)
+
+_Written only for pokeemerald-expansion 1.14.X_
+
+Implements Pokémon Showdown's fan game mode [Scalemons](https://www.smogon.com/forums/threads/scalemons.3607934/) into pokeemerald-expansion.  
+Butterfree's stats as example:  
+<img width="1525" height="828" alt="scalemons" src="https://github.com/user-attachments/assets/87f47882-991e-44f1-acd5-d6bbe5c4de4f" />
 
 
 ***
