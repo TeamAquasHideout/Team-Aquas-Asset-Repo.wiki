@@ -176,6 +176,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**EstellarCheese**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#estellarcheese)
   * [Path Finder](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#path-finder)
 
+- [**Linathan**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#linathan)
+  * [Help Window](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#help-window)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1236,3 +1239,64 @@ Adds the `moveobjecttocoords` scripting macro, for generating movement scripts, 
 ![pathfinder_demo_2](https://github.com/user-attachments/assets/e1f1c3fc-8de1-41a5-9f92-6fa3267f8633)
 ![pathfinder_demo_3](https://github.com/user-attachments/assets/436fcf0d-39b6-4832-9593-e964c0303ba6)
 
+## Linathan
+GitHub Repo: https://github.com/LinathanZel/pokeemerald-expansion
+
+### [Help Window](https://github.com/LinathanZel/pokeemerald-expansion/tree/help_window)
+_Written for pokeemerald-expansion 1.11.X_
+
+Adds the `helpwindow` scripting macro, which shows a pop-up window with text that can be customized. Ideal for showing tutorials as an alternative to using message boxes.
+
+![help_window_1](https://github.com/user-attachments/assets/f4a8c159-8af5-40b8-acb4-60d48944bbcb)
+![help_window_2](https://github.com/user-attachments/assets/2bb16f60-b01b-439a-af7a-1798f5e0d8f5)
+![help_window_3](https://github.com/user-attachments/assets/4b54ce5f-a029-4b62-99ea-70dcee2c41f5)
+![help_window_4](https://github.com/user-attachments/assets/b198238e-66eb-41c2-a9f2-0b1f66df4568)
+
+Usage in .inc script:
+```
+...
+	helpwindow HELP_START_MENU
+...
+```
+
+Usage in poryscript:
+```
+...
+	helpwindow(HELP_START_MENU)
+...
+```
+
+Add/edit entries in `src/data/help_window.h` by editing the enum and the HelpWindow structs in gHelpWindowInfo:
+```
+enum {
+    HELP_START_MENU,
+    HELP_MEGA_EVOLUTION,
+    HELP_MASTER_BALL,
+    HELP_COUNT
+};
+```
+
+```
+const struct HelpWindow gHelpWindowInfo[] =
+{
+    [HELP_START_MENU] =
+    {
+        .header = COMPOUND_STRING("Information: Pokédex"),
+        .desc = COMPOUND_STRING("To access the Pokédex, press {START_BUTTON}\n"
+                                "while you're in the overworld!"
+                            ),
+        .headerFont = FONT_NORMAL,
+        .descFont = FONT_NORMAL
+    },
+    [HELP_MEGA_EVOLUTION] =
+    {
+        .header = COMPOUND_STRING("Information: Mega Evolution"),
+        .desc = COMPOUND_STRING("In battle, press {START_BUTTON} to Mega Evolve!\n\n"
+                                "The Pokémon must hold their Mega Stone\n"
+                                "to be able to Mega Evolve.\n"
+                                "You can only Mega Evolve once per battle."
+                            ),
+        // headerFont and descFont will default to FONT_NORMAL and FONT_SMALL if no value is set.
+    },
+...
+```
