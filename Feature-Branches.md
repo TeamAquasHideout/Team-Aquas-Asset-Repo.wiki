@@ -121,6 +121,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**hedara**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
   * [Crafting system](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
   * [Species JSON export](https://github.com/hedara90/pokeemerald-expansion/tree/print-mons-json)
+  * [`sizeofenum`](https://github.com/hedara90/pokeemerald-expansion/tree/sizeofenum)
 
 - [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
   * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
@@ -971,6 +972,12 @@ How to use:
 1. Comment out the `#define NDEBUG` line in `include/config/general.h`.
 2. Export the data with `make -j check TESTS="Print mons" > output.json`, might have to run it twice to reduce the amount of general compile messages.
 3. Clean up the output in `output.json` by removing all lines before and after the JSON data, if nothing needed to be recompiled it should be the first 6 lines and the 4 last lines.
+
+### [`sizeofenum`](https://github.com/hedara90/pokeemerald-expansion/tree/sizeofenum)
+Built on emerald-expansion, works on everything if changes copied manually.
+How to use:
+Instead of using a `MY_ENUM_COUNT` element in the `enum` itself, you can use `sizeofenum(enum MyEnum)` to reference the number of elements in the `enum`.
+This is helpful in for example `switch` statements where you don't want to have to handle the `MY_ENUM_COUNT` element or use a `default` or when you don't want to have to update some external counter for the elements in the `enum`.
 ***
 
 ## Flash1Lucky
