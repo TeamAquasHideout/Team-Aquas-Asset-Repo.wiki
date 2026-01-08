@@ -87,6 +87,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
   * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
+  * [Multiuse EXP candies and EV items](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#multiuse-candies-evitems)
 
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Rotom Phone Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rotom-phone-start-menu)
@@ -752,6 +753,15 @@ scripts file for the python script to recognize the moves and add them automatic
 The move/item prices are handled by a new member `bpCost` in both item and move info. Simply add `.bpCost = X,` (where X is the cost of the item/move) underneath an item/move in `src/data/items.h`, or `src/data/moves_info.h` respectively.
 
 Note: The branch already includes default prices for some items/moves from vanilla games. You can always set your own prices if you want but in case you want to pick the default prices from specific generation, edit `I_PRICE_BP` in `include/config/item.h` or `B_MOVE_TUTOR_COSTS` in`include/config/battle.h`. There's also a `I_MOVE_TUTOR_INFO_BOX` in `include/config/item.h` for those who want to remove the move tutor info box.
+
+### [Multiuse EXP candies and EV items](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/multiuse-candies-evitems)
+_Written for pokeemerald-expansion 1.14.2_
+
+Allows the player to apply multiple EXP candies or EV items (Mochi, EV-reducing berries, Carbos/Iron/etc.) at the same time.
+
+Note: EV-reduction is hardcoded to assume that the EV reduction happens only at increments of 10, as is the case with the vanilla EV-reducing berries.
+
+![multiuseitems](https://github.com/user-attachments/assets/980fa2c6-d492-430c-81de-e9a408d380ca)
 
 ***
 
