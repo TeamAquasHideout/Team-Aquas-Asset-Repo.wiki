@@ -1094,7 +1094,7 @@ It should work on pret and rhh's pokemerald-expansion.
 Github repo: https://github.com/agsmgmaster64/worldlinkdeluxe-ame
 ### [Expansion-Compatible Game Corner Expansion](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/gacha-expansion)
 
-_Written for pokeemerald-expansion 1.13.X_
+_Written for pokeemerald-expansion 1.14.2_
 
 This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyopc/pokeemerald-gamecorner-expansion) branch for pokeemerald-expansion. Along with making it compatible for pokeemerald-expansion, this branch also adds in configurations to make it easier to change the associated flags and variables required to make the minigames within this feature branch function properly.
 
@@ -1105,7 +1105,7 @@ This is a port of Chris Piche's [Game Corner Expansion](https://github.com/heyop
 
 ### [Expansion-Compatible FRLG Misc Item Menus](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/frlg-items-expansion)
 
-_Written for pokeemerald-expansion 1.13.X_
+_Written for pokeemerald-expansion 1.14.1_
 
 This is a mostly direct port of the Item PC, TM Case, and Berry Pouch from FRLG for pokeemerald-expansion. This also adds support for FRLG descriptions as well for any item, although currently, all berries only have FRLG-like descriptions, and with the exception of the new menus added, the only other place that supports the longer descriptions is the Pokemon Storage PC. A new file to configure the TM Case and Berry Pouch specifically is created as well, within `include/config/frlg_bag.h`.
 
