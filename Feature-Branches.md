@@ -87,7 +87,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
   * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
-  * [Multiuse EXP candies and EV items](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#multiuse-candies-evitems)
+  * [Multiuse EXP candies and EV items](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#multiuse-exp-candies-and-ev-items)
 
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Rotom Phone Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rotom-phone-start-menu)
