@@ -1317,3 +1317,10 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
 ...
 ```
+## OriginalGRE
+Github repo https://github.com/OriginalGRE/pokeemerald-expansion/tree/ambient_pond_ripples
+### [Ambient Ripple Callback](https://github.com/OriginalGRE/pokeemerald-expansion/tree/ambient_pond_ripples)
+
+Implements the `TimedRipplePerStepCallback`, which spontaneously creates ripples on ponds and puddles. Includes increased ripples during rainy weather. How-to and details in the README and code comments. 
+
+<img src = "https://github.com/user-attachments/assets/e52a97b9-32e3-417c-8044-90abdd2f298a" width = "480" height = "320">
