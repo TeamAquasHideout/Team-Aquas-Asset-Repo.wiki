@@ -181,6 +181,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Linathan**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#linathan)
   * [Help Window](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#help-window)
 
+- [**OriginalGRE**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#originalgre)
+  * [Ambient Pond Ripples](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ambient-pond-ripples)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1319,7 +1322,7 @@ const struct HelpWindow gHelpWindowInfo[] =
 ```
 ## OriginalGRE
 Github repo https://github.com/OriginalGRE/pokeemerald-expansion/tree/ambient_pond_ripples
-### [Ambient Ripple Callback](https://github.com/OriginalGRE/pokeemerald-expansion/tree/ambient_pond_ripples)
+### [Ambient Pond Ripples](https://github.com/OriginalGRE/pokeemerald-expansion/tree/ambient_pond_ripples)
 
 Implements the `TimedRipplePerStepCallback`, which spontaneously creates ripples on ponds and puddles. Includes increased ripples during rainy weather. How-to and details in the README and code comments. 
 
