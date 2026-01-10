@@ -88,6 +88,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
   * [Multiuse EXP candies and EV items](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#multiuse-exp-candies-and-ev-items)
+  * [Applies DNS to battles](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#applies-dns-to-battles)
 
 - [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
   * [Rotom Phone Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rotom-phone-start-menu)
@@ -765,6 +766,13 @@ Allows the player to apply multiple EXP candies or EV items (Mochi, EV-reducing 
 Note: EV-reduction is hardcoded to assume that the EV reduction happens only at increments of 10, as is the case with the vanilla EV-reducing berries.
 
 ![multiuseitems](https://github.com/user-attachments/assets/980fa2c6-d492-430c-81de-e9a408d380ca)
+
+### [Applies DNS to battles](https://github.com/Kasenn/pokeemerald-expansion-kasen/tree/battle-dns)
+_Written for pokeemerald-expansion 1.14.2_
+
+Applies the day and night system to battle backgrounds. Can also be applied to sprites, and has an extra config to set the sprite blend weight. Check include/config/battle.h for all the settings. Requires expansion's DNS to be turned on. Can't promise this will work with other DNS systems.
+
+<img width="720" height="160" alt="image" src="https://github.com/user-attachments/assets/45042b6c-ee0e-4907-bd5c-32e4da904354" />
 
 ***
 
