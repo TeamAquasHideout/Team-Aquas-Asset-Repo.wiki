@@ -1022,7 +1022,7 @@ Key features
 - Flexible recipe definitions: multiple variants per output item, per‑recipe output quantities, and optional unlock flags.
 - Recipe book browsing by pocket with pattern previews, ingredient lists that highlight owned/missing items, and an extended list view for large recipes.
 - Auto‑craft from the recipe book (configurable off/after‑flag/always): craft straight from the recipe book without laying out ingredients.
-- Optional debug menu for testing and inspection.
+- Optional debug menu for testing and inspection with the R button.
 
 Credits to Redsquidz's system for inspiration for the foundation of this feature. If anybody makes any better graphics that they'd be willing to incorporate to the feature directly, please message me on discord.
 
