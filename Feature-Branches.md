@@ -127,6 +127,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
   * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
+  * [Bulk Crafting System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bulk-crafting-system)
 
 - [**AsparagusEduardo**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AsparagusEduardo)
   * [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ditto-face-support)
@@ -1013,6 +1014,22 @@ _Written for pokeemerald-expansion 1.12.X_
 <img src="https://github.com/user-attachments/assets/949e05f2-060e-4513-8e5c-25dffa5f541d" width="300">
 <img src="https://github.com/user-attachments/assets/5efab487-cada-47ef-b01f-053210f94cc8" width="300">
 
+### [Bulk Crafting System](https://github.com/Flash1Lucky/pokeemerald-expansion/tree/bulk-crafting-system)
+Bulk Crafting System adds a 3x3 workbench menu and a recipe book. Players place items from the bag onto the grid, choose how many of each ingredient to use, and craft recipes defined by 3x3 patterns. When a pattern matches, the system crafts as many full sets as possible in one action (based on the lowest ingredient count) and leaves any extra ingredients on the table with a clear usage summary.
+
+Key features
+- 3x3 workbench UI with item placement, slot swapping, quantity adjustment, and quick pack‑up on exit.
+- Flexible recipe definitions: multiple variants per output item, per‑recipe output quantities, and optional unlock flags.
+- Recipe book browsing by pocket with pattern previews, ingredient lists that highlight owned/missing items, and an extended list view for large recipes.
+- Auto‑craft from the recipe book (configurable off/after‑flag/always): craft straight from the recipe book without laying out ingredients.
+- Optional debug menu for testing and inspection.
+
+Credits to Redsquidz's system for inspiration for the foundation of this feature. If anybody makes any better graphics that they'd be willing to incorporate to the feature directly, please message me on discord.
+
+_Written for pokeemerald-expansion 1.14.X_
+
+![bulk-crafting-demo-1](https://github.com/user-attachments/assets/a87fd27e-7bc6-429b-914e-1f3971361389)
+![bulk-crafting-demo-2](https://github.com/user-attachments/assets/ebe2a4dc-aea6-470c-a12a-30ce4b0746cc)
 
 ## AsparagusEduardo
 Github repo: https://github.com/AsparagusEduardo/pokeemerald
