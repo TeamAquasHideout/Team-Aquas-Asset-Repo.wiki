@@ -163,6 +163,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
   * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
+  * [Party Menu PC Access](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#party-menu-pc-access)
 
 - [**Shachar700**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shachar700)
   * [Mid-battle Evolution](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mid-battle-evolutions-1)
@@ -1197,6 +1198,9 @@ More info available on the feature branch page
 ## Montblanc
 GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
 
+- "Required" expansion version means the feature branch depends on something only available from that version on.
+- "Base" version means the feature branch was built from that version but not any explicit feature required from that version to my knowledge.
+
 ### [SwSh Summary Screen](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Summary-Screen)
 ![swsh_summary_screen_demo_1](https://github.com/user-attachments/assets/8ce7a0c8-90bc-4d58-a233-f4a4594c2c3c)
 ![swsh_summary_screen_demo_2](https://github.com/user-attachments/assets/d27495e8-df34-401d-8a16-803cc571c781)
@@ -1207,7 +1211,12 @@ This is a demake of the summary screen from Pokemon Sword and Shield.
 ### [SwSh Message Box](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_message_box)
 ![swsh_message_box_demo](https://github.com/user-attachments/assets/5f6d4190-7329-4932-bfa7-39f00b527e54)
 
-Requires expansion 1.14.0. For name box usage, see [mudskipper's tutorial](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/docs/tutorials/how_to_namebox.md).
+Required: expansion 1.14.0. For name box usage, see [mudskipper's tutorial](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/docs/tutorials/how_to_namebox.md).
+
+### [Party Menu PC Access](https://github.com/montmoguri/pokeemerald-expansion/tree/party_menu_pc_access)
+![party_menu_pc_access_demo](https://github.com/user-attachments/assets/6720122a-04dd-43c1-be09-a5b432303458)
+
+Base: expansion 1.14.2. Enable accessing the PC Move Pokemon mode directly from the party menu. Current configuration sets access via pressing R.
 
 ## KittyPBoxx
 GitHub Repo: https://github.com/KittyPBoxx/pokeemerald/
