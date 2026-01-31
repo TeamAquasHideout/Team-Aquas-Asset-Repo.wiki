@@ -81,9 +81,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Apricorn Trees](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#apricorn-trees)
   * [Dynamic Level Scaling](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-level-scaling)
 
-- [**AlexOn1ne**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#alexon1ine)
-  * [Rogue Battle Speed Up](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rogue-battle-speed-up)
-
 - [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
   * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
   * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
@@ -692,15 +689,6 @@ A branch based on pokeemerald-expansion 1.8.2 and ghoulslash's expanded-overworl
 A branch based almost on pokeemerald-expansion 1.13.3 to implement level scaling on casual wild encounters, DexNav encounters and enemy trainer battles. It was written with my own scenario in mind however, so I advise you that instead of casually merging the branch as is, implement the commits step-by-step [using the concept documentation](https://github.com/GraionDilach/spinarakgreen/wiki/Dynamic-level-scaling-(pokeemerald%E2%80%90expansion)).
 
 ***
-
-## AlexOn1ine
-GitHub repo: https://github.com/AlexOn1ine/pokeemerald-expansion-1
-
-### [Rogue Battle Speed Up](https://github.com/AlexOn1ine/pokeemerald-expansion-1/tree/Rogue_BattleSpeedUp)
-
-Battle speed up, ported by Alex from Pokemon Emerald Rogue by Pokabbie.
-
-![battlespeed](https://github.com/user-attachments/assets/fa8512c0-1434-46a6-bef7-e761709ea0c2)
 
 ## Kasen
 GitHub repo: https://github.com/Kasenn/pokeemerald-expansion-kasen
