@@ -125,6 +125,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
   * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
   * [Bulk Crafting System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bulk-crafting-system)
+  * [Catch Mode Toggle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#catch-mode-toggle)
 
 - [**AsparagusEduardo**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AsparagusEduardo)
   * [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ditto-face-support)
@@ -1019,6 +1020,13 @@ _Written for pokeemerald-expansion 1.14.X_
 
 ![bulk-crafting-demo-1](https://github.com/user-attachments/assets/a87fd27e-7bc6-429b-914e-1f3971361389)
 ![bulk-crafting-demo-2](https://github.com/user-attachments/assets/ebe2a4dc-aea6-470c-a12a-30ce4b0746cc)
+
+### [Catch Mode Toggle](https://github.com/Flash1Lucky/pokeemerald-expansion/tree/catch-mode-toggle)
+Catch Mode Toggle is a per-battle toggle that prevents wild Pokémon from fainting due to the player’s direct move damage, leaving them at a minimum of 1 HP (False Swipe effect applied to all moves). It can be toggled during move selection (default: R button) and displays a hint above the Move Info window. Designed to only activate in catchable wild battles. Residual damage (poison, burn, weather, etc.) can still cause fainting. Multi-hit and recoil moves are fully supported, with recoil based on actual damage dealt. Includes compile-time configuration for toggle button and optional flag-based unlocking.
+
+_Written for pokeemerald-expansion 1.14.X_
+
+![catch-mode-toggle-demo](https://github.com/user-attachments/assets/5f37f8db-198d-443c-a312-354f20c879af)
 
 ## AsparagusEduardo
 Github repo: https://github.com/AsparagusEduardo/pokeemerald
