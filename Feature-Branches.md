@@ -145,6 +145,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
   * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-game-corner-expansion)
   * [Expansion-Compatible FRLG Misc Item Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-frlg-misc-item-menus)
+  * [FRLG Map UI Expansion Port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#frlg-map-ui-expansion-port)
 
 - [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
   * [Jamie's Movement Pack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Movement_Pack)
@@ -1137,6 +1138,13 @@ This is a mostly direct port of the Item PC, TM Case, and Berry Pouch from FRLG 
 <img width="240" height="160" alt="pokeemerald-695" src="https://github.com/user-attachments/assets/541cdaf6-4cfc-4be6-8d80-afbf9d9e3764" />
 <img width="240" height="160" alt="pokeemerald-698" src="https://github.com/user-attachments/assets/50a9ddf0-a90e-49d8-a2d9-52c45b49e3e8" />
 <img width="240" height="160" alt="pokeemerald-699" src="https://github.com/user-attachments/assets/ed906c8a-950b-4e05-859b-e53cc8a7f1bd" />
+
+### [FRLG Map UI Expansion Port](https://github.com/agsmgmaster64/worldlinkdeluxe-ame/tree/frlg-map-ui)
+
+_Written for pokeemerald-expansion 1.15.0_
+
+This is a port of the FRLG Map UI for Expansion's FRLG feature. The Town Map item, maps in interactable walls, and using Fly will bring up the ported over UI, and this will work out-of-the-box should you want to keep Kanto unedited. Porymap support also exists should you wish to edit the region in any way.
+
 
 
 ***
