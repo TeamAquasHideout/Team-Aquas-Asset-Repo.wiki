@@ -1145,12 +1145,13 @@ _Written for pokeemerald-expansion 1.15.0_
 
 This is a port of the FRLG Map UI for Expansion's FRLG feature. The Town Map item, maps in interactable walls, and using Fly will bring up the ported over UI, and this will work out-of-the-box should you want to keep Kanto unedited. Porymap support also exists should you wish to edit the region in any way.
 
-
+<img width="240" height="160" alt="pokefirered-17" src="https://github.com/user-attachments/assets/fae77ee7-2c31-4e7c-9727-d956b382ccf2" />
 
 ***
 
 ## Jamie Foster<a name="Jamie_Foster">
 GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
+
 
 ### [Jamie's Movement Pack](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_pack)<a name="Jamie_Movement_Pack">
 
