@@ -284,6 +284,7 @@ Log
     * `git log -S <string>` - only shows commits that add or remove code that matches the string.
     * `git log --grep <string>` - only shows commits with a commit message that matches the string.
     * `git log -- <file path or directory path>` - only shows commits that altered the given file or a file in the given directory. Note that this **must** be passed in as your last argument.
+    * `git log --oneline` - displays hash and the commit's subject line in a compact, scannable format, with one commit per line.
 * Also note that all of the arguments above can be mixed and matched to your heart's content. For example, the following command:  
 `git log --since="6 months" -n 3 -S Pokemon --grep Fixed -- src/`  
  will retrieve the last:
@@ -291,7 +292,8 @@ Log
     * Made in the past 6 months 
     * That changed a line of code with "Pokemon" in it
     * That had a commit message with "Fixed" in it
-    * That changed a file in the `src/` directory.  
+    * That changed a file in the `src/` directory. 
+ 
 
 Pretty neat, huh?
 
