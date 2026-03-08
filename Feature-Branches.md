@@ -161,6 +161,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
+  * [SwSh Party Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-party-menu)
   * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
   * [Party Menu PC Access](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#party-menu-pc-access)
 
@@ -1212,6 +1213,13 @@ GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
 ![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
 This is a demake of the summary screen from Pokemon Sword and Shield.
+
+### [SwSh Party Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Party-Menu)
+![swsh_party_screen_demo_1](https://github.com/user-attachments/assets/b00a3f8f-47d3-4938-bf5b-69ad5259455b)
+![swsh_party_screen_demo_2](https://github.com/user-attachments/assets/0b3e6304-6900-4a67-bea9-85ed17345a22)
+![swsh_party_screen_demo_3](https://github.com/user-attachments/assets/1066a6ed-31d2-4aaa-82a4-41c14fc9bb5e)
+
+This is a demake of the party menu from Pokemon Sword and Shield.
 
 ### [SwSh Message Box](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_message_box)
 ![swsh_message_box_demo](https://github.com/user-attachments/assets/5f6d4190-7329-4932-bfa7-39f00b527e54)
