@@ -1212,24 +1212,24 @@ GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
 ![swsh_summary_screen_demo_2](https://github.com/user-attachments/assets/d27495e8-df34-401d-8a16-803cc571c781)
 ![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
-This is a demake of the summary screen from Pokemon Sword and Shield.
+Demake of the summary screen from Pokemon Sword and Shield.
 
 ### [SwSh Party Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Party-Menu)
 ![swsh_party_screen_demo_1](https://github.com/user-attachments/assets/b00a3f8f-47d3-4938-bf5b-69ad5259455b)
 ![swsh_party_screen_demo_2](https://github.com/user-attachments/assets/0b3e6304-6900-4a67-bea9-85ed17345a22)
 ![swsh_party_screen_demo_3](https://github.com/user-attachments/assets/1066a6ed-31d2-4aaa-82a4-41c14fc9bb5e)
 
-This is a demake of the party menu from Pokemon Sword and Shield.
+Demake of the party menu from Pokemon Sword and Shield.
 
 ### [SwSh Message Box](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_message_box)
-![swsh_message_box_demo](https://github.com/user-attachments/assets/5f6d4190-7329-4932-bfa7-39f00b527e54)
+![swsh_message_box_demo](https://github.com/user-attachments/assets/c438cbb3-d274-4b00-8c2d-8401444c9755)
 
 Required: expansion 1.14.0. For name box usage, see [mudskipper's tutorial](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/docs/tutorials/how_to_namebox.md).
 
 ### [Party Menu PC Access](https://github.com/montmoguri/pokeemerald-expansion/tree/party_menu_pc_access)
 ![party_menu_pc_access_demo](https://github.com/user-attachments/assets/6720122a-04dd-43c1-be09-a5b432303458)
 
-Base: expansion 1.14.2. Enable accessing the PC Move Pokemon mode directly from the party menu. Current configuration sets access via pressing R.
+Base: expansion 1.14.2 (should be compatible with vanilla/older expansion). Enable accessing the PC Move Pokemon mode directly from the party menu. Current configuration sets access via pressing R.
 
 ## KittyPBoxx
 GitHub Repo: https://github.com/KittyPBoxx/pokeemerald/
