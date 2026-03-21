@@ -56,6 +56,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 * [Porydelete](https://github.com/Voluptua/porydelete)
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
 * [Porylive](https://github.com/Porylive/porylive)
+* [Porypal (Sprite and Palette Tool)](https://github.com/Loxed/porypal)
 
 ### TONC
 * [GBADev.net](https://gbadev.net/tonc/intro.html)
