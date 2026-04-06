@@ -935,6 +935,13 @@ Github repos:
 * [https://github.com/Bivurnum/pokeemerald](https://github.com/Bivurnum/pokeemerald)
 * [https://github.com/Bivurnum/pokeemerald-expansion](https://github.com/Bivurnum/pokeemerald-expansion)
 
+### [EV Allocator](https://github.com/Bivurnum/pokeemerald-expansion/tree/ev-allocator)
+Pokemon no longer earn EVs from battling. They get 10 EVs every level up to level 51. Then the player must go into the party and manually allocate the EVs themselves. This gives the player more control over how stats are distributed during the main story.
+
+This branch was edited from Archie's [EV/IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor).
+
+![ev-allocator](https://github.com/user-attachments/assets/e0db2f8e-7341-42c9-afa1-09ecc382e8e7)
+
 ### [NPC Followers](https://github.com/Bivurnum/decomps-resources/wiki/Follower-NPCs-for-pokeemerald%E2%80%90expansion)
 This branch allows you to set any existing NPC to follow behind the player in pokeemerald-expansion.  
 Compatible with pokeemerald-expansion 1.9.0+
