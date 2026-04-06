@@ -113,6 +113,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
 
 - [**Bivurnum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bivurnum)
+  * [EV Allocator](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ev-allocator)
   * [NPC Followers for expansion 1.9 & 1.10](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers)
   * [FRLG Map Previews](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
   * [Fishing Minigame (Stardew Valley style)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#fishing-minigame)
@@ -936,6 +937,8 @@ Github repos:
 * [https://github.com/Bivurnum/pokeemerald-expansion](https://github.com/Bivurnum/pokeemerald-expansion)
 
 ### [EV Allocator](https://github.com/Bivurnum/pokeemerald-expansion/tree/ev-allocator)
+*This is only compatible with expansion 1.15+*
+
 Pokemon no longer earn EVs from battling. They get 10 EVs every level up to level 51. Then the player must go into the party and manually allocate the EVs themselves. This gives the player more control over how stats are distributed during the main story.
 
 This branch was edited from Archie's [EV/IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor).
