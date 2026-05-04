@@ -72,6 +72,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
 
 - [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
+  * [Emulator Accuracy Check](#emulator-accuracy-check)
   * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
 - [**redsquidz**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#redsquidz)
@@ -647,6 +648,11 @@ A shiny new battle UI for the expansion, inspired by BW. Includes single and dou
 
 ## wiz1989
 GitHub Repo: https://github.com/wiz1989/pokeemerald-expansion-master
+
+### Emulator accuracy check ###
+
+This [branch](https://github.com/wiz1989/pokeemerald-expansion-master/tree/emu-accuracy-check) implements hardware checks that allow you to restrict the access of some emulators to your own ROM hacks. This way it's possible to get rid of MyBoy, VBA or Delta which are known to cause bugs or crashes.
+All details can be found in the README.md of the linked branch.
 
 ### [Castform Weather Change](https://github.com/wiz1989/pokeemerald-expansion-master/tree/castform_weather_change)
 
