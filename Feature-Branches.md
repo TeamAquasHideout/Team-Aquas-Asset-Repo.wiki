@@ -164,6 +164,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
   * [SwSh Party Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-party-menu)
+  * [SwSh Storage System (PC)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-storage-system)
   * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
   * [Party Menu PC Access](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#party-menu-pc-access)
 
@@ -1224,18 +1225,27 @@ GitHub Repo: https://github.com/montmoguri/pokeemerald-expansion
 - "Base" version means the feature branch was built from that version but not any explicit feature required from that version to my knowledge.
 
 ### [SwSh Summary Screen](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Summary-Screen)
+
+Demake of the summary screen from Pokemon Sword and Shield.
+
 ![swsh_summary_screen_demo_1](https://github.com/user-attachments/assets/8ce7a0c8-90bc-4d58-a233-f4a4594c2c3c)
 ![swsh_summary_screen_demo_2](https://github.com/user-attachments/assets/d27495e8-df34-401d-8a16-803cc571c781)
 ![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
-Demake of the summary screen from Pokemon Sword and Shield.
-
 ### [SwSh Party Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Party-Menu)
+
+Demake of the party menu from Pokemon Sword and Shield.
+
 ![swsh_party_screen_demo_1](https://github.com/user-attachments/assets/b00a3f8f-47d3-4938-bf5b-69ad5259455b)
 ![swsh_party_screen_demo_2](https://github.com/user-attachments/assets/0b3e6304-6900-4a67-bea9-85ed17345a22)
 ![swsh_party_screen_demo_3](https://github.com/user-attachments/assets/1066a6ed-31d2-4aaa-82a4-41c14fc9bb5e)
 
-Demake of the party menu from Pokemon Sword and Shield.
+### [SwSh Storage System](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Storage-System)
+
+Demake of the Pokemon storage system (PC)from Pokemon Sword and Shield.
+![swsh_storage_system_demo_1](https://github.com/user-attachments/assets/b9bd59c1-03eb-4ea8-a1d2-7b3f2221e617)
+![swsh_storage_system_demo_2](https://github.com/user-attachments/assets/30dcc5d0-53df-4236-ab69-f706e102df27)
+![swsh_storage_system_demo_3](https://github.com/user-attachments/assets/3cf92b41-a1c1-4d0c-8e73-bb14ba0d2764)
 
 ### [SwSh Message Box](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_message_box)
 ![swsh_message_box_demo](https://github.com/user-attachments/assets/c438cbb3-d274-4b00-8c2d-8401444c9755)
