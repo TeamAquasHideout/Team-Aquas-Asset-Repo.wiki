@@ -151,6 +151,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 - [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
   * [Jamie's Movement Pack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Movement_Pack)
+  * [Jamie's Transformation Pack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Transformation_Pack)
 
 - [**Prof. Harpe**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#prof-harpe)
   * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
@@ -1173,11 +1174,18 @@ GitHub repo: https://github.com/FosterProgramming/pokeemerald-expansion
 
 ### [Jamie's Movement Pack](https://github.com/FosterProgramming/pokeemerald-expansion/tree/movement_pack)<a name="Jamie_Movement_Pack">
 
-A feature branch that new movements actions to object events, currently features:
+A feature branch that gives new movements actions to object events, currently features:
 * shake_horizontal and shake_vertical that will oscillate an object event sprite for 32 frames
 * quarter_step_DIR that allows an object to move its sprite a quarter of a tile
 
 More details in the branch README
+
+### [Jamie's Transformation Pack](https://github.com/FosterProgramming/pokeemerald-expansion/tree/transformation_pack)<a name="Jamie_Transformation_Pack">
+
+A feature branch to help people that want to script scenes involving disguising humans or shapeshifting Pokemon
+
+More details in the branch README
+
 ***
 
 ## Prof. Harpe
