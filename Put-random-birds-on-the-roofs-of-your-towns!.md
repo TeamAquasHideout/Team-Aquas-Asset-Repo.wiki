@@ -12,7 +12,7 @@ Let's start by opening our map and adding several new object events, each using 
 
 ![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105788407/641872be-9214-483f-abce-4afd20df1eb1)
 
-> **Note:** If you're using the Followers feature that should very soon be released in Expansion, `OBJ_EVENT_GFX_SPECIES(TAILLOW)` will work on its own, no need for you to add new graphics.
+> **Note:** If you're using Expansion, `OBJ_EVENT_GFX_SPECIES(TAILLOW)` will work on its own, no need for you to add new graphics. The sprite won't show up in Porymap but that's expected behavior. 
 
 #### Collisions
 
