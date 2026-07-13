@@ -166,6 +166,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
   * [SwSh Party Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-party-menu)
   * [SwSh Storage System (PC)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-storage-system)
+  * [SwSh Bag Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-bag-menu)
   * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
   * [Party Menu PC Access](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#party-menu-pc-access)
 
@@ -1253,11 +1254,19 @@ Demake of the party menu from Pokemon Sword and Shield.
 
 ### [SwSh Storage System](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Storage-System)
 
-Demake of the Pokemon storage system (PC)from Pokemon Sword and Shield.
+Demake of the Pokemon storage system (PC) from Pokemon Sword and Shield.
 
 ![swsh_storage_system_demo_1](https://github.com/user-attachments/assets/b9bd59c1-03eb-4ea8-a1d2-7b3f2221e617)
 ![swsh_storage_system_demo_2](https://github.com/user-attachments/assets/30dcc5d0-53df-4236-ab69-f706e102df27)
 ![swsh_storage_system_demo_3](https://github.com/user-attachments/assets/3cf92b41-a1c1-4d0c-8e73-bb14ba0d2764)
+
+### [SwSh Bag Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Bag-Menu)
+
+Demake of the bag menu from Pokemon Sword and Shield
+
+![swsh_bag_menu_demo_1](https://github.com/user-attachments/assets/520fe040-1f6d-4621-a66a-264627621c0c)
+![swsh_bag_menu_demo_2](https://github.com/user-attachments/assets/a155716f-4c09-4e88-b993-864d44918ea1)
+![swsh_bag_menu_demo_3](https://github.com/user-attachments/assets/824016b8-452c-4bc3-984d-fe6acf43c466)
 
 ### [SwSh Message Box](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_message_box)
 ![swsh_message_box_demo](https://github.com/user-attachments/assets/c438cbb3-d274-4b00-8c2d-8401444c9755)
