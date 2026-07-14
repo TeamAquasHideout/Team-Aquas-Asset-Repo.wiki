@@ -43,7 +43,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
 
 - [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
-  * [Move Relearner](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#move-relearner)
+  * [[NEW] Stat Editor](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#stat-editor)
   * [Givemon Competitive Sets](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#givemon-competitive-sets)
   * [Camomons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#camomons)
   * [Scalemons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#scalemons)
@@ -346,20 +346,20 @@ https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-4
 ## PCG
 Github Repo: https://github.com/PCG06/pokeemerald
 
-### [Move Relearner](https://github.com/PCG06/pokeemerald/tree/move_relearner)
+### [Stat Editor](https://github.com/PCG06/pokeemerald/tree/feat/stat_editor)
 
-**This branch has been merged into pokeemerald-expansion since 1.14, it is suggested to use that over this.  
-For an older project, consider manually implementing that: [#8040](https://github.com/rh-hideout/pokeemerald-expansion/pull/8040)**
+_Written only for pokeemerald-expansion 1.16.X_  
 
-_Written only for pokeemerald-expansion 1.11.X_
+Enhances Archie's old stat editor with new features such as Ability, Nature, Hidden Power Type or Tera Type and Nickname editor.  
+Updated to pokeemerald-expansion standards to work with the Storage System boxes.  
 
-Expands the move relearner to teach Egg, TM and Tutor moves.
+<img width="240" height="160" alt="stateditor_rhh" src="https://github.com/user-attachments/assets/e5641064-ec9b-478f-9dea-9b24bfc21575" />
 
-https://github.com/user-attachments/assets/18ddcc6e-887d-44b8-a183-34d0f18c9377
-
-Also comes with a lot of configurations!
-
-![image](https://github.com/user-attachments/assets/2b25f01c-ebc7-4046-9a6a-5e2a9c7a80f1)
+Please credit these people in your hack if you're using this feature:
+- Archie: base stat editor.
+- Black Fragrant: SwSh style graphics.
+- Montblanc: SwSh icons.
+- Zatsu: Tera type icons.
 
 ### [Givemon Competitive Sets](https://github.com/PCG06/pokeemerald/tree/givemon_sets)
 
