@@ -195,6 +195,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**OriginalGRE**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#originalgre)
   * [Ambient Pond Ripples](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ambient-pond-ripples)
 
+- [**Aio**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aio)
+  * [PokéRide](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
+
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1433,4 +1437,17 @@ Github repo https://github.com/OriginalGRE/pokeemerald-expansion/tree/ambient_po
 
 Implements the `TimedRipplePerStepCallback`, which spontaneously creates ripples on ponds and puddles. Includes increased ripples during rainy weather. How-to and details in the README and code comments. 
 
+
 <img src = "https://github.com/user-attachments/assets/e52a97b9-32e3-417c-8044-90abdd2f298a" width = "480" height = "320">
+
+## Aio
+GitHub repo: https://github.com/silversisama/EE-Ride-System
+
+### [PokéRide](https://github.com/silversisama/EE-Ride-System/tree/ride-system)
+
+This code is a port of pokabbie's Ride system from Emerald Rogue, with modifications made by Aio Silver and Lucky Capybara adapted for Emerald Expansion version 1.15.
+
+To pull from this branch here, just simply use these commands here:
+
+    `git remote add AIO https://github.com/silversisama/EE-Ride-System`
+    `git pull AIO ride-system`
