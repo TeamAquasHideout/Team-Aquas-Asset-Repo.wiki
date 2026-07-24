@@ -1463,7 +1463,7 @@ GitHub repo: https://github.com/pollythadon/gen5bwUI
 
 This branch replaces the battle interface with a Pokémon Black and White-inspired UI
 
-This branch ports and combines work originally created by EternalCode, PlatinumMaster, NicoSwag, and mudskipper13. Please credit pollythadon and the original creators when using it.
+Ports and combines work originally created by EternalCode, PlatinumMaster, NicoSwag, and mudskipper13. Please credit pollythadon and the original creators when using it.
 
 To pull from this branch, simply use these commands:
 
