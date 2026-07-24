@@ -1457,7 +1457,7 @@ To pull from this branch here, just simply use these commands here:
 
 ## pollythadon
 
-GitHub repo: https://github.com/pollythadon/gen5bwUI
+GitHub repo: https://github.com/pollythadon/pokeemerald-expansion/tree/gen5bwUI
 
 ### [Gen 5 Black/White Battle UI](https://github.com/pollythadon/pokeemerald-expansion/tree/gen5bwUI)
 
