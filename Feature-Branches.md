@@ -199,7 +199,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [PokéRide](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
 
 - [**pollythadon**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pollythadon)
-  * [Black & White Battle UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#Gen5Black/WhiteBattleUI)
+  * [Black & White Battle UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-5-blackwhite-battle-ui)
 
 
 # Other branches to check!
