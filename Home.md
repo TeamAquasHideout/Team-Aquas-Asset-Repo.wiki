@@ -32,7 +32,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
 * [Pokémon Typing Analyser - Starter Matchups](https://bitcrush.org/poketools/typing-analyser#mode=trio)
 * [Pokémon Offensive / Defensive Type Matchup Calculator](https://www.pkmn.help/defense/?mode=solo&types=normal&ability=none&format=simple)
 * [Pokédex Type Distribution Checker](https://bitcrush.org/poketools/) - great for custom regions & mons!
-* [Porygon Playground](https://www.huderlem.com/porygion-playground/)
+* [Porygion Playground](https://www.huderlem.com/porygion-playground/)
 * [Pokemon Style Map Generator](https://screensmith.itch.io/pokemon-style-map-generator)
 * [Colour Blender](https://meyerweb.com/eric/tools/color-blend/#F5ECAF:CADFAA:1:hex)
 * [Pokemon Emerald Text Preview](https://meejle.github.io)
