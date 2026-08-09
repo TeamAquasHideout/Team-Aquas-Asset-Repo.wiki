@@ -48,10 +48,11 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Camomons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#camomons)
   * [Scalemons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#scalemons)
 
-- [**mudskip**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
-  * [Outfits System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
-  * [New Shop Menu UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
-  * [Field Mugshot System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#field-mugshot-system)
+- [**mudskip**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#mudskip)
+  * [Outfits System](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#outfits-system)
+  * [New Shop Menu UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-shop-menu-ui)
+  * [Field Mugshot System](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#field-mugshot-system)
+  * [BW Battle UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bw-battle-ui)
 
 - [**Vol**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Vol)
   * [Custom Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
@@ -501,6 +502,17 @@ There's only one branch for this so it should work for expansion as well barring
 #### **IMPORTANT NOTE: `createfieldmugshot` uses `VAR_TEMP_E` and `VAR_TEMP_F` to accept the user's arguments for the mugshot id and emote id respectively, so be careful if you were also using those two variables in your script with the mugshot usage. This does not apply to the escape strings and only for the scripting macros/commands!**
 
 For a guide on how to add your own Field Mugshots, see [here](https://github.com/mudskipper13/pokeemerald/wiki/How-to-add-new-Field-Mugshots)!
+
+### [BW Battle UI](https://github.com/mudskipper13/pokeemerald/tree/feature/bwBattleUI)
+_Written for pokeemerald-expansion v1.15.3+_
+
+A complete reimagine of the Battle User Interface from Pokemon Black/White 1 in GBA, then backported onto Pokemon Emerald.
+
+This is an original demake publically made for pokeemerald-expansion, but do note not every features from pokeemerald-expansion is supported. If you'd like an alternative go [here](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-5-blackwhite-battle-ui). Do note the alternative has nothing to do with this branch beyond the graphics and code associated with the graphics.
+
+<img width="240" height="160" alt="battle_intro" src="https://github.com/user-attachments/assets/25f2c026-5f07-4a9b-afef-7e6acba5cd4c" />
+<img width="240" height="160" alt="action_box" src="https://github.com/user-attachments/assets/80bb58eb-1e89-4810-b45e-266f933f31cc" />
+<img width="240" height="160" alt="move_box" src="https://github.com/user-attachments/assets/c14e48e1-95b1-4e04-8d13-75ea30ccc1a3" />
 
 ## Vol
 GitHub Repo: https://github.com/vol8/pokeemerald
