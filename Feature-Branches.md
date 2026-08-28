@@ -199,10 +199,6 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Aio**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aio)
   * [PokéRide](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
 
-- [**pollythadon**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pollythadon)
-  * [Black & White Battle UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-5-blackwhite-battle-ui)
-
-
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1466,25 +1462,4 @@ To pull from this branch here, just simply use these commands here:
 
     `git remote add AIO https://github.com/silversisama/EE-Ride-System`
     `git pull AIO ride-system`
-
-## pollythadon
-
-GitHub repo: https://github.com/pollythadon/pokeemerald-expansion/tree/gen5bwUI
-
-### [Gen 5 Black/White Battle UI](https://github.com/pollythadon/pokeemerald-expansion/tree/gen5bwUI)
-
-This branch replaces the battle interface with a Pokémon Black and White-inspired UI
-
-Ports and combines work originally created by EternalCode, PlatinumMaster, NicoSwag, and mudskipper13. Please credit pollythadon and the original creators when using it.
-
-To pull from this branch, simply use these commands:
-
-`git remote add polly https://github.com/pollythadon/pokeemerald-expansion`
-
-`git pull polly gen5bwUI`
-
-
-<img width="720" height="480" alt="action-box" src="https://github.com/user-attachments/assets/b8c63398-5f50-48b5-8e92-82dd0d1e6cd8" />
-
-<img width="720" height="480" alt="move-box" src="https://github.com/user-attachments/assets/cba208b3-82f3-4738-9681-e6070a301734" />
 
