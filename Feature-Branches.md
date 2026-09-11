@@ -199,6 +199,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Aio**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aio)
   * [PokéRide](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
 
+- [**Jumpstart**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jumpstart)
+  * [Better Boulder Behavior](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Better-Boulder-Behavior)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1463,3 +1466,16 @@ To pull from this branch here, just simply use these commands here:
     `git remote add AIO https://github.com/silversisama/EE-Ride-System`
     `git pull AIO ride-system`
 
+## Jumpstart
+GitHub Repo: https://github.com/Jumpstart19/pokeemerald-expansion
+
+### [Better Boulder Behavior](https://github.com/Jumpstart19/pokeemerald-expansion/tree/feat/better-boulder-behavior)
+_Written for pokeemerald-expansion 1.17.X_
+
+A feature branch that adds the following boulder behavior:
+
+- All boulders now slide when pushed on ice (can be implemented separately).
+- Ice boulders: A new boulder type that can be pushed onto water tiles to create walkable ice platforms. Ice boulders automatically slide across the ice platforms they create.
+- Magma boulders: Another new boulder type that can be pushed into water tiles to create walkable platforms. Magma boulders slide across ice tiles, melting them and leaving water tiles in their place.
+
+More details are provided in the branch README.
