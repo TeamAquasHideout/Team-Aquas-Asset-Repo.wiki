@@ -184,8 +184,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**fisham33**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fisham33)
   * [Battle Mode Toggle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Battle-Mode-Toggle)
   * [Level Scaling](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Level-Scaling)
-  * [Modern QoL Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Modern-QoL-Field-Moves)
+  * [Flexible OW Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flexible-OW-Field-Moves)
   * [Select Pokemon for Battle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
+  * [Time Manipulation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Time-Manipulation)
 
 - [**EstellarCheese**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#estellarcheese)
   * [Path Finder](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#path-finder)
@@ -1356,9 +1357,11 @@ https://github.com/user-attachments/assets/44f0ad44-19b6-4558-a716-29826319af30
 
 e.g. Victory Road with rules enforcing wild Pokemon & trainer levels, scaled down (party with average level ~25) and scaled up (party with average level 100)
 
-### [Modern QoL Field Moves](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Modern-QoL-Field-Moves)
+### [Flexible OW Field Moves](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Flexible-OW-Field-Moves)
 
 Modernizes the field move system by allowing Pokemon who can learn an HM move to use it once it has been unlocked (i.e. by receiving a gym badge as defined in `field_move.c`), as well as introducing key items that allow players to use field moves (Cut, Fly, Surf, Strength, Flash, Rock Smash, Waterfall, and Dive) without needing Pokemon that know these moves.
+
+Note: this feature branch was previously called Modern QoL Field Moves
 
 https://github.com/user-attachments/assets/576bf38e-5397-46fe-b1b6-661f77715320
 
@@ -1369,6 +1372,10 @@ https://github.com/user-attachments/assets/0d32b5ff-8b6d-4fc2-8513-02dc349d5a6c
 Adds the ability to create trainer battles where the player must select a limited number of Pokemon from their party before battle begins, saving the player's party before the battle and restoring it after, while retaining any changes to Pokemon during the battle (e.g. experience, level ups, evolutions)
 
 https://github.com/user-attachments/assets/123de86a-a446-4b71-bf7b-8c62bb1c2afd
+
+### [Time Manipulation](https://github.com/fisham-org/pokeemerald-expansion-features/wiki/Time-Manipulation)
+
+Adds functionality for the player to wind the in-game clock forward to a chosen time of day from a rest spot in the overworld (or via a script).
 
 ## EstellarCheese
 GitHub Repo: https://github.com/estellarc/pokeemerald
