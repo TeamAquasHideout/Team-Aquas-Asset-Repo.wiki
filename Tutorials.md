@@ -28,6 +28,7 @@ Note also that if you can't find something here, try checking the [Pokeemerald T
 * [Wander In Grass and Surfable Water Movement Types](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Create-Wander-in-Grass-and-Surfable-Water-Movement-Types)
 * [How Backup Map Data works](https://github.com/fakuzatsu/verdant/wiki/Backup-Map-Data)
 * [Overworld Speedup](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Overworld-Speedup)
+* [Make Long Grass Not Cut Off Objects at the Tile Border](https://github.com/pret/pokeemerald/wiki/Make-Long-Grass-Not-Cut-Off-Objects-at-the-Tile-Border)
 
 ### Graphics
 * [Adding FRLG Style Doors (16x16)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Adding-FRLG-Style-Doors)
