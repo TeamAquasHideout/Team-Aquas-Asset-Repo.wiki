@@ -158,6 +158,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
 
 - [**Belle**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
+  * [Unbound Quest Menu for Expansion + Complex Quests](https://github.com/lienne/pokeemerald-expansion/wiki/Unbound-Quest-Menu)
   * [Quest Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
 
 - [**Space Otter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#space-otter)
