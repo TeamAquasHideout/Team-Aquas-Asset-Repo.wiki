@@ -8,7 +8,8 @@ and I will get back too you as soon as possible. (I do work a lot so please don'
 There's also some graphics changes to make the summary screen more pleasing on the eye, such as:
 - New Type Icons. (Can be turned off by turning P_SUMMARY_SCREEN_NEW_TYPE_ICONS to FALSE)
 - Pokémon sprites portrait looks more clean.
-- and much more.
+- shadow sprites.
+- And Much more.
 
 ![type icons and portrait preview](https://github.com/user-attachments/assets/7010d8e6-da23-4789-bb3e-71e8b2658b7a)
 ***
