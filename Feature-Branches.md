@@ -1488,3 +1488,14 @@ A feature branch that adds the following boulder behavior:
 - Magma boulders: Another new boulder type that can be pushed into water tiles to create walkable platforms. Magma boulders slide across ice tiles, melting them and leaving water tiles in their place.
 
 More details are provided in the branch README.
+
+## SolemnStormcloud
+GitHub repo: https://github.com/SolemnStormcloud/pokeemerald-expansion
+
+### [Unique Effectiveness Sounds](https://github.com/SolemnStormcloud/pokeemerald-expansion/tree/unique-effectiveness-sounds)
+_Written for pokeemerald-expansion 1.17.1_
+
+https://github.com/user-attachments/assets/2078bc18-6803-471c-8c34-299092abf584
+Adds unique sound effects for extremely effective and mostly ineffective hits, as was the case in _Pokémon Champions_.
+
+Special thanks to Alex and Syreldar from the RHH Discord for coding assistance.
