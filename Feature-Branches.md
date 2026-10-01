@@ -204,6 +204,9 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**Jumpstart**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jumpstart)
   * [Better Boulder Behavior](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Better-Boulder-Behavior)
 
+- [**SolemnStormcloud**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#SolemnStormcloud)
+  * [Unique Effectiveness Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Unique-Effectiveness-Sounds)
+
 # Other branches to check!
 
 - [**psf**](https://github.com/PokemonSanFran/pokeemerald)
@@ -1496,6 +1499,7 @@ GitHub repo: https://github.com/SolemnStormcloud/pokeemerald-expansion
 _Written for pokeemerald-expansion 1.17.1_
 
 https://github.com/user-attachments/assets/2078bc18-6803-471c-8c34-299092abf584
+
 Adds unique sound effects for extremely effective and mostly ineffective hits, as was the case in _Pokémon Champions_.
 
 Special thanks to Alex and Syreldar from the RHH Discord for coding assistance.
