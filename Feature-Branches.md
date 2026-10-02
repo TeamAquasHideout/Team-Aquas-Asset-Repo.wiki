@@ -202,6 +202,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [PokéRide](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
 
 - [**Jumpstart**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jumpstart)
+  * [Text Blips](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Text-Blips)
   * [Better Boulder Behavior](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Better-Boulder-Behavior)
 
 - [**SolemnStormcloud**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#SolemnStormcloud)
@@ -1480,6 +1481,16 @@ To pull from this branch here, just simply use these commands here:
 
 ## Jumpstart
 GitHub Repo: https://github.com/Jumpstart19/pokeemerald-expansion
+
+### [Text Blips](https://github.com/Jumpstart19/pokeemerald-expansion/tree/feat/text-blips)
+_Written for pokeemerald-expansion 1.17.X_
+
+This feature branch implements text blips, or sounds that play when text is printed. The following features are included:
+
+- Adds text blip configurations that can be used directly, edited by changing their volume, pitch, and playback speed, or studied as examples for creating custom text blips.
+- Adds a template text blip sound effect that can be easily edited to create multiple custom text blips using any sound or wave samples.
+
+More details are provided in the branch README.
 
 ### [Better Boulder Behavior](https://github.com/Jumpstart19/pokeemerald-expansion/tree/feat/better-boulder-behavior)
 _Written for pokeemerald-expansion 1.17.X_
