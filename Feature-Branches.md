@@ -1,5 +1,5 @@
 # What's the Feature Branch wiki?
-First, if you want to skip to the Feature Branches, [click here!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-list)
+First, if you want to skip to the Feature Branches, [click here!](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#feature-branch-list)
 
 This wiki page maintains a list of feature branches along with descriptions of what they are and links to the branches themselves. Feature branches are essentially publicly available pokeemerald or pokeemerald-expansion forks that have isolated new features, so they can be more easily incorporated into other projects. Please also see the lists of feature branches in the [Tutorials](https://github.com/pret/pokeemerald/wiki/Tutorials) and [Feature Branches](https://github.com/pret/pokeemerald/wiki/Feature-Branches) sections of the [Pokeemerald wiki](https://github.com/pret/pokeemerald/wiki), as we won't be duplicating material here.
 
@@ -23,28 +23,28 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 
 # Feature Branch List
 
-- [**Archie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
-  * [EV / IV Stat Editor (Graphics by Jaizu)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
-  * [New Main Menu UI (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-main-menu-with-mudskip)
-  * [Full Screen Start Menu (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
-  * [Fully Custom Starters (Graphics by Mudskip)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
-  * [Gen 5ish Party Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-5ish-party-menu)
-  * [Variable Shop Pricing](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
+- [**Archie**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Archie)
+  * [EV / IV Stat Editor (Graphics by Jaizu)](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor)
+  * [New Main Menu UI (Graphics by Mudskip)](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#new-main-menu-with-mudskip)
+  * [Full Screen Start Menu (Graphics by Mudskip)](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#full-screen-start-menu)
+  * [Fully Custom Starters (Graphics by Mudskip)](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fully-custom-starters)
+  * [Gen 5ish Party Menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gen-5ish-party-menu)
+  * [Variable Shop Pricing](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Variable-Shop-Pricing)
 
-- [**Pawkkie**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
-  * [Start Menu Clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
-  * [Trainer Class Switch Chance](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-class-switch-chance)
-  * [Ability Changer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
-  * [Overworld Character Shadows](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#overworld-character-shadows)
+- [**Pawkkie**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pawkkie)
+  * [Start Menu Clock](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#start-menu-clock)
+  * [Trainer Class Switch Chance](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-class-switch-chance)
+  * [Ability Changer](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ability-changer)
+  * [Overworld Character Shadows](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#overworld-character-shadows)
 
-- [**ShinyDragonHunter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
-  * [Sierra's DayNight](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierras-daynight)
-  * [Gameboy Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gameboy-sounds)
-  * [Trainer Voices](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
+- [**ShinyDragonHunter**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#shinydragonhunter)
+  * [Sierra's DayNight](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#sierras-daynight)
+  * [Gameboy Sounds](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#gameboy-sounds)
+  * [Trainer Voices](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#trainer-voices)
 
-- [**PCG**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
+- [**PCG**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pcg)
   * [[NEW] Stat Editor](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#stat-editor)
-  * [Givemon Competitive Sets](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#givemon-competitive-sets)
+  * [Givemon Competitive Sets](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#givemon-competitive-sets)
   * [Camomons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#camomons)
   * [Scalemons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#scalemons)
 
@@ -54,140 +54,140 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Field Mugshot System](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#field-mugshot-system)
   * [BW Battle UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bw-battle-ui)
 
-- [**Vol**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Vol)
-  * [Custom Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
-  * [Town Map port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
+- [**Vol**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Vol)
+  * [Custom Start Menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Custom-Start-Menu)
+  * [Town Map port](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Town-Map-port)
 
-- [**Leonix**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
-  * [Talk and Think Icon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
+- [**Leonix**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Leonix)
+  * [Talk and Think Icon](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#talk-and-think-icon)
 
-- [**RavePossum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
-  * [BW Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bw-summary-screen)
-  * [HGSS Battle UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-battle-ui)
-  * [BSBob's Map Popups](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
-  * [HGSS Pokedex Darkest Mode](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
-  * [pokefirered Debug Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
-  * [pokefirered Sideways Stairs](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-sideways-stairs)
+- [**RavePossum**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ravepossum)
+  * [BW Summary Screen](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bw-summary-screen)
+  * [HGSS Battle UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-battle-ui)
+  * [BSBob's Map Popups](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bsbobs-map-popups)
+  * [HGSS Pokedex Darkest Mode](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hgss-pokedex-darkest-mode)
+  * [pokefirered Debug Menus](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-debug-menus)
+  * [pokefirered Sideways Stairs](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokefirered-sideways-stairs)
 
-- [**Nico**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
-  * [Nico's cool UI](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
+- [**Nico**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nico)
+  * [Nico's cool UI](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#nicos-cool-ui)
 
-- [**wiz1989**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
+- [**wiz1989**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#wiz1989)
   * [Emulator Accuracy Check](#emulator-accuracy-check)
-  * [Castform Weather Change](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
+  * [Castform Weather Change](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#castform-weather-change)
 
-- [**redsquidz**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#redsquidz)
-  * [Craft Menu / Crafting System!](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#craft-menu)
+- [**redsquidz**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#redsquidz)
+  * [Craft Menu / Crafting System!](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#craft-menu)
 
-- [**Graion Dilach**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#graion-dilach)
-  * [Apricorn Trees](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#apricorn-trees)
-  * [Dynamic Level Scaling](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-level-scaling)
+- [**Graion Dilach**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#graion-dilach)
+  * [Apricorn Trees](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#apricorn-trees)
+  * [Dynamic Level Scaling](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-level-scaling)
 
-- [**Kasen**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
-  * [Set preferred follower](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
-  * [Simplified BP vendors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
-  * [Multiuse EXP candies and EV items](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#multiuse-exp-candies-and-ev-items)
-  * [Use DNS in battles](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#use-dns-in-battles)
+- [**Kasen**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kasen)
+  * [Set preferred follower](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#set-preferred-follower)
+  * [Simplified BP vendors](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#simplified-bp-vendors)
+  * [Multiuse EXP candies and EV items](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#multiuse-exp-candies-and-ev-items)
+  * [Use DNS in battles](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#use-dns-in-battles)
 
-- [**HashtagMarky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
-  * [Rotom Phone Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rotom-phone-start-menu)
-  * [Ikiagi OW Encounter Tools](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
-  * [Upgradable Fishing Rod](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#upgradable-fishing-rod)
-  * [Basic Cutscene Skipping](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#basic-cutscene-skipping)
-  * [Generic Pokémon Cries](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#generic-pokémon-cries)
+- [**HashtagMarky**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#HashtagMarky)
+  * [Rotom Phone Start Menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rotom-phone-start-menu)
+  * [Ikiagi OW Encounter Tools](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ikiagi-ow-encounter-tools)
+  * [Upgradable Fishing Rod](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#upgradable-fishing-rod)
+  * [Basic Cutscene Skipping](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#basic-cutscene-skipping)
+  * [Generic Pokémon Cries](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#generic-pokémon-cries)
 
-- [**Yoshord**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
-  * [Technique Manual](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
-  * [Dynamic Decorations](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-decorations)
+- [**Yoshord**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
+  * [Technique Manual](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
+  * [Dynamic Decorations](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-decorations)
 
-- [**Kyphii**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kyphii)
-  * [Dynamic Palettes](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-palettes)
+- [**Kyphii**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kyphii)
+  * [Dynamic Palettes](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-palettes)
 
-- [**Rioluwott**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rioluwott)
-  * [Seasons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#seasons)
+- [**Rioluwott**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#rioluwott)
+  * [Seasons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#seasons)
 
-- [**lordraindance**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#lordraindance)
-  * [Mega Cries Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mega-cries-removal)
-  * [Bard Phonemes Removal](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bard-phonemes-removal)
+- [**lordraindance**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#lordraindance)
+  * [Mega Cries Removal](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mega-cries-removal)
+  * [Bard Phonemes Removal](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bard-phonemes-removal)
 
-- [**iriv24**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24)
-  * [TheXaman's original "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#original_tx_registered_items_menu) (updated for expansion)
-  * [Modified "register items in a list menu"](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
+- [**iriv24**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#iriv24)
+  * [TheXaman's original "register items in a list menu"](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#original_tx_registered_items_menu) (updated for expansion)
+  * [Modified "register items in a list menu"](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
 
-- [**Bivurnum**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bivurnum)
-  * [EV Allocator](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ev-allocator)
-  * [NPC Followers for expansion 1.9 & 1.10](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers)
-  * [FRLG Map Previews](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
-  * [Fishing Minigame (Stardew Valley style)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#fishing-minigame)
+- [**Bivurnum**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bivurnum)
+  * [EV Allocator](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ev-allocator)
+  * [NPC Followers for expansion 1.9 & 1.10](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers)
+  * [FRLG Map Previews](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
+  * [Fishing Minigame (Stardew Valley style)](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#fishing-minigame)
 
-- [**hedara**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
-  * [Crafting system](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
+- [**hedara**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#hedara)
+  * [Crafting system](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#crafting-system)
   * [Species JSON export](https://github.com/hedara90/pokeemerald-expansion/tree/print-mons-json)
   * [`sizeofenum`](https://github.com/hedara90/pokeemerald-expansion/tree/sizeofenum)
 
-- [**Flash1Lucky**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
-  * [Dynamic Move Descriptions](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
-  * [Bulk Crafting System](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bulk-crafting-system)
-  * [Catch Mode Toggle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#catch-mode-toggle)
+- [**Flash1Lucky**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flash1Lucky)
+  * [Dynamic Move Descriptions](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-move-descriptions)
+  * [Bulk Crafting System](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#bulk-crafting-system)
+  * [Catch Mode Toggle](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#catch-mode-toggle)
 
-- [**AsparagusEduardo**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AsparagusEduardo)
-  * [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ditto-face-support)
+- [**AsparagusEduardo**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AsparagusEduardo)
+  * [Ditto Face Support](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ditto-face-support)
 
-- [**Kaixer**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Kaixer)
-  * [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#vanilla-summary-screen-expanded)
-  * [Wild Pokemon encounter text changed](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#wild-pokemon-encounter-text-changed)
+- [**Kaixer**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Kaixer)
+  * [Vanilla Summary Screen Expanded](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#vanilla-summary-screen-expanded)
+  * [Wild Pokemon encounter text changed](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#wild-pokemon-encounter-text-changed)
 
 
-- [**Aichiya**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aichiya)
-  * [B2W2 Music](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#b2w2-music)
+- [**Aichiya**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aichiya)
+  * [B2W2 Music](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#b2w2-music)
 
-- [**Zetraphes**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Zetraphes)
-  * [Pokémon Randomizer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#randomizer)
-  * [Mid-battle Evolution](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#`mid-battle-evolutions`)
+- [**Zetraphes**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Zetraphes)
+  * [Pokémon Randomizer](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#randomizer)
+  * [Mid-battle Evolution](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#`mid-battle-evolutions`)
 
-- [**AGSMGMaster64**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
-  * [Expansion-Compatible Game Corner Expansion](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-game-corner-expansion)
-  * [Expansion-Compatible FRLG Misc Item Menus](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-frlg-misc-item-menus)
-  * [FRLG Map UI Expansion Port](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#frlg-map-ui-expansion-port)
+- [**AGSMGMaster64**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#AGSMGMaster64)
+  * [Expansion-Compatible Game Corner Expansion](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-game-corner-expansion)
+  * [Expansion-Compatible FRLG Misc Item Menus](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#expansion-compatible-frlg-misc-item-menus)
+  * [FRLG Map UI Expansion Port](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#frlg-map-ui-expansion-port)
 
-- [**Jamie Foster**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
-  * [Jamie's Movement Pack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Movement_Pack)
-  * [Jamie's Transformation Pack](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Transformation_Pack)
+- [**Jamie Foster**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Foster)
+  * [Jamie's Movement Pack](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Movement_Pack)
+  * [Jamie's Transformation Pack](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jamie_Transformation_Pack)
 
-- [**Prof. Harpe**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#prof-harpe)
-  * [Decapitalized](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
+- [**Prof. Harpe**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#prof-harpe)
+  * [Decapitalized](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Decapitalized)
 
-- [**Belle**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
+- [**Belle**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Belle)
   * [Unbound Quest Menu for Expansion + Complex Quests](https://github.com/lienne/pokeemerald-expansion/wiki/Unbound-Quest-Menu)
-  * [Quest Icons](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
+  * [Quest Icons](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Quest_Icons)
 
-- [**Space Otter**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#space-otter)
-  * [Variant Colours](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#variant-colours)
+- [**Space Otter**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#space-otter)
+  * [Variant Colours](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#variant-colours)
 
-- [**Montblanc**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
-  * [SwSh Summary Screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
-  * [SwSh Party Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-party-menu)
-  * [SwSh Storage System (PC)](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-storage-system)
-  * [SwSh Bag Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-bag-menu)
-  * [SwSh Message Box](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
-  * [Party Menu PC Access](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#party-menu-pc-access)
+- [**Montblanc**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#montblanc)
+  * [SwSh Summary Screen](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-summary-screen)
+  * [SwSh Party Menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-party-menu)
+  * [SwSh Storage System (PC)](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-storage-system)
+  * [SwSh Bag Menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-bag-menu)
+  * [SwSh Message Box](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#swsh-message-box)
+  * [Party Menu PC Access](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#party-menu-pc-access)
 
-- [**Miriam**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Miriam)
-  * [Unbound Start Menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#unbound-start-menu)
+- [**Miriam**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Miriam)
+  * [Unbound Start Menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#unbound-start-menu)
 
-- [**Shachar700**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shachar700)
+- [**Shachar700**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Shachar700)
   * [Mid-battle Evolution](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mid-battle-evolutions-1)
   * [Berry Crush Solo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#mid-battle-evolutions-1)
 
-- [**KittyPBoxx**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KittyPBoxx)
-  * [Alpha Blended Maps](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#alpha-blended-maps)
+- [**KittyPBoxx**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#KittyPBoxx)
+  * [Alpha Blended Maps](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#alpha-blended-maps)
 
-- [**fisham33**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fisham33)
-  * [Battle Mode Toggle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Battle-Mode-Toggle)
-  * [Level Scaling](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Level-Scaling)
-  * [Flexible OW Field Moves](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flexible-OW-Field-Moves)
-  * [Select Pokemon for Battle](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
-  * [Time Manipulation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Time-Manipulation)
+- [**fisham33**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#fisham33)
+  * [Battle Mode Toggle](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Battle-Mode-Toggle)
+  * [Level Scaling](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Level-Scaling)
+  * [Flexible OW Field Moves](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Flexible-OW-Field-Moves)
+  * [Select Pokemon for Battle](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Select-Pokemon-for-Battle)
+  * [Time Manipulation](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Time-Manipulation)
 
 - [**EstellarCheese**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#estellarcheese)
   * [Path Finder](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#path-finder)
@@ -198,15 +198,15 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
 - [**OriginalGRE**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#originalgre)
   * [Ambient Pond Ripples](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#ambient-pond-ripples)
 
-- [**Aio**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aio)
-  * [PokéRide](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
+- [**Aio**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Aio)
+  * [PokéRide](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#pokéride)
 
-- [**Jumpstart**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jumpstart)
-  * [Text Blips](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Text-Blips)
-  * [Better Boulder Behavior](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Better-Boulder-Behavior)
+- [**Jumpstart**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Jumpstart)
+  * [Text Blips](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Text-Blips)
+  * [Better Boulder Behavior](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Better-Boulder-Behavior)
 
-- [**SolemnStormcloud**](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#SolemnStormcloud)
-  * [Unique Effectiveness Sounds](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Unique-Effectiveness-Sounds)
+- [**SolemnStormcloud**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#SolemnStormcloud)
+  * [Unique Effectiveness Sounds](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#Unique-Effectiveness-Sounds)
 
 # Other branches to check!
 
@@ -236,30 +236,30 @@ GitHub Repo: https://github.com/TeamAquasHideout/pokeemerald
 
 Adds a stat editor to the game that allows you to modify a Pokémon EVs and IVs
 
-![pic](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/c4287a1b-709c-4a95-a79b-d3db23750eeb)
+![pic](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/75729017/c4287a1b-709c-4a95-a79b-d3db23750eeb)
 
 ### [New Main Menu with Mudskip](https://github.com/pret/pokeemerald/wiki/New-Main-Menu-UI-With-Mugshot-by-Archie-and-Mudskip)
 
-![main_menu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/108838662/8328a10d-2f20-4cfa-b17a-9eec41228e86)
+![main_menu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/108838662/8328a10d-2f20-4cfa-b17a-9eec41228e86)
 
 
 ### [Full Screen Start Menu](https://github.com/pret/pokeemerald/wiki/Full-Screen-Start-Menu-by-Archie-and-Mudskip)
 
 Adds a new start menu UI with gender color difference, clock and party menu
 
-![316280491-79d4fd72-ec2f-4b1b-bbe3-6792f284adbb](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/108838662/857b75dd-4465-4dad-8176-6431cc70da18)
+![316280491-79d4fd72-ec2f-4b1b-bbe3-6792f284adbb](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/108838662/857b75dd-4465-4dad-8176-6431cc70da18)
 
 ### [Fully Custom Starters](https://github.com/pret/pokeemerald/wiki/New-Birch's-Briefcase-With-Fully-Custom-Starters-by-Archie-and-Mudskip)
 
 Adds fully customizable starter options and expands the number to 9!
 
-![multiplestarters](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
+![multiplestarters](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/75729017/6241f4a1-1d27-4973-b45d-87fa3ca92c06)
 
 ### [Gen 5ish Party Menu](https://github.com/TeamAquasHideout/pokeemerald/tree/gen5ish_party_menu)
 _Written for base pokeemerald_
 - Basically a reskin of theXamans gen 4 party menu
 
-![summary_screen](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/6fd24aff-d0f8-4c15-b7be-0dbb90c457a3)
+![summary_screen](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/6fd24aff-d0f8-4c15-b7be-0dbb90c457a3)
 
 ### [Variable Shop Pricing](https://github.com/TeamAquasHideout/pokeemerald/tree/shop_pricing)
 
@@ -285,7 +285,7 @@ _Written for pokeemerald-expansion 1.7.X_
 
 Adds a clock that tracks the in-game time to the start menu, as seen below. There are comments in the branch if you're interested in full day names vs shortened day names.
 
-![start_menu_clock](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/61a7e694-7891-4da6-89c3-7727d18eea6f)
+![start_menu_clock](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/61a7e694-7891-4da6-89c3-7727d18eea6f)
 
 ### [Trainer Class Switch Chance](https://github.com/Pawkkie/pokeemerald-expansion/tree/trainer-class-switch-chance)
 _Written for pokeemerald-expansion 1.8.X_
@@ -304,7 +304,7 @@ _Written for pokeemerald-expansion 1.7.X_
 
 Adds a new Abili-Change item that acts as an Ability Capsule and an Ability Patch in one, letting the player select either ability. Handles 1 and 2 ability mons appropriately.
 
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
+https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/b6a53e0a-c06b-4f39-9e3c-6b14706f47b0
 
 ### Gen 1 Crit Chance
 
@@ -328,7 +328,7 @@ Your mileage may vary for either of these.
 
 Changing BASE_SHADOW_INTENSITY will let you get darker or lighter shadows. The ones in this image are 14 (almost as faint as possible).
 
-![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/48ab48a4-6cd4-4a01-9cd9-e4ae609f40cb)
+![image](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/48ab48a4-6cd4-4a01-9cd9-e4ae609f40cb)
 
 ***
 
@@ -338,12 +338,12 @@ Github Repo: https://github.com/ShinyDragonHunter/pokeemerald
 ### [Sierra's DayNight](https://github.com/ShinyDragonHunter/pokeemerald/tree/DayNight)
 Updated Sierra's DayNight branch to be compatible with pokeemerald. This branch requires some additional setup depending on your use case.
 
-![Morning](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/aa3ce308-a9e6-4379-b281-8961d8b1999e)
-![Day](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6f9b0cd5-0139-4305-80d8-103137d3fdf9)
-![Night](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/e8acbcef-bfdb-4767-b0a8-1dcd9116cfd5)
+![Morning](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/75729017/aa3ce308-a9e6-4379-b281-8961d8b1999e)
+![Day](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/75729017/6f9b0cd5-0139-4305-80d8-103137d3fdf9)
+![Night](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/75729017/e8acbcef-bfdb-4767-b0a8-1dcd9116cfd5)
 
 Here's a list of few bugs and/or optional changes you might be interested in.  
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/ShinyDragonHunter's-DayNight-Branch-bug-fixes-and-optional-changes
+https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/ShinyDragonHunter's-DayNight-Branch-bug-fixes-and-optional-changes
 
 ### [GameBoy Sounds](https://github.com/ShinyDragonHunter/pokeemerald/tree/GameboySounds)
 Adds GB music from GSC games.
@@ -353,7 +353,7 @@ Adds GB music from GSC games.
 ### [Trainer Voices](https://github.com/ShinyDragonHunter/pokeemerald/tree/TrainerVoices)
 Adds a new feature for trainer voices.
 
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-439e-a5e4-1de7b29ca2d9
+https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/75729017/6560c961-3e14-439e-a5e4-1de7b29ca2d9
 
 ***
 
@@ -429,9 +429,9 @@ Branches:
 [pokeemerald-expansion](https://github.com/mudskipper13/pokeemerald/tree/feature/new-shop-ui-rhh)
 
 
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/b3463725-f7d6-4671-a614-898a8c367c5b
+https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/105766191/b3463725-f7d6-4671-a614-898a8c367c5b
 
-https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/105766191/05ee10b7-ae92-4083-8dd5-7796325d8b85
+https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/105766191/05ee10b7-ae92-4083-8dd5-7796325d8b85
 
 
 These branches creates a new interface design for the shop menu and replaces the vanilla one. Notable features include:
@@ -529,8 +529,8 @@ _Written for base pokeemerald_
 Adds a custom start menu to the game. 
 It is compatible with DNS and Dynamic OW Palettes, but is missing a branch for expansion.
 
-![StartMenu](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
-![debug](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/d376c96a-2d67-49fd-b025-244409c7f7af)
+![StartMenu](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/86f76339-bfe2-4a6c-977a-44d18dc7e759)
+![debug](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/80710668/d376c96a-2d67-49fd-b025-244409c7f7af)
 
 ### [Phantonomy: Adding in-game menu palette switching using the option menu.](https://github.com/Ddaretrogamer/Sun-and-Moon-Eclipse/tree/vol_start_menu_pal_switcher)
 
@@ -547,7 +547,7 @@ _Written for base pokeemerald_
 
 Adds the town map item functionality to the pokeemerald-expansion. Instead of bringing you back to the bag when you leave the town map UI, it brings you back to the field.
 
-[2023-09-24 19-06-58.mp4](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/80710668/68ab73ab-918f-445b-ae93-b234d7ae5e69)
+[2023-09-24 19-06-58.mp4](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/80710668/68ab73ab-918f-445b-ae93-b234d7ae5e69)
 
 ***
 
@@ -646,7 +646,7 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 
 ### [HGSS Pokedex Darkest Mode](https://github.com/ravepossum/pokeemerald-expansion/tree/hgss_dex_darkest_mode)
 
-![Darkest mode screenshot](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/b022a5be-3e24-453f-bedb-229107877438)
+![Darkest mode screenshot](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/145081120/b022a5be-3e24-453f-bedb-229107877438)
 
 - **!! This is only for RHH's pokeemerald-expansion !!**
 - This adds a *darkest* mode to the HGSS Pokedex and refactors the color modes of the HGSS dex to make it a bit easier to add new color schemes.
@@ -654,7 +654,7 @@ This is a port of BSBob's map pop-ups from [Vanadium Version](https://github.com
 
 ### [pokefirered Debug Menus](https://github.com/ravepossum/pokefirered/wiki#full-debug-suite-debug_suite)
 
-![ow_debug_demonstration](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/fe818fda-706b-4d5e-bd55-1bdddb2a8125)
+![ow_debug_demonstration](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/145081120/fe818fda-706b-4d5e-bd55-1bdddb2a8125)
 
 - These are a port **for pokefirered** of the overworld debug, Pokemon debug, and battle debug menus from RHH's pokeemerald-expansion.
 - You can pull each menu individually or all 3 at once with the `debug_suite` branch.
@@ -978,7 +978,7 @@ Github repos:
 
 Pokemon no longer earn EVs from battling. They get 10 EVs every level up to level 51. Then the player must go into the party and manually allocate the EVs themselves. This gives the player more control over how stats are distributed during the main story.
 
-This branch was edited from Archie's [EV/IV Stat Editor](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor).
+This branch was edited from Archie's [EV/IV Stat Editor](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#eviv-stat-editor).
 
 ![ev-allocator](https://github.com/user-attachments/assets/e0db2f8e-7341-42c9-afa1-09ecc382e8e7)
 
@@ -1079,7 +1079,7 @@ _Written for pokeemerald-expansion 1.14.X_
 
 ## AsparagusEduardo
 Github repo: https://github.com/AsparagusEduardo/pokeemerald
-### [Ditto Face Support](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Ditto-face-support)
+### [Ditto Face Support](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Ditto-face-support)
 
 _Written for pokeemerald-expansion 1.14.X_
 
@@ -1088,7 +1088,7 @@ _Written for pokeemerald-expansion 1.14.X_
 
 ## Kaixer
 Github repo: https://github.com/KaixerRealNewAcc/pokeemerald-expansion
-### [Vanilla Summary Screen Expanded](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Vanilla-Summary-Screen-Expanded)
+### [Vanilla Summary Screen Expanded](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Vanilla-Summary-Screen-Expanded)
 
 _Written for pokeemerald-expansion 1.11.X_
 
