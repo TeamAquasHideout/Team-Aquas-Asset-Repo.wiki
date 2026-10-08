@@ -2,27 +2,27 @@
 
 ## Getting Started
 
-### [Setting Up, Updating, and Contributing to the Repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Setting-Up,-Updating,-and-Contributing-to-the-Repository)
+### [Setting Up, Updating, and Contributing to the Repository](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Setting-Up,-Updating,-and-Contributing-to-the-Repository)
 Instructions for how to set up a local copy of the asset repository, how to keep it up to date, and how to contribute. No prior knowledge of anything is required, and this page can be referenced on its own.
 
-### [The Basics of GitHub](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
+### [The Basics of GitHub](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub)
 Tutorial aimed at brand new GitHub users who want to incorporate GitHub into their projects but have no idea where to start. This tutorial covers both starting from scratch using GitHub, and also incorporated it into an existing project. May still have some useful functions for beginner users who are already set up but are looking to get more comfortable or expand the scope of what they can do.
 
 ## Assets & Community Contributions
 
-### [The Great Tileset Exchange](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
+### [The Great Tileset Exchange](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Great-Tileset-Exchange)
 Wouldn't it be nice if you could have cool tilesets without having to make all of them yourself? What if you could make one cool tileset to share, and enjoy all of the other tilesets other collaborators have made for the same purpose? If this sounds good, The Great Tileset Exchange is for you!
 
-### [Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
+### [Feature Branches](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches)
 List of feature branches by author, as well as descriptions / pictures / video of what they do and how to use them, as applicable. If you'd like to contribute your branches to the wiki, send a message in our [Discord server](https://discord.gg/hX3a63RYzZ) or PM @pawkkie on Discord directly.
 
-### [Tutorials](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Tutorials)
+### [Tutorials](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Tutorials)
 Assorted tutorial pages that aren't necessarily accompanied by specific feature branches.
 
 ### [Silly Mon Names & Drawings Project](Silly-Mon-Names-&-Drawings-Project)
 What would you call a Happiny if you didn't know it was named Happiny? "Noisy Egg" perhaps? What would those pokemon look like if they were drawn by 4 year olds? Please contribute to list of not-mon-name mon names & drawings!
 
-### [Sprite & Art Gallery](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery)
+### [Sprite & Art Gallery](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Sprite-&-Art-Gallery)
 Whether you're looking for some new objects, npcs, or have Pokemon you want to share and see proliferate throughout the hack-a-verse, come to the Gallery! Add your own creations and become part of a wonderful project for all to check out and see.
 
 ## Tools, Research Material, and Other Helpful Links
@@ -52,7 +52,7 @@ Whether you're looking for some new objects, npcs, or have Pokemon you want to s
   * [Poryscript Playground](https://www.huderlem.com/poryscript-playground/)
 * [PoryMoves](https://github.com/AsparagusEduardo/PoryMoves)
 * [Porytiles](https://github.com/grunt-lucas/porytiles)
-  * [Porytiles Automation with Aseprite and Shell Script](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Porytiles-automation-with-Aseprite-CLI-and-Shell-script)
+  * [Porytiles Automation with Aseprite and Shell Script](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Porytiles-automation-with-Aseprite-CLI-and-Shell-script)
 * [Porydelete](https://github.com/Voluptua/porydelete)
 * [Porymon](https://github.com/u8-Salem/porymon-outdated-)
 * [Porylive](https://github.com/Porylive/porylive)
