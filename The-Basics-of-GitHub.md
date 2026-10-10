@@ -2,18 +2,18 @@
 _Pawkkie and RavePossum_
 
 ## Table of Contents
-- [What are Git and GitHub?](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#What-are-Git-and-GitHub)
-- [Setting up Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-up-Git)
-- [Setting Up GitHub and GitHub Desktop](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-Up-GitHub-and-GitHub-Desktop)
-- [Starting A New Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Starting-A-New-Project)
-- [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo-Commit-Push-and-Pull)
-- [Using An Existing Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Using-An-Existing-Project)
-- [Updating Your Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Updating-Your-Fork)
-- [Merging Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Merging-Feature-Branches)
-- [Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Branches)
-- [Overview of Useful Git Commands](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Overview-of-Useful-Git-Commands)
-- [Common Terms](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Common-Terms)
-- [Common Errors](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Common-Errors)
+- [What are Git and GitHub?](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#What-are-Git-and-GitHub)
+- [Setting up Git](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-up-Git)
+- [Setting Up GitHub and GitHub Desktop](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Setting-Up-GitHub-and-GitHub-Desktop)
+- [Starting A New Project](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Starting-A-New-Project)
+- [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo-Commit-Push-and-Pull)
+- [Using An Existing Project](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Using-An-Existing-Project)
+- [Updating Your Fork](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Updating-Your-Fork)
+- [Merging Feature Branches](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Merging-Feature-Branches)
+- [Branches](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Branches)
+- [Overview of Useful Git Commands](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Overview-of-Useful-Git-Commands)
+- [Common Terms](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Common-Terms)
+- [Common Errors](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Common-Errors)
 
 # What are Git and Github?
 
@@ -53,30 +53,30 @@ Note that **GitHub Desktop is very slow if you're using WSL2**, and while the co
 If you'd like to exclusively use the command line, or just want an alternative tutorial, I'd recommend [Lunos's guide](https://www.pokecommunity.com/showthread.php?t=432321).
 
 # Starting A New Project
-This is the section for if you're starting a new project totally from scratch. If you've decided to use git after already getting a project set up and potentially having already made changes to it, start with [Using An Existing Project](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#using-an-existing-project) instead.
+This is the section for if you're starting a new project totally from scratch. If you've decided to use git after already getting a project set up and potentially having already made changes to it, start with [Using An Existing Project](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#using-an-existing-project) instead.
 
 Note also that once you're done making a fork, you'll have to go through the steps in the `INSTALL.md` of whatever repository you forked to finish getting it set up and ready to compile.
 
 ## Making A Fork
 Now that you have a GitHub account, navigate to the repository you would like to base your work on. If you're on this tutorial page, that's likely either [pokeemerald](https://github.com/pret/pokeemerald) or [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion). Once there, click the "Fork" button in the top right. Fill in a repo name and description, and then click "Create Fork". This example image is making one for Pokefirered as I already have a pokeemerald-expansion fork and can't make a new one it, but the steps are the same. Once the loading bar is finished, you'll have a fork!
 
-![image](https://github.com/Pawkkie/pokeemerald-expansion/assets/61265402/60d8619d-94e7-4c60-a918-385be57c7bac)
+![image](https://github.com/TeamAquasHideout/pokeemerald-expansion/assets/61265402/60d8619d-94e7-4c60-a918-385be57c7bac)
 
 ## What's A Fork?
 A fork is your personal copy of this repository. You're in control of it and can change whatever you want about it without affecting the repository you forked. A fork is a new repository that shares code (and also visibility settings, though this likely doesn't matter to you) with the original repository, known as the "upstream" repository. Forking a repository means that your fork stays connected with the upstream repository; think of it like you're establishing a new town (your fork) down the river from a major city (the upstream repo). Much like the original repo is referred to as the "upstream" repo, your repo is referred to as "downstream" from the original repo. You may see contributors to pokeemerald-expansion or any of these other repos talking about how a change "will affect downstream users" or something similar, and that means they're thinking about you!
 
-Much like the town and the city being connected by a river, your fork and the upstream repo are also connected. You'll get a message at the top of your repo that keeps you updated with how many commits ahead of the base repo you are (these are changes you're adding that aren't in the base repo), and also how many commits behind you are (these are changes to the base repo that you haven't added yet). Having a "commits behind" message generally means it's time to update your repo with the upstream changes if you'd like to stay up to date. See [Updating Your Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#updating-your-fork) for how to do that.
+Much like the town and the city being connected by a river, your fork and the upstream repo are also connected. You'll get a message at the top of your repo that keeps you updated with how many commits ahead of the base repo you are (these are changes you're adding that aren't in the base repo), and also how many commits behind you are (these are changes to the base repo that you haven't added yet). Having a "commits behind" message generally means it's time to update your repo with the upstream changes if you'd like to stay up to date. See [Updating Your Fork](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#updating-your-fork) for how to do that.
 
 The commit message will look something like this:
 
-![CommitsAhead](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b4c64bc5-3583-4811-9e96-d2b3444f7871)
+![CommitsAhead](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/b4c64bc5-3583-4811-9e96-d2b3444f7871)
 
 The main benefits of forking for our purposes are that it's very easy to update with new contributions the repository receives, and it's very easy to submit your own contributions to the upstream repository. Contributing to the upstream repository through pull requests is only possible from a fork.
 
-For instructions to create a cloned repo on GitHub that isn't a fork, see the [Can't Fork common error](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#cant-fork--no-available-destinations-to-fork).
+For instructions to create a cloned repo on GitHub that isn't a fork, see the [Can't Fork common error](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#cant-fork--no-available-destinations-to-fork).
 
 ## Getting Your Fork On Your Machine
-Now that you've got your own copy of the repository hosted on your GitHub, you'll want a copy on your machine so you can make changes to it and build your game. A very important concept that most new GitHub users struggle with is that *your local copy is just a copy, and the remote copy hosted on GitHub is the master copy*. It doesn't matter if you delete your entire file structure on your local machine, your project is still safe on GitHub. You can get your repository set up on 7 different computers, and the master copy is still safe on GitHub. Your local copy is just a means of *accessing* your repo to do things with it. The most common commands that let you interact with the remote copy of your repo will be covered in [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull), though some others are listed in [Overview of Useful Git Commands](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands).
+Now that you've got your own copy of the repository hosted on your GitHub, you'll want a copy on your machine so you can make changes to it and build your game. A very important concept that most new GitHub users struggle with is that *your local copy is just a copy, and the remote copy hosted on GitHub is the master copy*. It doesn't matter if you delete your entire file structure on your local machine, your project is still safe on GitHub. You can get your repository set up on 7 different computers, and the master copy is still safe on GitHub. Your local copy is just a means of *accessing* your repo to do things with it. The most common commands that let you interact with the remote copy of your repo will be covered in [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull), though some others are listed in [Overview of Useful Git Commands](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands).
 
 To get a copy of your remote repo hosted on GitHub onto your machine, called "cloning", open up GitHub Desktop and click on the "Add" button underneath Current Repository at the top right. Choose "Clone an existing repository," then choose the fork you just made from the options menu. Specify a local path to whatever folder you'd like to build the repository in, and then click "Clone." Once it's finished, you'll have a local copy of the fork you just made in that location. 
 
@@ -86,7 +86,7 @@ The three most basic and important ways that the local and remote copies of your
 ### Commits
 Making a "commit" essentially marks a checkpoint in your work; any changes you've made since the last commit (or from the upstream repository if this is your first commit) will be grouped together as a "commit". Git is primarily about *version management*, and commits are the foundation on which that versioning is built.
 
-Say you make a change to your repo every day for six months, and you find a bug on month 6 that's occurring somewhere you don't think you've touched for two months. How do you find the cause? With git, it's as simple as checking through your history of commits to figure out which commit introduced the bug, and then fixing whatever the issue turns out to be there. It doesn't necessarily make fixing the bugs easier, but it makes figuring out what introduced them MUCH easier. This uses a different command called `git checkout` that I'll cover in [Overview of Useful Git Commands](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands).
+Say you make a change to your repo every day for six months, and you find a bug on month 6 that's occurring somewhere you don't think you've touched for two months. How do you find the cause? With git, it's as simple as checking through your history of commits to figure out which commit introduced the bug, and then fixing whatever the issue turns out to be there. It doesn't necessarily make fixing the bugs easier, but it makes figuring out what introduced them MUCH easier. This uses a different command called `git checkout` that I'll cover in [Overview of Useful Git Commands](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands).
 
 For now, the key takeaway is that making commits is super important. Make them more often than you think you need to when starting out. A good rule of thumb is that every complete feature change should get a commit, as should anything that you've confirmed is working. Add a new overworld sprite successfully? New commit. New Pokemon? New commit. New item? New AI behaviour? New feature? All commits.
 
@@ -94,19 +94,19 @@ I've made new commits just to update comments before. Having too many is not rea
 
 To make a new commit, open up GitHub Desktop. I generally just leave GitHub Desktop open all the time while I'm working on my project. If you've made any changes since the last commit, they'll be displayed for you. Here's an example.
 
-![NewCommit](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/c80b1d3e-0574-4259-b1e4-8cf0edc0a8ad)
+![NewCommit](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/c80b1d3e-0574-4259-b1e4-8cf0edc0a8ad)
 
 The left panel shows all changed files, the right panel shows all changes in the currently selected file, and the bottom left has boxes where you enter the summary (what label the commit will have on GitHub) and description (any extra notes you might need, though entirely optional).
 
 If you want to discard all of your changes, you can right click on the "X changed files" message and then "Discard all changes". If you want to discard your changes to a particular file, you can right click that file in the changed files list and only discard its changes instead.
 
-If you're happy with your commit, then click the blue "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#branches) section.
+If you're happy with your commit, then click the blue "Commit to <branch>" button in the bottom left. You'll only have one branch by default, which will be the name listed. Using multiple branches will be covered in the [Branches](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#branches) section.
 
 If you decide you actually don't want your commit to get pushed to your remote repo after you've already made it (this happens most commonly after finishing resolving merge conflicts and finding you still broke your codebase), no need to worry! You can go into the History tab, right click the offending commit, and select "Undo commit". 
 
-![UndoCommit](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/dba99356-b941-49b2-bc86-60b0eaadc338)
+![UndoCommit](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/dba99356-b941-49b2-bc86-60b0eaadc338)
 
-You can only do this before pushing, as after pushing you'll have to either revert the commit (make a new commit undoing the prior commit) or reset to a particular commit (obliterate any history past a certain point you'd like to restart from), which will be covered in the [Overview of Useful Git Commands](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands) section.
+You can only do this before pushing, as after pushing you'll have to either revert the commit (make a new commit undoing the prior commit) or reset to a particular commit (obliterate any history past a certain point you'd like to restart from), which will be covered in the [Overview of Useful Git Commands](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#overview-of-useful-git-commands) section.
 
 ### Pushing
 In short, pushing is how you move new commits from the local copy of your repository to the remote copy of your repository. Generally, your workflow with git will involve making a commit for the new changes you've done once you're happy with them, and then immediately pushing them to the remote repository hosted on GitHub. Remember, the remote repo hosted on GitHub is the *master copy*, your local one is just a clone. If you don't move commits from your local copy to the remote copy, your project won't have the new changes you've made.
@@ -118,48 +118,48 @@ While pushing moves new commits from your local copy to your remote copy, pullin
 
 Let's say you have two computers, 1 and 2, and a new commit. You make the commit on computer 1 while you're at work, push it to the remote, and shut off the computer to go home. Once at home, you fire up computer 2 and want to continue working on the project. You'll first have to pull that new commit you made at work from the remote repo to your local repo, using the button in the top right. Nothing too scary.
 
-Merging is also technically pulling, though I'll cover merging in dedicated sections for [Updating Your Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#updating-your-fork), [Merging Feature Branches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches), and [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches).
+Merging is also technically pulling, though I'll cover merging in dedicated sections for [Updating Your Fork](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#updating-your-fork), [Merging Feature Branches](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches), and [Merge Conflicts](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches).
 
 # Using An Existing Project
-Once you're finished this section, you can go back and read [What's A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork) and [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull) for details on how to use GitHub, and then continue reading from here. This section is only to cover the steps that are different between creating a new fork from an existing repo, and adding your already created project that is not a GitHub repo to GitHub.
+Once you're finished this section, you can go back and read [What's A Fork](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork) and [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull) for details on how to use GitHub, and then continue reading from here. This section is only to cover the steps that are different between creating a new fork from an existing repo, and adding your already created project that is not a GitHub repo to GitHub.
 
 If you followed the instructions in whatever decomp you using's `INSTALL.md` file, which you should have if you've gotten this far, then in doing so you'll have been instructed to `git clone` the repository onto your machine, even if you didn't realize it at the time. This is great because you've effectively already got a copy of the repository on your computer ready to go. You just need to tell GitHub that you want to treat that as its own repository that you own, as a fork of the decomp repository. This is much simpler than it might sound.
 
 Open up GitHub Desktop and click on the Current repository dropdown on the top left, which might be blank if you haven't made any repositories yet. Then click the Add dropdown, and select "Add existing repository."
 
-![AddingRepo](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/adaaec95-18b7-4110-b3e1-976e11fa5184)
+![AddingRepo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/adaaec95-18b7-4110-b3e1-976e11fa5184)
 
 Then you'll need to provide it the filepath to your folder. The easiest way to do this is just click Choose, navigate to where the project folder you'd like to add as a repository is, select it, and click "Select Folder". I'll be adding a base pokeemerald repository in this example, as I've already got pokeemerald-expansion setup.
 
-![SelectFolder](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/0c607c90-a81b-495e-94ff-2f6e307f991c)
+![SelectFolder](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/0c607c90-a81b-495e-94ff-2f6e307f991c)
 
-Once you've provided the filepath, click "Add repository". GitHub Desktop will likely need to think for a while while it adds everything, but because this folder is already a cloned version of the original repository, it'll sort it out without issue. Once it's finished you'll get a list of all the file changes, which will be all of them as this is the first time GitHub is seeing your copy of this repository, and a prompt at the bottom left that says you don't have access and suggests you make a fork. This is good! We want a fork. Go read [What's A Fork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork) if you don't believe me.
+Once you've provided the filepath, click "Add repository". GitHub Desktop will likely need to think for a while while it adds everything, but because this folder is already a cloned version of the original repository, it'll sort it out without issue. Once it's finished you'll get a list of all the file changes, which will be all of them as this is the first time GitHub is seeing your copy of this repository, and a prompt at the bottom left that says you don't have access and suggests you make a fork. This is good! We want a fork. Go read [What's A Fork](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#whats-a-fork) if you don't believe me.
 
-![CreateAFork](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/59fbd82c-a24b-49f3-94ec-d56d42d3f8bb)
+![CreateAFork](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/59fbd82c-a24b-49f3-94ec-d56d42d3f8bb)
 
-Click "Create a fork", and in the following dialogue select "Fork this repository". Then select "For my own purposes" in the "How are you planning to use this fork" dialogue, and click continue. That's it, you're done! You'll then need to commit all of the changes you've made before using Git all at once. You can read how to make a commit in the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull) section.
+Click "Create a fork", and in the following dialogue select "Fork this repository". Then select "For my own purposes" in the "How are you planning to use this fork" dialogue, and click continue. That's it, you're done! You'll then need to commit all of the changes you've made before using Git all at once. You can read how to make a commit in the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#making-changes-to-your-repo-commit-push-and-pull) section.
 
 # Updating Your Fork
-As mentioned earlier, updating your fork with upstream changes is a lot more automatic with git than without. You'll still run into [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) at some point, so feel free to read that section too. 
+As mentioned earlier, updating your fork with upstream changes is a lot more automatic with git than without. You'll still run into [Merge Conflicts](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) at some point, so feel free to read that section too. 
 
 If GitHub has detected that your fork is out of date and shows you as being some number of commits behind, that means you might want to update your fork. If GitHub knows you can do this update without any conflicts, it's got ways to automate it for you. You can click on the "Sync fork" button in the top right of your repo's main page on GitHub itself to update your fork from there with anything that's changed with the main repository.
 
 Alternatively, or if the "Sync fork" option is greyed out as there will be merge conflicts, you can run `git merge upstream/<BranchName>` from your terminal, where BranchName is whatever branch you're using to update with. For pokeemerald-expansion, for example, you'd run either `git merge upstream/master` or `git merge upstream/upcoming` depending on if you want the stable release branch or the development branch. If you're reading this wiki, you almost definitely want to at least start out with the `master` branch. Updating from the terminal will be by far the most common way of doing so. If there are merge conflicts, git will helpfully print out where they occur in the terminal for you to deal with. See the [Merge Conflicts]() section for details.
 
 # Merging Feature Branches
-When you find a feature branch either on our [Feature Branch Wiki](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Feature-Branches) or on pret's [Tutorials and Simple Modifications Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials) or somewhere else altogether that you'd like to use, you've got two general approaches.
+When you find a feature branch either on our [Feature Branch Wiki](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches) or on pret's [Tutorials and Simple Modifications Wiki](https://github.com/pret/pokeemerald/wiki/Tutorials) or somewhere else altogether that you'd like to use, you've got two general approaches.
 
 The first is copying over all of the changes listed in that feature branch's commit history manually into the appropriate files, and committing them to your repo yourself. This is useful for very small branches or potentially branches that have a lot of conflicts as you'll be manually resolving them by pasting in the code you want to keep and deleting whatever sections you don't want, or branches that you want to make sure you understand what the code is doing or where it's going better. If you do this method, make a commit once you're finished copying everything over and you've tested that it worked, and then push as you would normally.
 
 The second is by using the pull command to have git merge it into your repository for you, and then resolving and potential conflicts that arise. This section will briefly go through how to do this, as the former approach is self explanatory.
 
-First, you need to add a connection between your repo and the repo that hosts the feature branch you'd like to use, so git knows where to get everything. You do this using `git remote add <SomeLabel> <SomeURL>` If you want to pull my start menu clock branch for example, you'd run `git remote add Pawkkie https://github.com/Pawkkie/pokeemerald-expansion`. I should note that `<SomeLabel>` can be whatever you'd like, it's just a label you can use to refer to that specific repo. Generally making labels match the author's name is a good idea, as authors frequently have several branches in the same repo and it saves you running this command every time or forgetting what label you've attached to a specific person.
+First, you need to add a connection between your repo and the repo that hosts the feature branch you'd like to use, so git knows where to get everything. You do this using `git remote add <SomeLabel> <SomeURL>` If you want to pull my start menu clock branch for example, you'd run `git remote add Pawkkie https://github.com/TeamAquasHideout/pokeemerald-expansion`. I should note that `<SomeLabel>` can be whatever you'd like, it's just a label you can use to refer to that specific repo. Generally making labels match the author's name is a good idea, as authors frequently have several branches in the same repo and it saves you running this command every time or forgetting what label you've attached to a specific person.
 
 Second, you need to pull the particular branch you want from that repository, using `git pull <SomeLabel> <BranchName>`. In the same example of my start menu clock branch, this would look like `git pull Pawkkie start-menu-clock`. The branch names are listed on the author's repo page in a dropdown list just below the repo title for you to reference.
 
 If you want to add an additional feature branch from the same author, you don't need to run the first command again as you've already established a connection between your repo and theirs. For example if you also wanted my ability changer branch after merging the start menu clock, you could just run `git pull Pawkkie ability-changer` without having to do the `git remote add` again.
 
-Note that once you've pulled the branch this way, you may have [Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) to solve. Once you've solved them (if there were any), you'll then need to push your changes to your remote repo as you would normally. GitHub Desktop will prompt you to accept the merge if there are no conflicts and warn you if there are, and once you accept them and make the commit you'll be good to go.
+Note that once you've pulled the branch this way, you may have [Merge Conflicts](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub#merging-feature-branches) to solve. Once you've solved them (if there were any), you'll then need to push your changes to your remote repo as you would normally. GitHub Desktop will prompt you to accept the merge if there are no conflicts and warn you if there are, and once you accept them and make the commit you'll be good to go.
 
 Note also that if you want to remove the connection for whatever reason, you can run `git remote rm <SomeUrl>` or `git remote rm <SomeLabel>`, both work. You can also rename the remote with `git remote rename <CurrentLabel> <NewLabel>`.
 
@@ -170,7 +170,7 @@ This section will not cover actually solving the conflicts individually as they 
 
 Once you attempt to pull or merge something that generates conflicts, your terminal will tell you that they happened and what files they happened in. This is useful to give you a quick heads up for how extensive the conflicts might be, or at least how wide ranging. Here's a section of an especially bad case just for demonstration.
 
-![Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/2c87a255-2917-4651-883c-c941d2714ca7)
+![Conflicts](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/2c87a255-2917-4651-883c-c941d2714ca7)
 
 Each of the CONFLICT lines indicate a conflict in a particular file.
 
@@ -178,11 +178,11 @@ There's no need to panic in cases like this, all your work is safe. Your master 
 
 We'll look at how you can check what these conflicts are in a second, but first check out GitHub Desktop. It may take a second to load all the changes, and then it'll give you some popups.
 
-![GitHub Desktop Merge Conflicts](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/5b33dd49-0126-4f77-9482-2ad9a807b6ff)
+![GitHub Desktop Merge Conflicts](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/5b33dd49-0126-4f77-9482-2ad9a807b6ff)
 
 Much like what the terminal said, this is a list of files that have conflicts in them. Assuming you're using VSCode, you can open it up and click on the Version Control tab to go through the details. Note that if you decide to bail at this point, you can just click the "Abort merge" button in GitHub Desktop, and it'll get rid of everything for you.
 
-![VSCode Version Control](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/2564de9e-a8b8-4226-bad6-751edd8804d3)
+![VSCode Version Control](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/2564de9e-a8b8-4226-bad6-751edd8804d3)
 
 You can see a list of all the files that have conflicts, and then a list of all the files that have changes as a result of the merge but don't have conflicts. This screenshot is just a section of the list of conflicts. If you click on one of the listed files VSCode will take you there. You can also click the "Resolve in Merge Editor" button, which gives you a pane on the left of the incoming changes, a pane on the right of your current codebase, and a pane at the bottom showing your merged version, which is super useful. You can use the arrows in the top right to move up and down between individual conflicts. 
 
@@ -204,7 +204,7 @@ This section will very briefly cover how you can make a branch and how you can m
 ## Making And Switching Between Branches
 The middle dropdown at the top of GitHub Desktop is where you can switch between branches or make new ones. Your "currently checked out" branch is the branch that your local copy is currently using; if you switch between branches, your local repository will overwrite and change its contents to match the new branch.
 
-![NewBranch](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/75feb8e3-599c-40d7-a85d-e48e25cc075f)
+![NewBranch](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/75feb8e3-599c-40d7-a85d-e48e25cc075f)
 
 Remember, your local copy is not the master copy, the remote on GitHub is. Flipping between branches is totally safe, you can always go back to your main branch.
 
@@ -224,7 +224,7 @@ In this case, you'd want to merge release into new-sprites every time you made c
 # Overview of Useful Git Commands
 This is not meant to be an exhaustive list of all git commands, nor is it meant to be holistic documentation of the ones presented. This is just meant to let you know that these commands exist, what they're used for, and provide an example of the command you can run. Reading further documentation if you're interested in more niche, detailed, or varied uses is strongly recommended.
 
-Please read the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo-Commit-Push-and-Pull) section for details on those commands, as they're fundamental for using git at all.
+Please read the [Making Changes To Your Repo: Commit, Push, and Pull](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub/#Making-Changes-To-Your-Repo-Commit-Push-and-Pull) section for details on those commands, as they're fundamental for using git at all.
 
 Commit
 * `git commit -a -m "<Commit Label>"`
@@ -309,7 +309,7 @@ Pretty neat, huh?
 **Error:**
 The details of how and why this error works are beyond the scope of this guide, but it essentially requires you to change your merge settings.
 
-![DivergentBranches](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/d8570752-7340-40a7-8a98-c625cd42e850)
+![DivergentBranches](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/d8570752-7340-40a7-8a98-c625cd42e850)
 
 **Fix:**
 Run `git config --global pull.rebase false` to turn rebase merging off. This is a pretty common error when you're merging for the first time ever, and only needs to be run once. Once you've run this command, run the pull or merge command you ran previously again.
@@ -319,18 +319,18 @@ Run `git config --global pull.rebase false` to turn rebase merging off. This is 
 **Error:**
 In the wise words of RavePossum, GitHub has a rough time when you use HTTP 2.0 for some reason.
 
-![HTTPError](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/61265402/b805aaff-ac0c-4488-84a4-487a9180ebb5)
+![HTTPError](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/61265402/b805aaff-ac0c-4488-84a4-487a9180ebb5)
 
 **Fix:**
 You can force GitHub to use HTTP1.1 by running `git config --global http.version HTTP/1.1`, and then running whatever you ran previously again.
 
 This can also be the result of an unstable internet connection. You can try a couple more times, or simply try again later.
 
-If none of that works, try switching to using SSH as detailed in [Authentication for Command Line Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Authentication-for-Command-Line-Git).
+If none of that works, try switching to using SSH as detailed in [Authentication for Command Line Git](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Authentication-for-Command-Line-Git).
 
 ## Support for password authentication removed
 
-Having issues pushing code with command line git, like below? Check out [Authentication for Command Line Git](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Authentication-for-Command-Line-Git).
+Having issues pushing code with command line git, like below? Check out [Authentication for Command Line Git](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Authentication-for-Command-Line-Git).
 
 ```bash
 remote: Support for password authentication was removed on August 13, 2021.
@@ -340,7 +340,7 @@ fatal: Authentication failed for ...
 
 ## GitHub Run Failure
 
-![image](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/assets/145081120/61f0aac4-d547-4945-b0af-6acbf6e44d26)
+![image](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/assets/145081120/61f0aac4-d547-4945-b0af-6acbf6e44d26)
 
 If you get an email from GitHub saying something like `Run failed`, GitHub has automatically enabled CI for your repository. CI (continuous integration) is a form of testing used on bigger projects to ensure things don't break. For most hackers' purposes, this is totally unnecessary. 
 
