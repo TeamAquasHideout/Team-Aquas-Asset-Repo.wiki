@@ -97,8 +97,10 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Generic Pokémon Cries](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#generic-pokémon-cries)
 
 - [**Yoshord**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#yoshord)
-  * [Technique Manual](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
+  * [Battle Transitions](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#battle-transitions)
   * [Dynamic Decorations](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-decorations)
+  * [Tri Attack Multistrike](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#tri-attack-multistrike)
+  * [Technique Manual](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#technique-manual)
 
 - [**Kyphii**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#kyphii)
   * [Dynamic Palettes](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#dynamic-palettes)
@@ -876,19 +878,33 @@ Allows for generic cries to be used for all Pokémon when removing cries in `pok
 ## Yoshord
 GitHub repo: https://github.com/rayrobdod/pokeemerald
 
-### [Technique Manual](https://github.com/rayrobdod/pokeemerald/tree/technique_manual)
+### [Battle Transitions](https://github.com/rayrobdod/pokeemerald/tree/battle_transitions-expansion)
 
-The idea with this is to replace TMs with a system in which you complete research tasks to master moves, and upon mastery you can teach that move to your Pokémon.
+Provides an assortment of new battle transitions.
 
-https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
+https://github.com/user-attachments/assets/591af4be-08ee-41e2-9dd8-b67bbf7b1b2a
 
-### [Dynamic Decorations](https://github.com/rayrobdod/pokeemerald/tree/dynamic_decorations)
+### [Dynamic Decorations](https://github.com/rayrobdod/pokeemerald/tree/dynamic_decorations-expansion)
 
 BG decorations (i.e. not dolls or cushions) are changed to no longer be represented as a list of metatile ids into a static `secret_base` primary tileset. Instead, a decoration is represented as a independent tileset and a metatile list; when in a secret base, the tilesets and metatiles of the decorations active in the current secret base will be combined to form the tileset and metatiles of the secret base.
 
 This change means that the variety of decorations and how those decorations can be placed is no longer limited by tiles per tileset and metatiles per tileset. The tradeoff is that the number of decorations active at once is limited by those factors instead - however the vanilla 16 decoration limit still comfortably fits in a tileset.
 
+[A supplemental branch contains a few new decorations](https://github.com/rayrobdod/pokeemerald/tree/dynamic_decorations-newdecor)
+
 https://github.com/user-attachments/assets/c48ef65b-78ff-469d-98cb-f19bc380f819
+
+### [Tri Attack Multistrike](https://github.com/rayrobdod/pokeemerald/tree/tri_attack_multistrike)
+
+Converts Tri Attack into a multi-strike move, in which the first strike is fire type and can burn, the second strike is ice type and can freeze, and the third strike is electric type and can paralyze. 
+
+Abilities interact with individual strikes - e.g. if a Pokémon with Flash Fire is hit, the Pokémon will absorb the fire strike and get an attack boost, but will then take damage from the ice and electric strikes.
+
+### [Technique Manual](https://github.com/rayrobdod/pokeemerald/tree/technique_manual)
+
+The idea with this is to replace TMs with a system in which you complete research tasks to master moves, and upon mastery you can teach that move to your Pokémon.
+
+https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
 ***
 
 ## Kyphii
