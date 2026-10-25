@@ -2,18 +2,18 @@
 
 Here are some script commands, specials, or macros you may find useful.
 
-* [debugprint](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#debugprint)
-* [Random Egg Generation](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#random-egg-generation)
-* [Warp hole with coordinates](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#warp-hole-with-coordinates)
-* [Check player party for specific Pokemon](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-player-party-for-specific-pokemon)
-* [Buffer type name](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer-type-name)
-* [Check if a party Pokemon matches the specified type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-if-a-party-pokemon-matches-the-specified-type)
-* [Defeat trainer](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#defeat-trainer)
-* [Check item quantity](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-item-quantity)
-* [Remove objects by flag](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#remove-objects-by-flag)
-* [Set player party level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#set-player-party-level)
-* [Check Pokemon's level](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-level)
-* [Check Pokemon's Hidden Power type](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-hidden-power-type)
+* [debugprint](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#debugprint)
+* [Random Egg Generation](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#random-egg-generation)
+* [Warp hole with coordinates](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#warp-hole-with-coordinates)
+* [Check player party for specific Pokemon](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-player-party-for-specific-pokemon)
+* [Buffer type name](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#buffer-type-name)
+* [Check if a party Pokemon matches the specified type](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-if-a-party-pokemon-matches-the-specified-type)
+* [Defeat trainer](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#defeat-trainer)
+* [Check item quantity](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-item-quantity)
+* [Remove objects by flag](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#remove-objects-by-flag)
+* [Set player party level](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#set-player-party-level)
+* [Check Pokemon's level](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-level)
+* [Check Pokemon's Hidden Power type](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Useful-Script-Commands,-Specials,-and-Macros#check-pokemons-hidden-power-type)
 
 # debugprint
 
