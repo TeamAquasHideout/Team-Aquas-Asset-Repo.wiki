@@ -117,6 +117,7 @@ Here, you can replace `start-menu-clock` (and `Pawkkie`) with the branch (and re
   * [Modified "register items in a list menu"](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#iriv24tx_registered_items_menu)
 
 - [**Bivurnum**](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches#bivurnum)
+  * [Pokemon Amie for expansion 1.15+](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#pokemon-amie)
   * [EV Allocator](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#ev-allocator)
   * [NPC Followers for expansion 1.9 & 1.10](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#npc-followers)
   * [FRLG Map Previews](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Feature-Branches/#frlg-map-previews) (for both vanilla pokeemerald and expansion up to 1.10)
@@ -988,6 +989,10 @@ Please credit TheXaman for the original feature and RavePossum for his bugfix!
 Github repos:
 * [https://github.com/Bivurnum/pokeemerald](https://github.com/Bivurnum/pokeemerald)
 * [https://github.com/Bivurnum/pokeemerald-expansion](https://github.com/Bivurnum/pokeemerald-expansion)
+
+### [Pokemon Amie](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Pokemon-Amie-for-pokeemerald%E2%80%90expansion-1.15)
+This feature allows the player to interact with the Pokemon battle sprites in a similar way to Pokemon Amie and Pokemon Refresh.
+<img width="480" height="320" alt="amie_showcase_1" src="https://github.com/user-attachments/assets/bc38d08d-70aa-436e-91af-dc8d4214b834" />
 
 ### [EV Allocator](https://github.com/Bivurnum/pokeemerald-expansion/tree/ev-allocator)
 *This is only compatible with expansion 1.15+*
