@@ -31,16 +31,91 @@ Interacting with the exit icon in the bottom left corner (or pressing the B butt
 ## Customizing the Feature
 By default, all species only have a "good" petting area that covers the whole sprite. Any "bad" pet areas or special interactions must be customized.
 
-First, you need to add a constant for your species in the appropriate enum at the top of [include/amie_refresh.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/amie-refresh/include/amie_refresh.h). Add to `AmiePetZones` for pet areas and special interactions. Add to `AmieFeedZones` for feeding areas.
+I'll go through the process of adding custom pet and feed zones, using Charmeleon as an example.
 
-Next, you need to define the areas you want in the arrays in [src/amie_refresh_zones.c](https://github.com/Bivurnum/pokeemerald-expansion/blob/amie-refresh/src/amie_refresh_zones.c). For the pet areas, you can enter up to five entries. These areas can overlap, with the ones higher in the list taking precedent over the ones below. Each species can only have one feed zone. Each area needs to have a type and a set of coordinates to define the area of interaction. Feed zones don't need a type.
+First, you need to add a constant for your species in the appropriate enum at the top of [include/amie_refresh.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/amie-refresh/include/amie_refresh.h). Add to `AmiePetZones` for pet areas and special interactions. Add to `AmieFeedZones` for feeding areas.  
+For Charmeleon, it looks like this:
+```diff
+enum AmiePetZones
+{
+    PET_ZONES_BASIC,
++   PET_ZONES_CHARMELEON,
+    PET_ZONES_COUNT
+};
+
+enum AmieFeedZones
+{
+    FEED_ZONE_BASIC,
++   FEED_ZONE_CHARMELEON,
+    FEED_ZONES_COUNT
+};
+```
+
+Next, you need to define the areas you want in the arrays in [src/amie_refresh_zones.c](https://github.com/Bivurnum/pokeemerald-expansion/blob/amie-refresh/src/amie_refresh_zones.c). For the pet areas, you can enter up to five entries. Each species can only have one feed zone. Each area needs to have a type and a set of coordinates to define the area of interaction. Feed zones don't need a type.  
+For Charmeleon, they look like this:
+```diff
+const struct AmieZone AmieRefreshPetZones[PET_ZONES_COUNT][NUM_AMIE_PET_AREAS] =
+{
+    [PET_ZONES_BASIC] =
+    {
+        {
+            .type = PET_TYPE_NONE,
+        },
+    },
++   [PET_ZONES_CHARMELEON] =
++   {
++      { // Tail fire
++           .type = PET_TYPE_BURN,
++           .leftX = 150,
++           .rightX = 184,
++           .topY = 70,
++           .bottomY = 100,
++       },
++       { // Body
++           .type = PET_TYPE_GOOD,
++           .leftX = 70,
++           .rightX = 170,
++           .topY = 90,
++           .bottomY = 150,
++       },
++       { // Head
++           .type = PET_TYPE_GOOD,
++           .leftX = 70,
++           .rightX = 120,
++           .topY = 60,
++           .bottomY = 91,
++       },
++   }
+};
+
+const struct AmieZone AmieRefreshFeedZones[FEED_ZONES_COUNT] =
+{
+    [FEED_ZONE_BASIC] =
+    {
+        .leftX = 0,
+    },
++   [FEED_ZONE_CHARMELEON] =
++   {
++       .leftX = 60,
++       .rightX = 110,
++       .topY = 90,
++       .bottomY = 120,
++   },
+};
+```
+Each of these new zones defines the size of a rectangular area inside of which the selected behavior will occur. These zones can overlap, with the ones higher in the list taking precedent over the ones below.
 
 Finally, you need to add your new zone(s) to the species info in their appropriate species info file. For example, Charmeleon's species info can be found in [src/data/pokemon/species_info/gen_1_families.h](https://github.com/Bivurnum/pokeemerald-expansion/blob/amie-refresh/src/data/pokemon/species_info/gen_1_families.h). They should look something like this:
-```C
-        .amiePetZone = PET_ZONES_CHARMELEON,
-        .amieFeedZone = FEED_ZONE_CHARMELEON,
+```diff
+        .teachableLearnset = sCharmeleonTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_CHARIZARD}),
++       .amiePetZone = PET_ZONES_CHARMELEON,
++       .amieFeedZone = FEED_ZONE_CHARMELEON,
+    },
+
+#define CHARIZARD_SP_ATK (P_UPDATED_STATS >= GEN_2 ? 109 : 85)
 ```
-Charmeleon's pet zones and feed areas have already been customized so you can see how it is done. The head and body are both "good" pet areas. The fire on the end of its tail will burn the cursor hand. It also has a custom feeding area.
+That's all there is to it! Now Charmeleon will enjoy being pet everywhere, but the hand cursor will be burned on the tail fire.
 
 ### Special interactions
 There are five different special interactions that you can give Pokemon.
