@@ -991,7 +991,7 @@ Github repos:
 * [https://github.com/Bivurnum/pokeemerald-expansion](https://github.com/Bivurnum/pokeemerald-expansion)
 
 ### [Pokemon Amie](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/wiki/Pokemon-Amie-for-pokeemerald%E2%80%90expansion-1.15)
-This feature allows the player to interact with the Pokemon battle sprites in a similar way to Pokemon Amie and Pokemon Refresh.
+This feature allows the player to interact with the Pokemon battle sprites in a similar way to Pokemon Amie and Pokemon Refresh.  
 <img width="480" height="320" alt="amie_showcase_1" src="https://github.com/user-attachments/assets/bc38d08d-70aa-436e-91af-dc8d4214b834" />
 
 ### [EV Allocator](https://github.com/Bivurnum/pokeemerald-expansion/tree/ev-allocator)
