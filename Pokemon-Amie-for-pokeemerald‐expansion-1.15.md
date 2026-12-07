@@ -136,4 +136,3 @@ There are five different special interactions that you can give Pokemon.
 
 ## Notes
 - There are species in expansion that do not have second animation frames. This can cause them to glitch out visually when they animate.
-- There is currently a bug where the game can crash if you enter and exit Amie approximately 25 times without exiting the party menu.
